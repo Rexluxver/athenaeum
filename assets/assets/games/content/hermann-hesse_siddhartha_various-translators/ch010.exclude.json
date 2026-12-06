@@ -1,0 +1,670 @@
+{
+  "bookId": "hermann-hesse_siddhartha_various-translators",
+  "chapter": 11,
+  "chapterIndex0": 10,
+  "chapterConvention": "'chapter' is 1-based (chapterNumber); the Dart code counts from 0 (chapterIndex0).",
+  "role": "FILTER for the chapter-end quiz: drop a candidate sentence s if norm(s) is in excludeNormalized (exact set lookup).",
+  "normalizationPython": "unicodedata.normalize('NFKC',s) -> curly quotes to straight, dashes to space -> '__+'->' _ ' -> casefold -> REPLACE non-[\\w\\s] with a space -> collapse spaces",
+  "generatedBy": "siddhartha_rof_build.py (2026-11-18)",
+  "counts": {
+    "entries": 73,
+    "excludeNormalized": 68,
+    "gameItems": 35
+  },
+  "excludeNormalized": [
+    "already he could no longer tell the many voices apart not the happy ones from the weeping ones not the ones of children from those of men they all belonged together the lamentation of yearning and the laughter of the knowledgeable one the scream of rage and the moaning of the dying ones everything was one everything was intertwined and connected entangled a thousand times",
+    "and everything together all voices all goals all yearning all suffering all pleasure all that was good and evil all of this together was the world",
+    "and one day when the wound burned violently siddhartha ferried across the river driven by a yearning got off the boat and was willing to go to the city and to look for his son",
+    "became understandable became lovable even became worthy of veneration to him",
+    "but you haven t heard everything let s listen you ll hear more",
+    "he confesses everything to vasudeva",
+    "he felt an undefeatable desire to open up to vasudeva to show him everything the master of listening",
+    "he listens to the river s many voices",
+    "he no longer used the ferryboat his eyes were starting to get weak",
+    "he no longer used the ferryboat his eyes were starting to get weak and not just his eyes his arms and hands as well",
+    "he reported everything he was able to say everything even the most embarrassing parts",
+    "he reported everything he was able to say everything even the most embarrassing parts everything could be said everything shown everything he could tell",
+    "he saw none of them without envying him without thinking",
+    "he sees his father s face in the water",
+    "he sensed how his pain his fears flowed over to him how his secret hope flowed over came back at him from his counterpart",
+    "he tells vasudeva everything",
+    "his father appeared lonely mourning for his son he himself appeared lonely he also being tied with the bondage of yearning to his distant son his son appeared lonely as well",
+    "his suffering turns into shining",
+    "his wound blossomed his suffering was shining his self had flown into the oneness",
+    "i m going into the forests i m going into the oneness",
+    "i ve been waiting for this hour my dear now that it has come let me leave",
+    "it was nothing but a readiness of the soul an ability a secret art to think every moment while living his life the thought of oneness",
+    "it was nothing but a readiness of the soul an ability a secret art to think every moment while living his life the thought of oneness to be able to feel and inhale the oneness",
+    "let his silent love and cheerfulness understanding and knowledge shine at him",
+    "listen better vasudeva whispered",
+    "many a traveller siddhartha had to ferry across the river who was accompanied by a son or a daughter and he saw none of them without envying him without thinking so many so many thousands possess this sweetest of good fortunes why don t i",
+    "nevertheless he felt hope and once he had returned to the hut he felt an undefeatable desire to open up to vasudeva to show him everything the master of listening to say everything",
+    "on his face flourished the cheerfulness of a knowledge which is no longer opposed by any will",
+    "on his face flourished the cheerfulness of a knowledge which is no longer opposed by any will which knows perfection which is in agreement with the flow of events with the current of life full of sympathy for the pain of others full of sympathy for the pleasure of others devoted to the flow belonging to the oneness",
+    "saw his steps full of peace saw his head full of lustre saw his body full of light",
+    "siddhartha bows to vasudeva",
+    "siddhartha decides that wisdom is a readiness of the soul to feel oneness",
+    "siddhartha envies fathers who have children",
+    "siddhartha envies fathers who have sons",
+    "siddhartha ferried across the river driven by a yearning got off the boat",
+    "siddhartha holds back the most embarrassing parts",
+    "siddhartha looked into the water and images appeared to him in the moving water his father appeared lonely mourning for his son he himself appeared lonely he also being tied with the bondage of yearning to his distant son his son appeared lonely as well the boy greedily rushing along the burning course of his young wishes each one heading for his goal each one obsessed by the goal each one suffering",
+    "siddhartha made a deep bow before him who bid his farewell",
+    "siddhartha senses vasudeva taking in his confession as a tree takes in rain",
+    "siddhartha tells vasudeva everything",
+    "so many so many thousands possess this sweetest of good fortunes why don t i",
+    "the lamentation of yearning and the laughter of the knowledgeable one the scream of rage and the moaning of the dying ones",
+    "the river laughed it laughed brightly and clearly at the old ferryman",
+    "the river laughs and he sees his father s face",
+    "the river sang with a voice of suffering longingly it sang longingly it flowed towards its goal",
+    "the river sang with a voice of suffering longingly it sang longingly it flowed towards its goal lamentingly its voice sang",
+    "the two listen to the river together",
+    "the wound burns when he sees fathers with sons",
+    "their vanities desires for possession and ridiculous aspects were no longer ridiculous to him",
+    "this motionless listener was absorbing his confession into himself like a tree the rain",
+    "though he was near perfection and was bearing his final wound it still seemed to him as if those childlike people were his brothers their vanities desires for possession and ridiculous aspects were no longer ridiculous to him became understandable became lovable even became worthy of veneration to him",
+    "to show his wound to this listener was the same as bathing it in the river",
+    "to show his wound to this listener was the same as bathing it in the river until it had cooled and become one with the river",
+    "vasudeva leads him to the bank to listen",
+    "vasudeva leaves for the forest",
+    "vasudeva leaves for the forests",
+    "vasudeva still ferries travellers every day",
+    "vasudeva walks away smiling",
+    "vasudeva was sitting in the hut and weaving a basket",
+    "vasudeva weaves a basket in the hut",
+    "when he ferried travellers of the ordinary kind childlike people businessmen warriors women",
+    "when he ferried travellers of the ordinary kind childlike people businessmen warriors women these people did not seem alien to him as they used to he understood them he understood and shared their life which was not guided by thoughts and insight but solely by urges and wishes he felt like them",
+    "when he had finished talking vasudeva turned his friendly eyes which had grown slightly weak at him said nothing let his silent love and cheerfulness understanding and knowledge shine at him",
+    "while he spoke spoke for a long time while vasudeva was listening with a quiet face vasudeva s listening gave siddhartha a stronger sensation than ever before he sensed how his pain his fears flowed over to him how his secret hope flowed over came back at him from his counterpart",
+    "while he was still speaking still admitting and confessing siddhartha felt more and more that this was no longer vasudeva no longer a human being who was listening to him that this motionless listener was absorbing his confession into himself like a tree the rain that this motionless man was the river itself that he was god himself that he was the eternal itself",
+    "with deep joy with deep solemnity he watched him leave saw his steps full of peace saw his head full of lustre saw his body full of light",
+    "yes so it was everything came back which had not been suffered and solved up to its end the same pain was suffered over and over again",
+    "you ll go into the forests"
+  ],
+  "entries": [
+    {
+      "norm": "vasudeva was sitting in the hut and weaving a basket",
+      "sha1": "c05f571d1250e1fa2b8bbd658549a204a52a6de6",
+      "text": "Vasudeva was sitting in the hut and weaving a basket",
+      "itemId": "sid-11-mw-sp-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "i m going into the forests i m going into the oneness",
+      "sha1": "c5438d42d80432ced89184b28c5cbc8059f4d74d",
+      "text": "I’m going into the forests, I’m going into the oneness",
+      "itemId": "sid-11-ws-sp-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "listen better vasudeva whispered",
+      "sha1": "e8a587eff72326a22a130360a82ec7c68d30d435",
+      "text": "Listen better!” Vasudeva whispered.",
+      "itemId": "sid-11-wd-sp-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha tells vasudeva everything",
+      "sha1": "901b8dc8cac735f3e4f1150885db3aaaa7aadef9",
+      "text": "Siddhartha tells Vasudeva everything",
+      "itemId": "sid-11-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva leaves for the forest",
+      "sha1": "0f786c8a856d621e4c64c5983ccaf15692bed4d3",
+      "text": "Vasudeva leaves for the forest",
+      "itemId": "sid-11-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva weaves a basket in the hut",
+      "sha1": "2a71fc3f13cf6cc502d16b33696e5e914fbb5438",
+      "text": "Vasudeva weaves a basket in the hut",
+      "itemId": "sid-11-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha made a deep bow before him who bid his farewell",
+      "sha1": "a793c47fba550eca46b1a3de625e754c1324fae8",
+      "text": "Siddhartha made a deep bow before him who bid his farewell.",
+      "itemId": "sid-11-v-sp-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha bows to vasudeva",
+      "sha1": "85b0f5fcf2062296068449779fdf7f6aad37fa7b",
+      "text": "Siddhartha bows to Vasudeva.",
+      "itemId": "sid-11-v-sp-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "the river laughed it laughed brightly and clearly at the old ferryman",
+      "sha1": "90e8e140c57b4a2626f9165f6e6b33947ca7b93f",
+      "text": "The river laughed, it laughed brightly and clearly at the old ferryman.",
+      "itemId": "sid-11-mw-fa-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "but you haven t heard everything let s listen you ll hear more",
+      "sha1": "1fb6ef9666cdfb3a4a549f4c7a53fda5fa50726d",
+      "text": "But you haven’t heard everything. Let’s listen, you’ll hear more.",
+      "itemId": "sid-11-ws-fa-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "when he ferried travellers of the ordinary kind childlike people businessmen warriors women",
+      "sha1": "a0ef8fb6105ccb09d0b2947ced2d73a061f15373",
+      "text": "When he ferried travellers of the ordinary kind, childlike people, businessmen, warriors, women",
+      "itemId": "sid-11-oo-fa-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "when he ferried travellers of the ordinary kind childlike people businessmen warriors women these people did not seem alien to him as they used to he understood them he understood and shared their life which was not guided by thoughts and insight but solely by urges and wishes he felt like them",
+      "sha1": "94c56e14db662e99a23ef48c2afe7deff892b1b8",
+      "text": "When he ferried travellers of the ordinary kind, childlike people, businessmen, warriors, women, these people did not seem alien to him as they used to: he understood them, he understood and shared their life, which was not guided by thoughts and insight, but solely by urges and wishes, he felt like them.",
+      "itemId": "sid-11-oo-fa-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "the river laughs and he sees his father s face",
+      "sha1": "e937ea44a637589036984f0c61a991079ad17604",
+      "text": "The river laughs and he sees his father’s face",
+      "itemId": "sid-11-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva leads him to the bank to listen",
+      "sha1": "345c13c90d6bdd197ec8d5890875d94ae04f32c9",
+      "text": "Vasudeva leads him to the bank to listen",
+      "itemId": "sid-11-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "the wound burns when he sees fathers with sons",
+      "sha1": "43643c1fd1b9b46d07e79dcc79e3e4b2b8bf92b4",
+      "text": "The wound burns when he sees fathers with sons",
+      "itemId": "sid-11-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he no longer used the ferryboat his eyes were starting to get weak",
+      "sha1": "dcb7b5cffa29c26cca9c603ef6c9fd7174e653f5",
+      "text": "He no longer used the ferryboat, his eyes were starting to get weak",
+      "itemId": "sid-11-v-fa-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he no longer used the ferryboat his eyes were starting to get weak and not just his eyes his arms and hands as well",
+      "sha1": "1ca0fec0b421fc29accaab53cca46ea7a8e54a9e",
+      "text": "He no longer used the ferryboat, his eyes were starting to get weak, and not just his eyes; his arms and hands as well.",
+      "itemId": "sid-11-v-fa-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva still ferries travellers every day",
+      "sha1": "70fb0e204561422708de119799137e4043ebbe70",
+      "text": "Vasudeva still ferries travellers every day.",
+      "itemId": "sid-11-v-fa-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "to show his wound to this listener was the same as bathing it in the river",
+      "sha1": "5a2483881f4452303ac418d735a4cdaeda66ffab",
+      "text": "To show his wound to this listener was the same as bathing it in the river",
+      "itemId": "sid-11-mw-ce-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "to show his wound to this listener was the same as bathing it in the river until it had cooled and become one with the river",
+      "sha1": "174cabf8dd87b8aadd78c91a9dc9a038ea70a8b5",
+      "text": "To show his wound to this listener was the same as bathing it in the river, until it had cooled and become one with the river.",
+      "itemId": "sid-11-mw-ce-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "i ve been waiting for this hour my dear now that it has come let me leave",
+      "sha1": "ea40f459b435ad3363f4cbfcb72a966af11fd8d3",
+      "text": "I’ve been waiting for this hour, my dear. Now that it has come, let me leave.",
+      "itemId": "sid-11-ws-ce-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he saw none of them without envying him without thinking",
+      "sha1": "37e1431d6ef1441dabb93e74121083fc59dde983",
+      "text": "he saw none of them without envying him, without thinking",
+      "itemId": "sid-11-wd-ce-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "many a traveller siddhartha had to ferry across the river who was accompanied by a son or a daughter and he saw none of them without envying him without thinking so many so many thousands possess this sweetest of good fortunes why don t i",
+      "sha1": "e15fb0ca7ed2d25f4ca5e25377ee9e65f928c46d",
+      "text": "Many a traveller Siddhartha had to ferry across the river who was accompanied by a son or a daughter, and he saw none of them without envying him, without thinking: “So many, so many thousands possess this sweetest of good fortunes—why don’t I?",
+      "itemId": "sid-11-wd-ce-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he confesses everything to vasudeva",
+      "sha1": "14267c87210d8db3c38e8cb543a247339f642261",
+      "text": "He confesses everything to Vasudeva",
+      "itemId": "sid-11-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva walks away smiling",
+      "sha1": "ec54c2848079795cf3f1af97cc8ea3bd14138996",
+      "text": "Vasudeva walks away smiling",
+      "itemId": "sid-11-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha envies fathers who have children",
+      "sha1": "51c8dbb473da5e258875f18f83736f3f4ec61162",
+      "text": "Siddhartha envies fathers who have children",
+      "itemId": "sid-11-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he sees his father s face in the water",
+      "sha1": "fcfcc8d1e82cd3c7c9cbfb404a24634e6693486b",
+      "text": "He sees his father’s face in the water",
+      "itemId": "sid-11-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "it was nothing but a readiness of the soul an ability a secret art to think every moment while living his life the thought of oneness",
+      "sha1": "ffa68ab611b1500afa8df98b46cd1908e3bea0f8",
+      "text": "It was nothing but a readiness of the soul, an ability, a secret art, to think every moment, while living his life, the thought of oneness",
+      "itemId": "sid-11-v-ce-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "it was nothing but a readiness of the soul an ability a secret art to think every moment while living his life the thought of oneness to be able to feel and inhale the oneness",
+      "sha1": "37836b02d318dbd3fdbaab92d22e620083dc02c1",
+      "text": "It was nothing but a readiness of the soul, an ability, a secret art, to think every moment, while living his life, the thought of oneness, to be able to feel and inhale the oneness.",
+      "itemId": "sid-11-v-ce-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha decides that wisdom is a readiness of the soul to feel oneness",
+      "sha1": "6aed706f2917096e36857f266bc6dc74a186c06f",
+      "text": "Siddhartha decides that wisdom is a readiness of the soul to feel oneness.",
+      "itemId": "sid-11-v-ce-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "on his face flourished the cheerfulness of a knowledge which is no longer opposed by any will",
+      "sha1": "b3644d7cb44042f37f140162ba9b138967b48338",
+      "text": "On his face flourished the cheerfulness of a knowledge, which is no longer opposed by any will",
+      "itemId": "sid-11-mw-pe-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "on his face flourished the cheerfulness of a knowledge which is no longer opposed by any will which knows perfection which is in agreement with the flow of events with the current of life full of sympathy for the pain of others full of sympathy for the pleasure of others devoted to the flow belonging to the oneness",
+      "sha1": "0dbda7b9a907b681935373aad79c8800ed3aac69",
+      "text": "On his face flourished the cheerfulness of a knowledge, which is no longer opposed by any will, which knows perfection, which is in agreement with the flow of events, with the current of life, full of sympathy for the pain of others, full of sympathy for the pleasure of others, devoted to the flow, belonging to the oneness.",
+      "itemId": "sid-11-mw-pe-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "you ll go into the forests",
+      "sha1": "769b017f6e4b2e81cc5f8b85f69f6645b1d51331",
+      "text": "You’ll go into the forests?",
+      "itemId": "sid-11-ws-pe-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "became understandable became lovable even became worthy of veneration to him",
+      "sha1": "79e710f59b16d054595a3c8d7b135a75f6894214",
+      "text": "became understandable, became lovable, even became worthy of veneration to him",
+      "itemId": "sid-11-wd-pe-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "though he was near perfection and was bearing his final wound it still seemed to him as if those childlike people were his brothers their vanities desires for possession and ridiculous aspects were no longer ridiculous to him became understandable became lovable even became worthy of veneration to him",
+      "sha1": "d49bc3af844878c84b6ae6dbd8d2163d36f4f841",
+      "text": "Though he was near perfection and was bearing his final wound, it still seemed to him as if those childlike people were his brothers, their vanities, desires for possession, and ridiculous aspects were no longer ridiculous to him, became understandable, became lovable, even became worthy of veneration to him.",
+      "itemId": "sid-11-wd-pe-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "the lamentation of yearning and the laughter of the knowledgeable one the scream of rage and the moaning of the dying ones",
+      "sha1": "6f33d7e7962e5b8ea3399a261dba84c0cb648410",
+      "text": "the lamentation of yearning and the laughter of the knowledgeable one, the scream of rage and the moaning of the dying ones",
+      "itemId": "sid-11-oo-pe-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "already he could no longer tell the many voices apart not the happy ones from the weeping ones not the ones of children from those of men they all belonged together the lamentation of yearning and the laughter of the knowledgeable one the scream of rage and the moaning of the dying ones everything was one everything was intertwined and connected entangled a thousand times",
+      "sha1": "c09ca0af6c068c3cee3f48706b44e53805d85820",
+      "text": "Already, he could no longer tell the many voices apart, not the happy ones from the weeping ones, not the ones of children from those of men, they all belonged together, the lamentation of yearning and the laughter of the knowledgeable one, the scream of rage and the moaning of the dying ones, everything was one, everything was intertwined and connected, entangled a thousand times.",
+      "itemId": "sid-11-oo-pe-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he reported everything he was able to say everything even the most embarrassing parts",
+      "sha1": "12f6a2c3df7b9ef7504e7e74946364e5fdace50e",
+      "text": "He reported everything, he was able to say everything, even the most embarrassing parts",
+      "itemId": "sid-11-v-pe-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he reported everything he was able to say everything even the most embarrassing parts everything could be said everything shown everything he could tell",
+      "sha1": "ae0df6240d9a8ca2d7e3bb5e3773c81dc5c84273",
+      "text": "He reported everything, he was able to say everything, even the most embarrassing parts, everything could be said, everything shown, everything he could tell.",
+      "itemId": "sid-11-v-pe-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha holds back the most embarrassing parts",
+      "sha1": "7d5fe1905c75a1db58fd1c6d9542198266b2230d",
+      "text": "Siddhartha holds back the most embarrassing parts.",
+      "itemId": "sid-11-v-pe-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "his wound blossomed his suffering was shining his self had flown into the oneness",
+      "sha1": "628f5917dec3ac70468dfc1f5f9d5d4c91c9e1e1",
+      "text": "His wound blossomed, his suffering was shining, his self had flown into the oneness",
+      "itemId": "sid-11-mw-gr-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "so many so many thousands possess this sweetest of good fortunes why don t i",
+      "sha1": "8fddf412e6062f4e722edea1126eb5b153a65e84",
+      "text": "So many, so many thousands possess this sweetest of good fortunes—why don’t I?",
+      "itemId": "sid-11-ws-gr-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "many a traveller siddhartha had to ferry across the river who was accompanied by a son or a daughter and he saw none of them without envying him without thinking so many so many thousands possess this sweetest of good fortunes why don t i",
+      "sha1": "e15fb0ca7ed2d25f4ca5e25377ee9e65f928c46d",
+      "text": "Many a traveller Siddhartha had to ferry across the river who was accompanied by a son or a daughter, and he saw none of them without envying him, without thinking: “So many, so many thousands possess this sweetest of good fortunes—why don’t I?",
+      "itemId": "sid-11-ws-gr-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha ferried across the river driven by a yearning got off the boat",
+      "sha1": "98c29d375035eb5e8277c3abaecad4941d67fbd2",
+      "text": "Siddhartha ferried across the river, driven by a yearning, got off the boat",
+      "itemId": "sid-11-wd-gr-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "and one day when the wound burned violently siddhartha ferried across the river driven by a yearning got off the boat and was willing to go to the city and to look for his son",
+      "sha1": "4be2c2b3b397608b73e7c6abdbf56955641d6c5d",
+      "text": "And one day, when the wound burned violently, Siddhartha ferried across the river, driven by a yearning, got off the boat and was willing to go to the city and to look for his son.",
+      "itemId": "sid-11-wd-gr-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "his father appeared lonely mourning for his son he himself appeared lonely he also being tied with the bondage of yearning to his distant son his son appeared lonely as well",
+      "sha1": "af2d6cf9f27961e8dca289fa34d06112a0727468",
+      "text": "his father appeared, lonely, mourning for his son; he himself appeared, lonely, he also being tied with the bondage of yearning to his distant son; his son appeared, lonely as well",
+      "itemId": "sid-11-oo-gr-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha looked into the water and images appeared to him in the moving water his father appeared lonely mourning for his son he himself appeared lonely he also being tied with the bondage of yearning to his distant son his son appeared lonely as well the boy greedily rushing along the burning course of his young wishes each one heading for his goal each one obsessed by the goal each one suffering",
+      "sha1": "a49eff04414a8c9e1ed6eba38dd166c2866aab6d",
+      "text": "Siddhartha looked into the water, and images appeared to him in the moving water: his father appeared, lonely, mourning for his son; he himself appeared, lonely, he also being tied with the bondage of yearning to his distant son; his son appeared, lonely as well, the boy, greedily rushing along the burning course of his young wishes, each one heading for his goal, each one obsessed by the goal, each one suffering.",
+      "itemId": "sid-11-oo-gr-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "his suffering turns into shining",
+      "sha1": "fd80564d68f2c6353083b29b7ee5ce7bfe0f6a8d",
+      "text": "His suffering turns into shining",
+      "itemId": "sid-11-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "the river laughs and he sees his father s face",
+      "sha1": "e937ea44a637589036984f0c61a991079ad17604",
+      "text": "The river laughs and he sees his father’s face",
+      "itemId": "sid-11-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he tells vasudeva everything",
+      "sha1": "75e3b63fe34364d31c4558d64e48d4ae051597f2",
+      "text": "He tells Vasudeva everything",
+      "itemId": "sid-11-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he listens to the river s many voices",
+      "sha1": "9955d35accb8ab8841f364c018fee9b002ad4413",
+      "text": "He listens to the river’s many voices",
+      "itemId": "sid-11-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he felt an undefeatable desire to open up to vasudeva to show him everything the master of listening",
+      "sha1": "65c717bfa1d6f5befab520c17a7c4780c6e0412c",
+      "text": "he felt an undefeatable desire to open up to Vasudeva, to show him everything, the master of listening",
+      "itemId": "sid-11-mw-sx-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "nevertheless he felt hope and once he had returned to the hut he felt an undefeatable desire to open up to vasudeva to show him everything the master of listening to say everything",
+      "sha1": "09c491545a3565314acaf6b195cb05f1a8fbbe18",
+      "text": "Nevertheless, he felt hope, and once he had returned to the hut, he felt an undefeatable desire to open up to Vasudeva, to show him everything, the master of listening, to say everything.",
+      "itemId": "sid-11-mw-sx-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "the river sang with a voice of suffering longingly it sang longingly it flowed towards its goal",
+      "sha1": "019ad703e653f70a6efce9e6bf34cdf9531c5b8c",
+      "text": "The river sang with a voice of suffering, longingly it sang, longingly, it flowed towards its goal",
+      "itemId": "sid-11-ws-sx-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "the river sang with a voice of suffering longingly it sang longingly it flowed towards its goal lamentingly its voice sang",
+      "sha1": "49974a0308dfacbda0627ee94c845079d4c11e36",
+      "text": "The river sang with a voice of suffering, longingly it sang, longingly, it flowed towards its goal, lamentingly its voice sang.",
+      "itemId": "sid-11-ws-sx-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "saw his steps full of peace saw his head full of lustre saw his body full of light",
+      "sha1": "933f559201a622db49ab3e2ac6aee646d742d763",
+      "text": "saw his steps full of peace, saw his head full of lustre, saw his body full of light",
+      "itemId": "sid-11-wd-sx-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "with deep joy with deep solemnity he watched him leave saw his steps full of peace saw his head full of lustre saw his body full of light",
+      "sha1": "df750705f694cf3b665c930c4e7473f8889752f2",
+      "text": "With deep joy, with deep solemnity he watched him leave, saw his steps full of peace, saw his head full of lustre, saw his body full of light.",
+      "itemId": "sid-11-wd-sx-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "their vanities desires for possession and ridiculous aspects were no longer ridiculous to him",
+      "sha1": "b760292ce112769324fef90d1f3dc5e83af81056",
+      "text": "their vanities, desires for possession, and ridiculous aspects were no longer ridiculous to him",
+      "itemId": "sid-11-oo-sx-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "though he was near perfection and was bearing his final wound it still seemed to him as if those childlike people were his brothers their vanities desires for possession and ridiculous aspects were no longer ridiculous to him became understandable became lovable even became worthy of veneration to him",
+      "sha1": "d49bc3af844878c84b6ae6dbd8d2163d36f4f841",
+      "text": "Though he was near perfection and was bearing his final wound, it still seemed to him as if those childlike people were his brothers, their vanities, desires for possession, and ridiculous aspects were no longer ridiculous to him, became understandable, became lovable, even became worthy of veneration to him.",
+      "itemId": "sid-11-oo-sx-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "this motionless listener was absorbing his confession into himself like a tree the rain",
+      "sha1": "d0a56467a607a7420fc8a6f0c020047129a5a997",
+      "text": "this motionless listener was absorbing his confession into himself like a tree the rain",
+      "itemId": "sid-11-v-sx-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "while he was still speaking still admitting and confessing siddhartha felt more and more that this was no longer vasudeva no longer a human being who was listening to him that this motionless listener was absorbing his confession into himself like a tree the rain that this motionless man was the river itself that he was god himself that he was the eternal itself",
+      "sha1": "6646bb817cc643a55e591a470cc2ff3f10e71cd9",
+      "text": "While he was still speaking, still admitting and confessing, Siddhartha felt more and more that this was no longer Vasudeva, no longer a human being, who was listening to him, that this motionless listener was absorbing his confession into himself like a tree the rain, that this motionless man was the river itself, that he was God himself, that he was the eternal itself.",
+      "itemId": "sid-11-v-sx-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha senses vasudeva taking in his confession as a tree takes in rain",
+      "sha1": "433e8a56f6a73617ff3512f7f949e25683bfb973",
+      "text": "Siddhartha senses Vasudeva taking in his confession as a tree takes in rain.",
+      "itemId": "sid-11-v-sx-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "and everything together all voices all goals all yearning all suffering all pleasure all that was good and evil all of this together was the world",
+      "sha1": "23e84d943a83e821438c54620aa12397976bc2e4",
+      "text": "And everything together, all voices, all goals, all yearning, all suffering, all pleasure, all that was good and evil, all of this together was the world",
+      "itemId": "sid-11-mw-ph-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "yes so it was everything came back which had not been suffered and solved up to its end the same pain was suffered over and over again",
+      "sha1": "3aa48969583e93c04bd89ce6ebe41f39762f32ea",
+      "text": "Yes, so it was, everything came back, which had not been suffered and solved up to its end, the same pain was suffered over and over again.",
+      "itemId": "sid-11-ws-ph-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he sensed how his pain his fears flowed over to him how his secret hope flowed over came back at him from his counterpart",
+      "sha1": "6d0c3525d13b9798e6aa0c4520529674a8c6b91a",
+      "text": "he sensed how his pain, his fears flowed over to him, how his secret hope flowed over, came back at him from his counterpart",
+      "itemId": "sid-11-wd-ph-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "while he spoke spoke for a long time while vasudeva was listening with a quiet face vasudeva s listening gave siddhartha a stronger sensation than ever before he sensed how his pain his fears flowed over to him how his secret hope flowed over came back at him from his counterpart",
+      "sha1": "5649d8a59d0157bf8a4c2848eddfa8e512b8f7fb",
+      "text": "While he spoke, spoke for a long time, while Vasudeva was listening with a quiet face, Vasudeva’s listening gave Siddhartha a stronger sensation than ever before, he sensed how his pain, his fears flowed over to him, how his secret hope flowed over, came back at him from his counterpart.",
+      "itemId": "sid-11-wd-ph-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "let his silent love and cheerfulness understanding and knowledge shine at him",
+      "sha1": "e4c52c61220a90350dfd1d177a7c05eee401af76",
+      "text": "let his silent love and cheerfulness, understanding and knowledge, shine at him",
+      "itemId": "sid-11-oo-ph-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "when he had finished talking vasudeva turned his friendly eyes which had grown slightly weak at him said nothing let his silent love and cheerfulness understanding and knowledge shine at him",
+      "sha1": "e61e260c017dc1058230cd3af233986f304973c8",
+      "text": "When he had finished talking, Vasudeva turned his friendly eyes, which had grown slightly weak, at him, said nothing, let his silent love and cheerfulness, understanding and knowledge, shine at him.",
+      "itemId": "sid-11-oo-ph-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he sees his father s face in the water",
+      "sha1": "fcfcc8d1e82cd3c7c9cbfb404a24634e6693486b",
+      "text": "He sees his father’s face in the water",
+      "itemId": "sid-11-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he confesses everything to vasudeva",
+      "sha1": "14267c87210d8db3c38e8cb543a247339f642261",
+      "text": "He confesses everything to Vasudeva",
+      "itemId": "sid-11-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "the two listen to the river together",
+      "sha1": "15f54c1addcb31f248d4606985c5bccded0ca4f5",
+      "text": "The two listen to the river together",
+      "itemId": "sid-11-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva leaves for the forests",
+      "sha1": "b41bfa9334dad5841d45fb7c0a48b980ea94834f",
+      "text": "Vasudeva leaves for the forests",
+      "itemId": "sid-11-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha envies fathers who have sons",
+      "sha1": "5fd5554bb1703472d885cabe273f84ed53372320",
+      "text": "Siddhartha envies fathers who have sons",
+      "itemId": "sid-11-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    }
+  ]
+}

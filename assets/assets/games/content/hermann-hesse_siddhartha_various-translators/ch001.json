@@ -20,9 +20,8 @@
   "quoteReuse": "A few text lines are deliberately reused as evidence across different tiers and formats (never twice within one tier); readers see only their own tier.",
   "dateEvidence": "2015 confirmed: Standard Ebooks colophon (live page and bundled epub) says \"The first edition of this ebook was released on May 16, 2015\"; epub dc:date 2015-05-16T21:19:06Z. The bundled epub is a later revision of that edition (released August 4, 2026, revision 33aff1c; dcterms:modified 2026-08-04); the reference cites the edition year 2015.",
   "editionNote": "Bundled text = Standard Ebooks 2015 edition (CC0) of the Olesch, Dreher, Coulter, Langer & Chaichenets translation; wording matches Project Gutenberg #2500. Edition spellings kept as printed (e.g. unsown, worser).",
-  "chapterLevelOpen": "M1 (Athena): HOUSE-GUIDE L39 vs L109/L110 on 988 for self-harm needs the guide owner to reconcile at curriculum level; no 988 is added to game items.",
   "answerRule": "Exactly one defensible answer per item at every tier; distractors plausible but clearly wrong from the text.",
-  "standardsNote": "PLACEHOLDER: standards are a provisional tier-to-band mapping (Sprite-Faun -> 9-10, Centaur+ -> 11-12; CCSS/IN codes unverified). Teacher-facing only; not final.",
+  "standardsNote": "Standards tags follow the house format typologies, checked by the standards reviewer on Nov 18, 2026. Sprite and Faun cards carry grade 9-10 codes; Centaur and above carry grade 11-12 codes. missingWord is RL.1 at every tier (RL.9-10.1 at Sprite and Faun, RL.11-12.1 above), whoSpoke RL.3, wordSense L.4 with the context-meaning Indiana code (RC.9 or RC.11), oddOneOut and verdict RL.1, and inOrder RL.9-10.5 with 9-10.RC.3 at Sprite and Faun, RL.3 with 11-12.RC.1 above. Teacher-facing only.",
   "excludeSentences": "Populated from Hephaestus's games-only filter siddhartha-ch02-gameExclude.json (make_game_exclude.py) via populate_exclude.py: sha1(norm(s)) of each unique normalized sentence in its excludeNormalized list (game item texts, the full chapter sentences containing our quotes, and overlapping lesson-quiz lines). The chapter-end quiz skips any sentence whose sha1(norm()) is listed. The 1,968-entry audit list siddhartha-ch02-excludeSentences.json is NOT used (it holds the whole chapter-end pool). Chapter numbering: his files count chapters from 1 (chapter 2); the app code and chapters/NNN.json count from 0 (chapterIndex 1). Re-run make_game_exclude.py, then rebuild, whenever items change.",
   "intentionalOverlaps": [],
   "inTextCitation": "(Hesse, 1922/2015, With the Samanas, para. N)",
@@ -566,10 +565,10 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.9-10.3"
+      "RL.9-10.5"
      ],
      "IN": [
-      "9-10.RC.1"
+      "9-10.RC.3"
      ]
     },
     "reviewedBy": "Penelope",
@@ -621,10 +620,10 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.9-10.3"
+      "RL.9-10.5"
      ],
      "IN": [
-      "9-10.RC.1"
+      "9-10.RC.3"
      ]
     },
     "reviewedBy": "Penelope",
@@ -676,10 +675,10 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.9-10.3"
+      "RL.9-10.5"
      ],
      "IN": [
-      "9-10.RC.1"
+      "9-10.RC.3"
      ]
     },
     "reviewedBy": "Penelope",
@@ -719,7 +718,7 @@
       "L.9-10.4"
      ],
      "IN": [
-      "9-10.RC.11"
+      "9-10.RC.9"
      ]
     },
     "reviewedBy": "Penelope (rewritten 2026-11-04, scripted checks only)",
@@ -759,7 +758,7 @@
       "L.9-10.4"
      ],
      "IN": [
-      "9-10.RC.11"
+      "9-10.RC.9"
      ]
     },
     "reviewedBy": "Penelope",
@@ -799,7 +798,7 @@
       "L.9-10.4"
      ],
      "IN": [
-      "9-10.RC.11"
+      "9-10.RC.9"
      ]
     },
     "reviewedBy": "Penelope (rewritten 2026-11-04, scripted checks only)",
@@ -836,7 +835,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.9-10.2"
+      "RL.9-10.1"
      ],
      "IN": [
       "9-10.RC.1"
@@ -876,7 +875,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.9-10.2"
+      "RL.9-10.1"
      ],
      "IN": [
       "9-10.RC.1"
@@ -916,7 +915,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.9-10.2"
+      "RL.9-10.1"
      ],
      "IN": [
       "9-10.RC.1"
@@ -1339,10 +1338,10 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.9-10.3"
+      "RL.9-10.5"
      ],
      "IN": [
-      "9-10.RC.1"
+      "9-10.RC.3"
      ]
     },
     "reviewedBy": "Penelope",
@@ -1394,10 +1393,10 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.9-10.3"
+      "RL.9-10.5"
      ],
      "IN": [
-      "9-10.RC.1"
+      "9-10.RC.3"
      ]
     },
     "reviewedBy": "Penelope",
@@ -1449,10 +1448,10 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.9-10.3"
+      "RL.9-10.5"
      ],
      "IN": [
-      "9-10.RC.1"
+      "9-10.RC.3"
      ]
     },
     "reviewedBy": "Penelope",
@@ -1492,7 +1491,7 @@
       "L.9-10.4"
      ],
      "IN": [
-      "9-10.RC.11"
+      "9-10.RC.9"
      ]
     },
     "reviewedBy": "Penelope",
@@ -1532,7 +1531,7 @@
       "L.9-10.4"
      ],
      "IN": [
-      "9-10.RC.11"
+      "9-10.RC.9"
      ]
     },
     "reviewedBy": "Penelope",
@@ -1572,7 +1571,7 @@
       "L.9-10.4"
      ],
      "IN": [
-      "9-10.RC.11"
+      "9-10.RC.9"
      ]
     },
     "reviewedBy": "Penelope",
@@ -1609,7 +1608,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.9-10.2"
+      "RL.9-10.1"
      ],
      "IN": [
       "9-10.RC.1"
@@ -1649,7 +1648,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.9-10.2"
+      "RL.9-10.1"
      ],
      "IN": [
       "9-10.RC.1"
@@ -1689,7 +1688,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.9-10.2"
+      "RL.9-10.1"
      ],
      "IN": [
       "9-10.RC.1"
@@ -2389,7 +2388,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.11-12.2"
+      "RL.11-12.1"
      ],
      "IN": [
       "11-12.RC.1"
@@ -2429,7 +2428,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.11-12.2"
+      "RL.11-12.1"
      ],
      "IN": [
       "11-12.RC.1"
@@ -2469,7 +2468,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.11-12.2"
+      "RL.11-12.1"
      ],
      "IN": [
       "11-12.RC.1"
@@ -2811,7 +2810,7 @@
     "tierMin": 3,
     "tierMax": 3,
     "para": 23,
-    "quote": "If you, Siddhartha, only would not bother your friend with this kind of talk!",
+    "quote": "Truly, your words stir up fear in my heart.",
     "options": null,
     "answer": 1,
     "speakers": [
@@ -3205,7 +3204,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.11-12.2"
+      "RL.11-12.1"
      ],
      "IN": [
       "11-12.RC.1"
@@ -3243,7 +3242,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.11-12.2"
+      "RL.11-12.1"
      ],
      "IN": [
       "11-12.RC.1"
@@ -3281,7 +3280,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.11-12.2"
+      "RL.11-12.1"
      ],
      "IN": [
       "11-12.RC.1"
@@ -3967,7 +3966,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.11-12.2"
+      "RL.11-12.1"
      ],
      "IN": [
       "11-12.RC.1"
@@ -4005,7 +4004,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.11-12.2"
+      "RL.11-12.1"
      ],
      "IN": [
       "11-12.RC.1"
@@ -4043,7 +4042,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.11-12.2"
+      "RL.11-12.1"
      ],
      "IN": [
       "11-12.RC.1"
@@ -4366,7 +4365,7 @@
     "tierMin": 5,
     "tierMax": 5,
     "para": 35,
-    "quote": "Mock me if you like, Siddhartha!",
+    "quote": "But have you not also developed a desire, an eagerness, to hear these teachings?",
     "options": null,
     "answer": 1,
     "speakers": [
@@ -4737,7 +4736,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.11-12.2"
+      "RL.11-12.1"
      ],
      "IN": [
       "11-12.RC.1"
@@ -4775,7 +4774,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.11-12.2"
+      "RL.11-12.1"
      ],
      "IN": [
       "11-12.RC.1"
@@ -4813,7 +4812,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.11-12.2"
+      "RL.11-12.1"
      ],
      "IN": [
       "11-12.RC.1"
@@ -5418,7 +5417,7 @@
     "link": null,
     "verdict": null,
     "evidencePara": 23,
-    "explain": "Govinda lifts his hands as he pleads.",
+    "explain": "Govinda lifts his hands as he pleads. (The edition prints ‘rose’; today: raised.)",
     "contentFlag": null,
     "roundSlot": null,
     "optionalBonus": false,
@@ -5502,7 +5501,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.11-12.2"
+      "RL.11-12.1"
      ],
      "IN": [
       "11-12.RC.1"
@@ -5540,7 +5539,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.11-12.2"
+      "RL.11-12.1"
      ],
      "IN": [
       "11-12.RC.1"
@@ -5578,7 +5577,7 @@
     "lang": "en",
     "standards": {
      "ccss": [
-      "RL.11-12.2"
+      "RL.11-12.1"
      ],
      "IN": [
       "11-12.RC.1"

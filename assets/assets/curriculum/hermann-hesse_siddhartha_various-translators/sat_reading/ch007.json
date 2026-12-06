@@ -4,10 +4,6 @@
  "schema": 1,
  "readNotes": "Pilot batch 2 (Nov 4 2026). Full text read first. Ledger reuse allowed for reader items (Brandon, Nov 4 3:58 PM). Distractors from chapters 0-7 only. Suicide theme handled factually.",
  "passages": {
-  "w1": {
-   "chapter": 7,
-   "text": "Siddhartha was deeply shocked. So this was how things were with him, so doomed was he, so much he had lost his way and was forsaken by all knowledge, that he had been able to seek death, that this wish, this wish of a child, had been able to grow in him: to find rest by annihilating his body! What all agony of these recent times, all sobering realizations, all desperation had not brought about, this was brought on by this moment, when the Om entered his consciousness: he became aware of himself in his misery and in his error. Om! he spoke to himself: Om! and again he knew about Brahman, knew about the indestructibility of life, knew about all that is divine, which he had forgotten."
-  },
   "w2": {
    "chapter": 7,
    "text": "Then, out of remote areas of his soul, out of past times of his now weary life, a sound stirred up. It was a word, a syllable, which he, without thinking, with a slurred voice, spoke to himself, the old word which is the beginning and the end of all prayers of the Brahmins, the holy Om, which roughly means \"that what is perfect\" or \"the completion.\" And in the moment when the sound of Om touched Siddhartha's ear, his dormant spirit suddenly woke up and realized the foolishness of his actions."
@@ -74,7 +70,8 @@
     ],
     "explanation": "When \"the sound of Om touched Siddhartha's ear, his dormant spirit suddenly woke up and realized the foolishness of his actions.\" No ferryman calls here. He remembers Om rather than forgetting it. He speaks the word \"without thinking,\" not as a planned prayer to the gods.",
     "id": "A1",
-    "answer": 3
+    "answer": 3,
+    "skill": "CID"
    },
    {
     "type": "DT",
@@ -91,7 +88,8 @@
     ],
     "explanation": "The passage says \"he felt as if ten years had passed.\" A few minutes reverses this, and he is by the river, not in the city. Sickness and fear are not described; he wakes to trees and sky. Hunger comes later and anger is not mentioned.",
     "id": "A2",
-    "answer": 3
+    "answer": 3,
+    "skill": "CID"
    },
    {
     "type": "WIC",
@@ -109,7 +107,8 @@
     "explanation": "\"His dormant spirit suddenly woke up,\" so dormant means sleeping or inactive. \"Wide awake\" is what it becomes, not what it was. \"Dead\" goes too far, since it can wake. \"Angry\" has no support in the passage. The word describes the part of him that had been asleep and now wakes at Om.",
     "word": "dormant",
     "id": "A3",
-    "answer": 3
+    "answer": 3,
+    "skill": "WIC"
    },
    {
     "type": "IN",
@@ -126,7 +125,8 @@
     ],
     "explanation": "He sat \"for a long time\" waiting for the stranger to wake, though \"he did not know him,\" showing care. Nothing suggests suspicion. He is on a pilgrimage, not lost. He does not know the man is Siddhartha, so he is not looking for him.",
     "id": "A4",
-    "answer": 2
+    "answer": 2,
+    "skill": "INF"
    },
    {
     "type": "CE",
@@ -143,7 +143,8 @@
     ],
     "explanation": "The passage says \"now, they had abandoned him, none of them was his any more, neither fasting, nor waiting, nor thinking.\" \"Mastered them better than ever\" reverses this. Govinda is not taught anything. \"Neither... nor... nor\" shows all three are lost, not only fasting.",
     "id": "A5",
-    "answer": 0
+    "answer": 0,
+    "skill": "CID"
    },
    {
     "type": "CE",
@@ -161,7 +162,8 @@
     "explanation": "Only \"they had abandoned him, none of them was his any more\" says what became of the feats. The \"boasted of three things\" line recalls the past. \"These had been his possession\" describes what they once were. \"With sadness... he thought\" shows his mood, not their loss.",
     "pair": "A5",
     "id": "A6",
-    "answer": 0
+    "answer": 0,
+    "skill": "CET"
    },
    {
     "type": "SP",
@@ -178,7 +180,8 @@
     ],
     "explanation": "He says \"Things are going downhill with you!\" then sees the river \"going downhill... singing and being happy,\" mirroring his fate with joy. No danger is stressed; he \"smiled at the river.\" No waterfall is named. The detail is about mood, not tiredness.",
     "id": "A7",
-    "answer": 1
+    "answer": 1,
+    "skill": "TSP"
    },
    {
     "type": "CI",
@@ -195,7 +198,8 @@
     ],
     "explanation": "He is \"starting again at the beginning and as a child,\" and he \"felt a great urge to laugh.\" He does not plan to return for riches. His \"strength is fading\" and his hair is \"half gray.\" He says \"I have learned nothing,\" so he does not recall all his learning.",
     "id": "A8",
-    "answer": 1
+    "answer": 1,
+    "skill": "CID"
    },
    {
     "type": "DT",
@@ -212,7 +216,8 @@
     ],
     "explanation": "He says, \"I'm wearing them, because I have been a rich man.\" Theft is never mentioned. Govinda remarks on the clothes but did not give them. No wedding is mentioned; he says he is on a pilgrimage. He answers Govinda plainly, explaining his fine clothes by his past as a rich man.",
     "id": "A9",
-    "answer": 0
+    "answer": 0,
+    "skill": "CID"
    },
    {
     "type": "WIC",
@@ -230,7 +235,8 @@
     "explanation": "He perceives \"the voice and the parable of the moving water,\" and the river seems to have \"something special to tell him,\" so a parable is something that teaches. The noise of water is its \"voice,\" not its parable. A boat and a prayer do not fit.",
     "word": "parable",
     "id": "A10",
-    "answer": 2
+    "answer": 2,
+    "skill": "WIC"
    },
    {
     "type": "IN",
@@ -247,24 +253,8 @@
     ],
     "explanation": "He knew it long ago but has \"experienced only now,\" and now knows it \"in my eyes, in my heart, in my stomach.\" Childhood knowledge was not enough. He says riches \"do not belong to the good things.\" He clearly knows something now.",
     "id": "A11",
-    "answer": 2
-   },
-   {
-    "type": "FL",
-    "difficulty": 2,
-    "passages": [
-     "w1"
-    ],
-    "prompt": "The phrase \"this wish of a child\" suggests that Siddhartha now sees his wish as",
-    "options": [
-     "a childhood game",
-     "foolish and immature",
-     "innocent and sweet",
-     "wise beyond his years"
-    ],
-    "explanation": "He is \"deeply shocked\" and calls it \"this wish of a child,\" so he now judges it foolish and immature. \"Innocent and sweet\" misses the shock and the word \"error.\" \"Wise beyond his years\" reverses his judgment. \"A childhood game\" takes \"child\" literally; the phrase describes his recent wish, not his boyhood.",
-    "id": "A12",
-    "answer": 1
+    "answer": 2,
+    "skill": "INF"
    }
   ],
   "B": [
@@ -283,7 +273,8 @@
     ],
     "explanation": "The passage says \"Too much knowledge had held him back, too many holy verses, too many sacrificial rules.\" It says he was \"always working the most,\" so too little effort is wrong. His father's anger and Kamala's love are not named as causes here.",
     "id": "B1",
-    "answer": 1
+    "answer": 1,
+    "skill": "CID"
    },
    {
     "type": "WIC",
@@ -301,7 +292,8 @@
     "explanation": "\"Full of arrogance, he had been, always the smartest... always one step ahead,\" so arrogance means pride. Modesty is its opposite. \"Fear\" is not described. \"Knowledge\" is what fed his pride, but the word names the attitude, not the learning.",
     "word": "arrogance",
     "id": "B2",
-    "answer": 3
+    "answer": 3,
+    "skill": "WIC"
    },
    {
     "type": "IN",
@@ -318,7 +310,8 @@
     ],
     "explanation": "He says \"Not eternal is the world of appearances\" and that he wears the clothes because \"I have been a rich man,\" so they reflect his past. \"Have been\" shows he is no longer rich. Nothing says they are borrowed. Govinda notes that his hair is not a Samana's.",
     "id": "B3",
-    "answer": 0
+    "answer": 0,
+    "skill": "INF"
    },
    {
     "type": "CE",
@@ -335,7 +328,8 @@
     ],
     "explanation": "He exclaims \"Oh how good is it to have fled, to have become free!\" Riches are what he fled. Govinda is not mentioned. Fasting is not mentioned in this passage; he celebrates freedom and fresh air. His joy comes from having left the city behind and being free again.",
     "id": "B4",
-    "answer": 3
+    "answer": 3,
+    "skill": "CID"
    },
    {
     "type": "CE",
@@ -353,7 +347,8 @@
     "explanation": "Only \"how good is it to have fled, to have become free\" states what he celebrates. The sleep and Om lines are possible sources he wonders about, not his celebration. \"Where from did you get this happiness?\" asks a question without answering it.",
     "pair": "B4",
     "id": "B5",
-    "answer": 3
+    "answer": 3,
+    "skill": "CET"
    },
    {
     "type": "SP",
@@ -370,7 +365,8 @@
     ],
     "explanation": "His past seemed \"covered by a veil, infinitely distant, infinitely far away, infinitely meaningless,\" and the repeated word stresses how remote it now feels. No exact time is given; he only \"felt as if ten years had passed.\" Govinda does not appear here. The place is \"trees and the sky above him,\" named outside this phrase.",
     "id": "B6",
-    "answer": 2
+    "answer": 2,
+    "skill": "TSP"
    },
    {
     "type": "CI",
@@ -387,7 +383,8 @@
     ],
     "explanation": "He feels the river \"had something special to tell him\" and decides \"not to leave it very soon.\" He feels \"deep love\" for it, not fear. No boat is built. The ferryman does not appear in this passage. He feels drawn to the river and decides to stay beside it to learn from it.",
     "id": "B7",
-    "answer": 2
+    "answer": 2,
+    "skill": "CID"
    },
    {
     "type": "WIC",
@@ -405,7 +402,8 @@
     "explanation": "\"How wondrous is this!\" expresses his surprise at starting over like a child, so it means amazing. \"Dull and ordinary\" reverses his surprise. He wants \"to laugh,\" so \"frightening\" and \"sad\" do not fit. The word describes how amazing the ordinary morning now seems to him after his sleep.",
     "word": "wondrous",
     "id": "B8",
-    "answer": 1
+    "answer": 1,
+    "skill": "WIC"
    },
    {
     "type": "SP",
@@ -422,24 +420,8 @@
     ],
     "explanation": "Dashes separate and stress each feat, his \"possession, his power and strength.\" They do not show forgetting. Kamala is the listener in the memory, not linked by the dashes. No one is speaking aloud here. The dashes mark each feat separately, stressing how completely he has lost all three.",
     "id": "B9",
-    "answer": 2
-   },
-   {
-    "type": "IN",
-    "difficulty": 6,
-    "passages": [
-     "w1"
-    ],
-    "prompt": "The passage suggests that, as he speaks Om, Siddhartha",
-    "options": [
-     "recovers knowledge he had forgotten",
-     "feels ashamed of being a Brahmin",
-     "forgets all he knew of Brahman",
-     "decides to leave the river right away"
-    ],
-    "explanation": "\"Om! he spoke to himself... and again he knew about Brahman... which he had forgotten,\" so he recovers lost knowledge. He does not forget Brahman; he remembers it. Nothing shows shame at being a Brahmin; Om is the Brahmins' holy word. He does not leave the river; he soon sleeps beneath the coconut tree.",
-    "id": "B10",
-    "answer": 0
+    "answer": 2,
+    "skill": "TSP"
    },
    {
     "type": "TPV",
@@ -456,7 +438,8 @@
     ],
     "explanation": "\"Now, he thought\" introduces his own words, and the narrator continues his reflections, so they are his thoughts. Govinda has left. The ferryman does not appear. The passage concerns his present, not a summary of childhood. The passage gives his own reflections, sometimes in direct speech to himself by the river.",
     "id": "B11",
-    "answer": 0
+    "answer": 0,
+    "skill": "TSP"
    },
    {
     "type": "CT",
@@ -474,7 +457,8 @@
     ],
     "explanation": "In Passage 1 Om wakes his spirit; in Passage 2 he sleeps deeply \"without dreams\" and wakes changed. He does sleep. He does not wander into the forest. He wakes by the river, not in the city. The second passage shows Om bringing him rest and renewal instead of death.",
     "id": "B12",
-    "answer": 1
+    "answer": 1,
+    "skill": "CTC"
    }
   ],
   "C": [
@@ -493,7 +477,8 @@
     ],
     "explanation": "\"Into this arrogance, into this spirituality, his self had retreated, there it sat firmly and grew, while he thought he would kill it by fasting.\" Fasting did not kill it. He \"fought this self in vain,\" so he tried. Strict teachers are not named as the reason.",
     "id": "C1",
-    "answer": 1
+    "answer": 1,
+    "skill": "CID"
    },
    {
     "type": "IN",
@@ -510,7 +495,8 @@
     ],
     "explanation": "He \"laughed about it\" and smiled at the river, suggesting acceptance. Govinda is gone and not mocked here. Nothing suggests madness; he reflects calmly. He is glad the river goes \"downhill,\" not planning to climb. He laughs at his fall because he now accepts it as part of his path.",
     "id": "C2",
-    "answer": 0
+    "answer": 0,
+    "skill": "INF"
    },
    {
     "type": "SP",
@@ -527,7 +513,8 @@
     ],
     "explanation": "He knew long ago that lust and riches are not good, but only now experienced it, distinguishing knowing from living. He has not forgotten it. Govinda is not compared. He says riches \"do not belong to the good things.\" The contrast shows that real knowledge comes only from living through an experience oneself, not from hearing about it.",
     "id": "C3",
-    "answer": 2
+    "answer": 2,
+    "skill": "TSP"
    },
    {
     "type": "CE",
@@ -544,7 +531,8 @@
     ],
     "explanation": "Siddhartha \"recognised this monk as Govinda,\" but \"Govinda did not recognise him.\" They do not both recognise each other. Siddhartha does know him. Govinda, not Siddhartha, is the one who fails. Govinda's failure to recognise his friend sets up the gentle irony of their meeting by the river.",
     "id": "C4",
-    "answer": 0
+    "answer": 0,
+    "skill": "CID"
    },
    {
     "type": "CE",
@@ -562,7 +550,8 @@
     "explanation": "Only \"Govinda did not recognise him\" gives Govinda's failure to know him. \"Govinda had aged\" describes his looks. \"Happy to find him awake\" shows care, not recognition. \"He observed the man\" describes looking, not who knew whom. The chosen line shows directly that Govinda does not know who Siddhartha is.",
     "pair": "C4",
     "id": "C5",
-    "answer": 3
+    "answer": 3,
+    "skill": "CET"
    },
    {
     "type": "WIC",
@@ -580,7 +569,8 @@
     "explanation": "His sleep was \"a submergence and complete entering into Om,\" so it means complete immersion. Rising out of water is the opposite. \"Silence\" and \"a serious mistake\" do not match \"complete entering into.\" The word describes his long sleep as a deep sinking into Om, \"the nameless, the perfected.\"",
     "word": "submergence",
     "id": "C6",
-    "answer": 3
+    "answer": 3,
+    "skill": "WIC"
    },
    {
     "type": "FL",
@@ -597,7 +587,8 @@
     ],
     "explanation": "Giving the river \"something special to tell him\" treats it as a teacher, linked to \"the parable of the moving water.\" It is a feeling (\"It seemed to him\"), not a person in disguise. No words are heard. He is awake and cheerful.",
     "id": "C7",
-    "answer": 3
+    "answer": 3,
+    "skill": "INF"
    },
    {
     "type": "IN",
@@ -614,7 +605,8 @@
     ],
     "explanation": "His three feats \"had been his possession, his power and strength, his solid staff,\" and now \"they had abandoned him,\" so he has lost the powers he relied on. Having lost them, he is no greater Samana. He is nobody's servant, and nothing makes him a merchant like Kamaswami; he is alone and hungry.",
     "id": "C8",
-    "answer": 1
+    "answer": 1,
+    "skill": "INF"
    },
    {
     "type": "SP",
@@ -629,9 +621,10 @@
      "convey a rush of joy at being free",
      "show regret"
     ],
-    "explanation": "The exclamations celebrate fresh air after fleeing, conveying joy. The city, with its perfumes and wine, was the opposite. No warning is given. He shows delight, not regret. Each exclamation shows how fresh and new the world feels to him now that he is free of the city.",
+    "explanation": "The exclamations celebrate fresh air after fleeing, conveying joy. The city, with its perfumes and wine, was the opposite. No warning is given. He shows delight, not regret. Each exclamation shows how fresh and new the world feels to him now that he is free of the city. (By the River, paragraph 44.)",
     "id": "C9",
-    "answer": 2
+    "answer": 2,
+    "skill": "TSP"
    },
    {
     "type": "TPV",
@@ -646,27 +639,10 @@
      "explain his changed appearance as part of a larger truth",
      "describe the weather"
     ],
-    "explanation": "He uses a general truth to explain why clothes and hair change, making his appearance part of a larger idea. He does not insult Govinda's robe. No weather is described. He asks for nothing. He presents the change in his clothes and hair as an example of the impermanence of all appearances.",
+    "explanation": "He uses a general truth to explain why clothes and hair change, making his appearance part of a larger idea. He does not insult Govinda's robe. No weather is described. He asks for nothing. He presents the change in his clothes and hair as an example of the impermanence of all appearances. (By the River, paragraph 31.)",
     "id": "C10",
-    "answer": 2
-   },
-   {
-    "type": "CT",
-    "difficulty": 13,
-    "passages": [
-     "w2",
-     "w1"
-    ],
-    "prompt": "How does Passage 2 develop the moment described in Passage 1?",
-    "options": [
-     "It shows him shocked at his error and remembering what he had forgotten.",
-     "It shows him deciding at once to return to the city and to his old life.",
-     "It shows Govinda arriving to comfort him.",
-     "It shows him forgetting the word Om again."
-    ],
-    "explanation": "In Passage 1 Om wakes his spirit to \"the foolishness of his actions\"; Passage 2 shows him \"deeply shocked,\" aware \"of himself in his misery and in his error,\" and again knowing what \"he had forgotten.\" He does not return to the city. Govinda does not appear here. He repeats \"Om!\" rather than forgetting it.",
-    "id": "C11",
-    "answer": 0
+    "answer": 2,
+    "skill": "TSP"
    },
    {
     "type": "CT",
@@ -684,7 +660,8 @@
     ],
     "explanation": "Passage 1 mourns losing fasting, waiting and thinking; Passage 2 says his self hid in spiritual pride he fed \"by fasting and penance,\" so the loss freed him. The feats were not the path. Kamala is not blamed. Passage 2 explains rather than ignores the change.",
     "id": "C12",
-    "answer": 1
+    "answer": 1,
+    "skill": "CTC"
    }
   ]
  }

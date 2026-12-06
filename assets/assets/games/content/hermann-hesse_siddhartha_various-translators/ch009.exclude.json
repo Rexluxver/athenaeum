@@ -1,0 +1,680 @@
+{
+  "bookId": "hermann-hesse_siddhartha_various-translators",
+  "chapter": 10,
+  "chapterIndex0": 9,
+  "chapterConvention": "'chapter' is 1-based (chapterNumber); the Dart code counts from 0 (chapterIndex0).",
+  "role": "FILTER for the chapter-end quiz: drop a candidate sentence s if norm(s) is in excludeNormalized (exact set lookup).",
+  "normalizationPython": "unicodedata.normalize('NFKC',s) -> curly quotes to straight, dashes to space -> '__+'->' _ ' -> casefold -> REPLACE non-[\\w\\s] with a space -> collapse spaces",
+  "generatedBy": "siddhartha_rof_build.py (2026-11-18)",
+  "counts": {
+    "entries": 74,
+    "excludeNormalized": 70,
+    "gameItems": 35
+  },
+  "excludeNormalized": [
+    "a small basket woven out of bast of two colours in which the ferrymen kept those copper and silver coins which they received as a fare",
+    "accustomed to finer food to a soft bed accustomed to giving orders to servants",
+    "bring him into the city bring him into his mother s house there ll still be servants around give him to them",
+    "but him you shall let run along my friend he is no child any more he knows how to get around",
+    "but this was a knowledge he could not act upon stronger than the knowledge was his love for the boy stronger was his tenderness his fear to lose him",
+    "by means of teachings prayer admonition",
+    "deeply he felt the love for the runaway in his heart like a wound",
+    "deeply he felt the love for the runaway in his heart like a wound and he felt at the same time that this wound had not been given to him in order to turn the knife in it that it had to become a blossom and had to shine",
+    "did not want to do any work did not pay his respect to the old men stole from vasudeva s fruit trees",
+    "don t you force him the arrogant and pampered boy to live in a hut with two old banana eaters to whom even rice is a delicacy",
+    "don t you force him the arrogant and pampered boy to live in a hut with two old banana eaters to whom even rice is a delicacy whose thoughts can t be his whose hearts are old and quiet and beat in a different pace than his",
+    "for him to answer every naughtiness with a smile every insult with friendliness",
+    "from this petrified state he was awoken by a hand touching his shoulder",
+    "give me some more time my dear see i m fighting for him i m seeking to win his heart",
+    "he displayed a proud and stubbornly disobedient heart",
+    "he is no child any more he knows how to get around",
+    "he thought the boy would have thrown away or broken the oar in order to get even and in order to keep them from following him",
+    "he was a good man this father a good kind soft man perhaps a very devout man perhaps a saint",
+    "he was a good man this father a good kind soft man perhaps a very devout man perhaps a saint all these were no attributes which could win the boy over",
+    "he was bored by this father who kept him prisoner here in this miserable hut of his he was bored by him and for him to answer every naughtiness with a smile every insult with friendliness every viciousness with kindness this very thing was the hated trick of this old sneak",
+    "it might have been possible that the oar of our boat got lost",
+    "neither one talked about what had happened today neither one mentioned the boy s name",
+    "neither one talked about what had happened today neither one mentioned the boy s name neither one spoke about him running away neither one spoke about the wound",
+    "not a small one his pain will be after all his heart is proud and hard people like this have to suffer a lot err a lot do much injustice burden themselves with much sin",
+    "pale he sat for many days by the hill of the dead did not want to eat",
+    "pale he sat for many days by the hill of the dead did not want to eat gave no open look did not open his heart met his fate with resistance and denial",
+    "people like this have to suffer a lot err a lot do much injustice burden themselves with much sin",
+    "quoth vasudeva bring him into the city bring him into his mother s house there ll still be servants around give him to them",
+    "siddhartha and vasudeva talk for hours about the boy",
+    "siddhartha cannot give up the boy",
+    "siddhartha follows him to the city",
+    "siddhartha realizes the boy took the oar to keep them from following",
+    "siddhartha sees the boat lying by the opposite bank",
+    "siddhartha stands at the gate of the old garden",
+    "siddhartha stops at the gate of kamala s old garden",
+    "siddhartha waits patiently for his son",
+    "since time had passed on in the meantime and the boy remained a stranger and in a gloomy disposition since he displayed a proud and stubbornly disobedient heart did not want to do any work did not pay his respect to the old men stole from vasudeva s fruit trees then siddhartha began to understand that his son had not brought him happiness and peace but suffering and worry",
+    "slowly he also saw and understood that the eleven year old was a pampered boy a mother s boy and that he had grown up in the habits of rich people accustomed to finer food to a soft bed accustomed to giving orders to servants",
+    "stronger than the knowledge was his love for the boy stronger was his tenderness his fear to lose him",
+    "that the eleven year old was a pampered boy a mother s boy",
+    "that young bird is accustomed to a different life to a different nest",
+    "the boat had also disappeared siddhartha saw it lying by the opposite bank",
+    "the boy attends his mother s funeral and stays gloomy",
+    "the boy is gloomy at his mother s funeral",
+    "the boy runs away",
+    "the boy runs away with the coins",
+    "the boy runs away with the ferrymen s coins",
+    "the boy shouts that he will not obey",
+    "the boy turns against his father",
+    "the boy would have thrown away or broken the oar in order to get even and in order to keep them from following him",
+    "the past rose up in his soul again he saw himself standing there young a bearded naked samana his hair full of dust",
+    "the two build a raft to cross the river",
+    "they were both masters of patience",
+    "this he had learned by the river this one thing waiting having patience listening attentively",
+    "this pleasure also had to be atoned for this pain also had to be endured",
+    "this pleasure also had to be atoned for this pain also had to be endured these foolish acts also had to be committed",
+    "vasudeva advises siddhartha to let the boy go",
+    "vasudeva advises taking the boy to the city",
+    "vasudeva compares love with water and rocks",
+    "vasudeva finds siddhartha by the garden gate",
+    "vasudeva said it might have been possible that the oar of our boat got lost",
+    "vasudeva says he took the axe to fight the boy",
+    "vasudeva says the boy is no longer a child",
+    "vasudeva tells him to take the boy to the city",
+    "water stronger than rocks love stronger than force",
+    "what had also disappeared was a small basket woven out of bast of two colours in which the ferrymen kept those copper and silver coins which they received as a fare",
+    "won t he become exuberant won t he lose himself to pleasure and power won t he repeat all of his father s mistakes",
+    "won t he become exuberant won t he lose himself to pleasure and power won t he repeat all of his father s mistakes won t he perhaps get entirely lost in sansara",
+    "you cannot love she had said to him and he had agreed with her",
+    "you don t force him don t beat him don t give him orders because you know that soft is stronger than hard water stronger than rocks love stronger than force"
+  ],
+  "entries": [
+    {
+      "norm": "pale he sat for many days by the hill of the dead did not want to eat",
+      "sha1": "77fd00723fda5fb205c472c7aa891b464981aa6b",
+      "text": "Pale, he sat for many days by the hill of the dead, did not want to eat",
+      "itemId": "sid-10-mw-sp-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "pale he sat for many days by the hill of the dead did not want to eat gave no open look did not open his heart met his fate with resistance and denial",
+      "sha1": "61e9d56cc22774df3eb71200a83febf0dd134850",
+      "text": "Pale, he sat for many days by the hill of the dead, did not want to eat, gave no open look, did not open his heart, met his fate with resistance and denial.",
+      "itemId": "sid-10-mw-sp-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "but him you shall let run along my friend he is no child any more he knows how to get around",
+      "sha1": "ce2ce8676eba484d15b2f64fc89b0d99fe21f302",
+      "text": "But him, you shall let run along, my friend, he is no child any more, he knows how to get around.",
+      "itemId": "sid-10-ws-sp-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he displayed a proud and stubbornly disobedient heart",
+      "sha1": "1750b8bc732ad2f6d4a10f331338bf9c9fff6d64",
+      "text": "he displayed a proud and stubbornly disobedient heart",
+      "itemId": "sid-10-wd-sp-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "since time had passed on in the meantime and the boy remained a stranger and in a gloomy disposition since he displayed a proud and stubbornly disobedient heart did not want to do any work did not pay his respect to the old men stole from vasudeva s fruit trees then siddhartha began to understand that his son had not brought him happiness and peace but suffering and worry",
+      "sha1": "299f9d710c40c8c27596c65aaa956e4df8020f5f",
+      "text": "Since time had passed on in the meantime, and the boy remained a stranger and in a gloomy disposition, since he displayed a proud and stubbornly disobedient heart, did not want to do any work, did not pay his respect to the old men, stole from Vasudeva’s fruit trees, then Siddhartha began to understand that his son had not brought him happiness and peace, but suffering and worry.",
+      "itemId": "sid-10-wd-sp-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha stops at the gate of kamala s old garden",
+      "sha1": "5cab862bdb1a0a2f70ca472ad034c489ac804c7d",
+      "text": "Siddhartha stops at the gate of Kamala's old garden",
+      "itemId": "sid-10-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "the boy attends his mother s funeral and stays gloomy",
+      "sha1": "c9d208d0b539abfdae8d12485eaa674d7b605e7f",
+      "text": "The boy attends his mother's funeral and stays gloomy",
+      "itemId": "sid-10-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "the boy runs away with the ferrymen s coins",
+      "sha1": "da7e9bdb45be7247f5e7bcd97ecde67a3257737f",
+      "text": "The boy runs away with the ferrymen's coins",
+      "itemId": "sid-10-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "the boat had also disappeared siddhartha saw it lying by the opposite bank",
+      "sha1": "fbd1e968f5a057e0e4c249e6cc5ae03ffd4341fc",
+      "text": "The boat had also disappeared, Siddhartha saw it lying by the opposite bank.",
+      "itemId": "sid-10-v-sp-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha sees the boat lying by the opposite bank",
+      "sha1": "b1f33f26d53c18bd50bd285069cc8febd791a53c",
+      "text": "Siddhartha sees the boat lying by the opposite bank.",
+      "itemId": "sid-10-v-sp-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "water stronger than rocks love stronger than force",
+      "sha1": "26d479ab20ffa54bd8c5ef2ed15c1d9daec5cdf2",
+      "text": "water stronger than rocks, love stronger than force",
+      "itemId": "sid-10-mw-fa-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "you don t force him don t beat him don t give him orders because you know that soft is stronger than hard water stronger than rocks love stronger than force",
+      "sha1": "27185eaa5208f74d2d25c65014b2dbd97640aafb",
+      "text": "You don’t force him, don’t beat him, don’t give him orders, because you know that ‘soft’ is stronger than ‘hard,’ water stronger than rocks, love stronger than force.",
+      "itemId": "sid-10-mw-fa-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "bring him into the city bring him into his mother s house there ll still be servants around give him to them",
+      "sha1": "bda4750939f0cf68f81769afe281233cd6e52db0",
+      "text": "Bring him into the city, bring him into his mother’s house, there’ll still be servants around, give him to them.",
+      "itemId": "sid-10-ws-fa-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "quoth vasudeva bring him into the city bring him into his mother s house there ll still be servants around give him to them",
+      "sha1": "0f85e7a48b955367db29993d3f5c10c7933b6970",
+      "text": "Quoth Vasudeva: “Bring him into the city, bring him into his mother’s house, there’ll still be servants around, give him to them.",
+      "itemId": "sid-10-ws-fa-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "accustomed to finer food to a soft bed accustomed to giving orders to servants",
+      "sha1": "abaad9e85da82b13a5a959b89bc1df3b938f2cfa",
+      "text": "accustomed to finer food, to a soft bed, accustomed to giving orders to servants",
+      "itemId": "sid-10-oo-fa-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "slowly he also saw and understood that the eleven year old was a pampered boy a mother s boy and that he had grown up in the habits of rich people accustomed to finer food to a soft bed accustomed to giving orders to servants",
+      "sha1": "233375cc0a7e8d3eabd6d2e377e39f46dd75a52a",
+      "text": "Slowly, he also saw and understood that the eleven-year-old was a pampered boy, a mother’s boy, and that he had grown up in the habits of rich people, accustomed to finer food, to a soft bed, accustomed to giving orders to servants.",
+      "itemId": "sid-10-oo-fa-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "the boy runs away",
+      "sha1": "bbc7f8a0a4aebd3022e8f82ec19a70d95609a4b3",
+      "text": "The boy runs away",
+      "itemId": "sid-10-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva advises taking the boy to the city",
+      "sha1": "4dd2441ceda21fe99b500a268cf520694198be37",
+      "text": "Vasudeva advises taking the boy to the city",
+      "itemId": "sid-10-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "the boy shouts that he will not obey",
+      "sha1": "8127b92f4d5cf44191d99fc25bd77397f1ebb62e",
+      "text": "The boy shouts that he will not obey",
+      "itemId": "sid-10-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "it might have been possible that the oar of our boat got lost",
+      "sha1": "6dde2b538c203c10e5a0fd18f40b1c89049bf8de",
+      "text": "It might have been possible that the oar of our boat got lost.",
+      "itemId": "sid-10-v-fa-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva said it might have been possible that the oar of our boat got lost",
+      "sha1": "3dfca9c6c0897d34eeba8b9b96680d1698a73f19",
+      "text": "Vasudeva said: “It might have been possible that the oar of our boat got lost.”",
+      "itemId": "sid-10-v-fa-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva says he took the axe to fight the boy",
+      "sha1": "9b7107adf6942fcef3705fa773007fa6f2fcb76c",
+      "text": "Vasudeva says he took the axe to fight the boy.",
+      "itemId": "sid-10-v-fa-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "they were both masters of patience",
+      "sha1": "630f0438a6a439bedf938c7dd6f5fb74005ce317",
+      "text": "They were both masters of patience.",
+      "itemId": "sid-10-mw-ce-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "won t he become exuberant won t he lose himself to pleasure and power won t he repeat all of his father s mistakes",
+      "sha1": "8863ebfc1f55d4d116eb716d91870afd699dc53a",
+      "text": "Won’t he become exuberant, won’t he lose himself to pleasure and power, won’t he repeat all of his father’s mistakes",
+      "itemId": "sid-10-ws-ce-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "won t he become exuberant won t he lose himself to pleasure and power won t he repeat all of his father s mistakes won t he perhaps get entirely lost in sansara",
+      "sha1": "695e53991e03bb6590202294a022d8e413dc5cfc",
+      "text": "Won’t he become exuberant, won’t he lose himself to pleasure and power, won’t he repeat all of his father’s mistakes, won’t he perhaps get entirely lost in Sansara?”",
+      "itemId": "sid-10-ws-ce-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "for him to answer every naughtiness with a smile every insult with friendliness",
+      "sha1": "c38b522591df972fb299cd72396d0840d38b1636",
+      "text": "for him to answer every naughtiness with a smile, every insult with friendliness",
+      "itemId": "sid-10-wd-ce-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he was bored by this father who kept him prisoner here in this miserable hut of his he was bored by him and for him to answer every naughtiness with a smile every insult with friendliness every viciousness with kindness this very thing was the hated trick of this old sneak",
+      "sha1": "6090e1fe52e24beb28c7e93744233443ca89c50b",
+      "text": "He was bored by this father, who kept him prisoner here in this miserable hut of his, he was bored by him, and for him to answer every naughtiness with a smile, every insult with friendliness, every viciousness with kindness, this very thing was the hated trick of this old sneak.",
+      "itemId": "sid-10-wd-ce-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "the boy runs away",
+      "sha1": "bbc7f8a0a4aebd3022e8f82ec19a70d95609a4b3",
+      "text": "The boy runs away",
+      "itemId": "sid-10-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "the two build a raft to cross the river",
+      "sha1": "89d61acb3f1a13e28528fdb21bcf76b0ce7dc269",
+      "text": "The two build a raft to cross the river",
+      "itemId": "sid-10-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha waits patiently for his son",
+      "sha1": "58d64af9c0e0c182146f1ebc01b418f7f88ae4c1",
+      "text": "Siddhartha waits patiently for his son",
+      "itemId": "sid-10-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva tells him to take the boy to the city",
+      "sha1": "6cdacaa344ba65de2a3fff072c2e55be6c5e3c40",
+      "text": "Vasudeva tells him to take the boy to the city",
+      "itemId": "sid-10-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he is no child any more he knows how to get around",
+      "sha1": "9c9fd2f735525a8e6e71439bf1f2440782b6b6f7",
+      "text": "he is no child any more, he knows how to get around",
+      "itemId": "sid-10-v-ce-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "but him you shall let run along my friend he is no child any more he knows how to get around",
+      "sha1": "ce2ce8676eba484d15b2f64fc89b0d99fe21f302",
+      "text": "But him, you shall let run along, my friend, he is no child any more, he knows how to get around.",
+      "itemId": "sid-10-v-ce-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva says the boy is no longer a child",
+      "sha1": "33586ffa2622a2538e04ba00954be452260e84c5",
+      "text": "Vasudeva says the boy is no longer a child.",
+      "itemId": "sid-10-v-ce-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "stronger than the knowledge was his love for the boy stronger was his tenderness his fear to lose him",
+      "sha1": "b70b97802b7f8dd2699165f516e0371c3fea23ff",
+      "text": "stronger than the knowledge was his love for the boy, stronger was his tenderness, his fear to lose him",
+      "itemId": "sid-10-mw-pe-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "but this was a knowledge he could not act upon stronger than the knowledge was his love for the boy stronger was his tenderness his fear to lose him",
+      "sha1": "a756d8c89521201facd9e9359070e5a27aee4a3e",
+      "text": "But this was a knowledge he could not act upon, stronger than the knowledge was his love for the boy, stronger was his tenderness, his fear to lose him.",
+      "itemId": "sid-10-mw-pe-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "you cannot love she had said to him and he had agreed with her",
+      "sha1": "14a4530fadad57f19f90b83101a80bc6040fef23",
+      "text": "You cannot love,” she had said to him, and he had agreed with her",
+      "itemId": "sid-10-ws-pe-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he was a good man this father a good kind soft man perhaps a very devout man perhaps a saint",
+      "sha1": "5b582311b22b58e60209ddc74d720458bb80b274",
+      "text": "He was a good man, this father, a good, kind, soft man, perhaps a very devout man, perhaps a saint",
+      "itemId": "sid-10-oo-pe-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he was a good man this father a good kind soft man perhaps a very devout man perhaps a saint all these were no attributes which could win the boy over",
+      "sha1": "b31ac8c7c670d7bbe01c4e7939c6f617333e1bb4",
+      "text": "He was a good man, this father, a good, kind, soft man, perhaps a very devout man, perhaps a saint, all these were no attributes which could win the boy over.",
+      "itemId": "sid-10-oo-pe-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "this pleasure also had to be atoned for this pain also had to be endured",
+      "sha1": "2cbb11133a652edc624fdb11e5c2809127de9d17",
+      "text": "This pleasure also had to be atoned for, this pain also had to be endured",
+      "itemId": "sid-10-wd-pe-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "this pleasure also had to be atoned for this pain also had to be endured these foolish acts also had to be committed",
+      "sha1": "855c580bf5ddd8a2562ac7d5265fb44c1df0a8f0",
+      "text": "This pleasure also had to be atoned for, this pain also had to be endured, these foolish acts also had to be committed.",
+      "itemId": "sid-10-wd-pe-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "neither one talked about what had happened today neither one mentioned the boy s name",
+      "sha1": "936f40b600b6090a25b1d93ef4cf035157dcd31c",
+      "text": "Neither one talked about what had happened today, neither one mentioned the boy’s name",
+      "itemId": "sid-10-v-pe-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "neither one talked about what had happened today neither one mentioned the boy s name neither one spoke about him running away neither one spoke about the wound",
+      "sha1": "5ec067645d91c568e3f42fe2aa3fe9020ff211ac",
+      "text": "Neither one talked about what had happened today, neither one mentioned the boy’s name, neither one spoke about him running away, neither one spoke about the wound.",
+      "itemId": "sid-10-v-pe-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha and vasudeva talk for hours about the boy",
+      "sha1": "a4b189155ae50c084530e42d64f56495c9e5e351",
+      "text": "Siddhartha and Vasudeva talk for hours about the boy.",
+      "itemId": "sid-10-v-pe-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "deeply he felt the love for the runaway in his heart like a wound",
+      "sha1": "fafe184fee3e10af7ed0a34ed55a2db719ee4021",
+      "text": "Deeply, he felt the love for the runaway in his heart, like a wound",
+      "itemId": "sid-10-mw-gr-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "deeply he felt the love for the runaway in his heart like a wound and he felt at the same time that this wound had not been given to him in order to turn the knife in it that it had to become a blossom and had to shine",
+      "sha1": "b82e5920c1ca587acd5c1803b47ca0a22124ab95",
+      "text": "Deeply, he felt the love for the runaway in his heart, like a wound, and he felt at the same time that this wound had not been given to him in order to turn the knife in it, that it had to become a blossom and had to shine.",
+      "itemId": "sid-10-mw-gr-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "that young bird is accustomed to a different life to a different nest",
+      "sha1": "e22693e53518429b579820fc85c79dae8a57a191",
+      "text": "That young bird is accustomed to a different life, to a different nest.",
+      "itemId": "sid-10-ws-gr-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "that the eleven year old was a pampered boy a mother s boy",
+      "sha1": "dd0992e9d8c1de4d66a4d400c441a3fbe8fd05bb",
+      "text": "that the eleven-year-old was a pampered boy, a mother’s boy",
+      "itemId": "sid-10-wd-gr-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "slowly he also saw and understood that the eleven year old was a pampered boy a mother s boy and that he had grown up in the habits of rich people accustomed to finer food to a soft bed accustomed to giving orders to servants",
+      "sha1": "233375cc0a7e8d3eabd6d2e377e39f46dd75a52a",
+      "text": "Slowly, he also saw and understood that the eleven-year-old was a pampered boy, a mother’s boy, and that he had grown up in the habits of rich people, accustomed to finer food, to a soft bed, accustomed to giving orders to servants.",
+      "itemId": "sid-10-wd-gr-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "by means of teachings prayer admonition",
+      "sha1": "fe356a568939c57f17494d401a2ecd9587a0b2c1",
+      "text": "By means of teachings, prayer, admonition?",
+      "itemId": "sid-10-oo-gr-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "the boy turns against his father",
+      "sha1": "604bc8e73ee4d89afc3ee6f1e0dd7a07791f0f3b",
+      "text": "The boy turns against his father",
+      "itemId": "sid-10-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha stands at the gate of the old garden",
+      "sha1": "ef01d65728f081e81a8d8608ce633f168460f03f",
+      "text": "Siddhartha stands at the gate of the old garden",
+      "itemId": "sid-10-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva compares love with water and rocks",
+      "sha1": "ff1766feca7fd4592880ab6fd4202d6ed86f8e0c",
+      "text": "Vasudeva compares love with water and rocks",
+      "itemId": "sid-10-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha cannot give up the boy",
+      "sha1": "c2cf56edd4eadef3b57d5144ea1ba0e5c36d126b",
+      "text": "Siddhartha cannot give up the boy",
+      "itemId": "sid-10-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "don t you force him the arrogant and pampered boy to live in a hut with two old banana eaters to whom even rice is a delicacy",
+      "sha1": "e4e145a5546810791972a0d6e0b765291f8ccfb6",
+      "text": "Don’t you force him, the arrogant and pampered boy, to live in a hut with two old banana-eaters, to whom even rice is a delicacy",
+      "itemId": "sid-10-mw-sx-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "don t you force him the arrogant and pampered boy to live in a hut with two old banana eaters to whom even rice is a delicacy whose thoughts can t be his whose hearts are old and quiet and beat in a different pace than his",
+      "sha1": "0218cc30960113952a8d62b8bd80a7a861677f8c",
+      "text": "Don’t you force him, the arrogant and pampered boy, to live in a hut with two old banana-eaters, to whom even rice is a delicacy, whose thoughts can’t be his, whose hearts are old and quiet and beat in a different pace than his?",
+      "itemId": "sid-10-mw-sx-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "give me some more time my dear see i m fighting for him i m seeking to win his heart",
+      "sha1": "792ae0de5cd35962a54a0811ee88faae35b92553",
+      "text": "Give me some more time, my dear! See, I’m fighting for him, I’m seeking to win his heart",
+      "itemId": "sid-10-ws-sx-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "people like this have to suffer a lot err a lot do much injustice burden themselves with much sin",
+      "sha1": "b528be288b82857852e4c80099cb1c968fce9174",
+      "text": "people like this have to suffer a lot, err a lot, do much injustice, burden themselves with much sin",
+      "itemId": "sid-10-wd-sx-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "not a small one his pain will be after all his heart is proud and hard people like this have to suffer a lot err a lot do much injustice burden themselves with much sin",
+      "sha1": "bfa90c23d1081a1f68f786f44efa20e867fbd9e8",
+      "text": "Not a small one, his pain will be; after all, his heart is proud and hard, people like this have to suffer a lot, err a lot, do much injustice, burden themselves with much sin.",
+      "itemId": "sid-10-wd-sx-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "a small basket woven out of bast of two colours in which the ferrymen kept those copper and silver coins which they received as a fare",
+      "sha1": "eb00ad253addee24b9f76b5a53e22c29964d50fe",
+      "text": "a small basket, woven out of bast of two colours, in which the ferrymen kept those copper and silver coins which they received as a fare",
+      "itemId": "sid-10-oo-sx-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "what had also disappeared was a small basket woven out of bast of two colours in which the ferrymen kept those copper and silver coins which they received as a fare",
+      "sha1": "bcfc8a21fd192cb9cafd24eeb087b097f0f52325",
+      "text": "What had also disappeared was a small basket, woven out of bast of two colours, in which the ferrymen kept those copper and silver coins which they received as a fare.",
+      "itemId": "sid-10-oo-sx-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "the boy would have thrown away or broken the oar in order to get even and in order to keep them from following him",
+      "sha1": "87cd1ab5861095eb0ec383c4e6fe1feb0b7b5a47",
+      "text": "the boy would have thrown away or broken the oar in order to get even and in order to keep them from following him",
+      "itemId": "sid-10-v-sx-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he thought the boy would have thrown away or broken the oar in order to get even and in order to keep them from following him",
+      "sha1": "0419c9e4870c93dca1e221161fd236c6e0e44a6c",
+      "text": "He thought, the boy would have thrown away or broken the oar in order to get even and in order to keep them from following him.",
+      "itemId": "sid-10-v-sx-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha realizes the boy took the oar to keep them from following",
+      "sha1": "4603a0f3b8ee22a329160ba2dc5947b25a404285",
+      "text": "Siddhartha realizes the boy took the oar to keep them from following.",
+      "itemId": "sid-10-v-sx-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "this he had learned by the river this one thing waiting having patience listening attentively",
+      "sha1": "e131d21bb53a8473abd6f046dc8061aea0141dc0",
+      "text": "This he had learned by the river, this one thing: waiting, having patience, listening attentively",
+      "itemId": "sid-10-mw-ph-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "the past rose up in his soul again he saw himself standing there young a bearded naked samana his hair full of dust",
+      "sha1": "09b1d01a112d04d37c9a86a3e7353df2c5767003",
+      "text": "The past rose up in his soul, again he saw himself standing there, young, a bearded, naked Samana, his hair full of dust.",
+      "itemId": "sid-10-ws-ph-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "from this petrified state he was awoken by a hand touching his shoulder",
+      "sha1": "b11b430c567284ae463ea2deca7ebd39acfb56de",
+      "text": "From this petrified state, he was awoken by a hand touching his shoulder",
+      "itemId": "sid-10-wd-ph-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "did not want to do any work did not pay his respect to the old men stole from vasudeva s fruit trees",
+      "sha1": "b0d4f502fe7a8080a6c1b05dc15953679ebadf8c",
+      "text": "did not want to do any work, did not pay his respect to the old men, stole from Vasudeva’s fruit trees",
+      "itemId": "sid-10-oo-ph-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "since time had passed on in the meantime and the boy remained a stranger and in a gloomy disposition since he displayed a proud and stubbornly disobedient heart did not want to do any work did not pay his respect to the old men stole from vasudeva s fruit trees then siddhartha began to understand that his son had not brought him happiness and peace but suffering and worry",
+      "sha1": "299f9d710c40c8c27596c65aaa956e4df8020f5f",
+      "text": "Since time had passed on in the meantime, and the boy remained a stranger and in a gloomy disposition, since he displayed a proud and stubbornly disobedient heart, did not want to do any work, did not pay his respect to the old men, stole from Vasudeva’s fruit trees, then Siddhartha began to understand that his son had not brought him happiness and peace, but suffering and worry.",
+      "itemId": "sid-10-oo-ph-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva advises siddhartha to let the boy go",
+      "sha1": "05a86a28a37ea1c57c3006dad9af6585c91ede0b",
+      "text": "Vasudeva advises Siddhartha to let the boy go",
+      "itemId": "sid-10-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "the boy runs away with the coins",
+      "sha1": "a12b44dc5f53c3562d6c5faa5f966907784c848f",
+      "text": "The boy runs away with the coins",
+      "itemId": "sid-10-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha follows him to the city",
+      "sha1": "ae429bdbf4e24d3859466112e680816cfcbcfd78",
+      "text": "Siddhartha follows him to the city",
+      "itemId": "sid-10-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva finds siddhartha by the garden gate",
+      "sha1": "01660654e98054413032abdab69b80f3cd600529",
+      "text": "Vasudeva finds Siddhartha by the garden gate",
+      "itemId": "sid-10-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "the boy is gloomy at his mother s funeral",
+      "sha1": "b4f929b395c8871fda5677dd72541f4ba9bf7bed",
+      "text": "The boy is gloomy at his mother's funeral",
+      "itemId": "sid-10-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    }
+  ]
+}

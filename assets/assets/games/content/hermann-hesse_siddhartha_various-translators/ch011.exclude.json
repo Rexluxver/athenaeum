@@ -1,0 +1,625 @@
+{
+  "bookId": "hermann-hesse_siddhartha_various-translators",
+  "chapter": 12,
+  "chapterIndex0": 11,
+  "chapterConvention": "'chapter' is 1-based (chapterNumber); the Dart code counts from 0 (chapterIndex0).",
+  "role": "FILTER for the chapter-end quiz: drop a candidate sentence s if norm(s) is in excludeNormalized (exact set lookup).",
+  "normalizationPython": "unicodedata.normalize('NFKC',s) -> curly quotes to straight, dashes to space -> '__+'->' _ ' -> casefold -> REPLACE non-[\\w\\s] with a space -> collapse spaces",
+  "generatedBy": "siddhartha_rof_build.py (2026-11-18)",
+  "counts": {
+    "entries": 68,
+    "excludeNormalized": 63,
+    "gameItems": 35
+  },
+  "excludeNormalized": [
+    "a beautiful courtesan has been my teacher for a long time and a rich merchant was my teacher and some gamblers with dice",
+    "all small children already have the old person in themselves all infants already have death all dying people the eternal life",
+    "and this is now a teaching you will laugh about love o govinda seems to me to be the most important thing of all",
+    "any truth can only be expressed and put into words when it is one sided",
+    "astonished as if he had been the object of a magic spell the monk looked into the ferryman s eyes",
+    "being enchanted and dissolved in his innermost self govinda still stood for a little while bent over siddhartha s quiet face",
+    "but finding means being free being open having no goal",
+    "but i haven t stopped searching never i ll stop searching this seems to be my destiny",
+    "but secretly he thought to himself this siddhartha is a bizarre person he expresses bizarre thoughts his teachings sound foolish",
+    "but today i think this stone is a stone it is also animal it is also god it is also buddha i do not venerate and love it because it could turn into this or that but rather because it is already and always everything and it is this very fact that it is a stone that it appears to me now and today as a stone this is why i love it and see worth and purpose in each of its veins and cavities in the yellow in the gray in the hardness in the sound it makes when i knock at it in the dryness or wetness of its surface",
+    "deeply govinda bowed tears he knew nothing of ran down his old face like a fire burnt the feeling of the most intimate love the humblest veneration in his heart",
+    "feeling in his innermost self as if he had been wounded by a divine arrow the injury of which tasted sweet",
+    "govinda asks for a teaching",
+    "govinda asks for one more word",
+    "govinda asks siddhartha for one more word",
+    "govinda asks whether siddhartha has a teaching",
+    "govinda bows with tears of love",
+    "govinda crosses the river and asks the ferryman if he searches",
+    "govinda hears of a wise ferryman",
+    "govinda realizes the ferryman is siddhartha",
+    "govinda recognizes his old friend",
+    "govinda sleeps in vasudeva s old bed",
+    "govinda stayed the night in the hut and slept on the bed which used to be vasudeva s bed",
+    "govinda thinks siddhartha is strange but holy",
+    "he commands benevolence clemency sympathy tolerance but not love",
+    "he commands benevolence clemency sympathy tolerance but not love he forbade us to tie our heart in love to earthly things",
+    "he was a very simple person vasudeva he was no thinker but he knew what is necessary just as well as gotama",
+    "he was a very simple person vasudeva he was no thinker but he knew what is necessary just as well as gotama he was a perfect man a saint",
+    "he who has discovered all elements of human existence in their transitoriness in their meaninglessness",
+    "how should he not know love he who has discovered all elements of human existence in their transitoriness in their meaninglessness and yet loved people thus much to use a long laborious life only to help them to teach them",
+    "i don t differentiate much between thoughts and words to be honest i also have no high opinion of thoughts i have a better opinion of things",
+    "in the yellow in the gray in the hardness in the sound it makes when i knock at it in the dryness or wetness of its surface",
+    "it would be hard for me to convey them to you",
+    "knowledge can be conveyed but not wisdom",
+    "look my dear govinda this is one of my thoughts which i have found wisdom cannot be passed on",
+    "love o govinda seems to me to be the most important thing of all",
+    "not in his speech not in his thoughts i see his greatness only in his actions in his life",
+    "not knowing any more whether time existed whether the vision had lasted a second or a hundred years not knowing any more whether there existed a siddhartha a gotama a me and a you feeling in his innermost self as if he had been wounded by a divine arrow the injury of which tasted sweet being enchanted and dissolved in his innermost self govinda still stood for a little while bent over siddhartha s quiet face which he had just kissed which had just been the scene of all manifestations all transformations all existence",
+    "perhaps that you re searching far too much that in all that searching you don t find the time for finding",
+    "siddhartha answers govinda with an angry speech",
+    "siddhartha bent down picked up a stone from the ground and weighed it in his hand",
+    "siddhartha picks up a stone",
+    "siddhartha said nothing and looked at him with the ever unchanged quiet smile",
+    "siddhartha says gotama s greatness lies in his actions and life",
+    "siddhartha says he learned from many teachers",
+    "siddhartha says searching means having a goal",
+    "siddhartha says vasudeva was a great thinker",
+    "siddhartha says wisdom cannot be passed on",
+    "siddhartha shows the stone",
+    "siddhartha speaks of the stone",
+    "siddhartha weighs a stone in his hand",
+    "tears he knew nothing of ran down his old face like a fire burnt the feeling of the most intimate love the humblest veneration in his heart",
+    "tell me o honourable one one more word give me something on my way which i can grasp which i can understand",
+    "that s like this any truth can only be expressed and put into words when it is one sided",
+    "the sinner which i am and which you are is a sinner but in times to come he will be brahma again he will reach the nirvana will be buddha and now see these times to come are a deception are only a parable",
+    "the world my friend govinda is not imperfect or on a slow path towards perfection no it is perfect in every moment all sin already carries the divine forgiveness in itself all small children already have the old person in themselves all infants already have death all dying people the eternal life",
+    "there have been many thoughts but it would be hard for me to convey them to you",
+    "these are things and things can be loved but i cannot love words",
+    "these times to come are a deception are only a parable",
+    "they are partially strange thoughts not all have been instantly understandable to me this being as it may i thank you and i wish you to have calm days",
+    "this siddhartha is a bizarre person he expresses bizarre thoughts his teachings sound foolish",
+    "why have you told me this about the stone",
+    "wisdom cannot be passed on"
+  ],
+  "entries": [
+    {
+      "norm": "siddhartha bent down picked up a stone from the ground and weighed it in his hand",
+      "sha1": "cd7bdcee78b4d90f46baffc71cdb8a22e062a153",
+      "text": "Siddhartha bent down, picked up a stone from the ground, and weighed it in his hand.",
+      "itemId": "sid-12-mw-sp-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "perhaps that you re searching far too much that in all that searching you don t find the time for finding",
+      "sha1": "68e96719c11eaa41a46d8d5947202b6dc08ddd4d",
+      "text": "Perhaps that you’re searching far too much? That in all that searching, you don’t find the time for finding?",
+      "itemId": "sid-12-ws-sp-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "astonished as if he had been the object of a magic spell the monk looked into the ferryman s eyes",
+      "sha1": "8232d4d684279fdd1283f650aa0d253cba9e41e1",
+      "text": "Astonished, as if he had been the object of a magic spell, the monk looked into the ferryman’s eyes.",
+      "itemId": "sid-12-wd-sp-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "govinda realizes the ferryman is siddhartha",
+      "sha1": "dc1953130ec5db12109fc545d7d81269859cc4b8",
+      "text": "Govinda realizes the ferryman is Siddhartha",
+      "itemId": "sid-12-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda asks siddhartha for one more word",
+      "sha1": "8f400a7096156a1ffa6a410a2cc696a7b7be25f1",
+      "text": "Govinda asks Siddhartha for one more word",
+      "itemId": "sid-12-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda crosses the river and asks the ferryman if he searches",
+      "sha1": "5dbecfe75516652df8825df0bcc5ceccd4dc832b",
+      "text": "Govinda crosses the river and asks the ferryman if he searches",
+      "itemId": "sid-12-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda stayed the night in the hut and slept on the bed which used to be vasudeva s bed",
+      "sha1": "6968345ab0b857a7418bcc4f2a085c947c7f2e3e",
+      "text": "Govinda stayed the night in the hut and slept on the bed which used to be Vasudeva’s bed.",
+      "itemId": "sid-12-v-sp-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "govinda sleeps in vasudeva s old bed",
+      "sha1": "453979c101ef18dbbc66f82733efb95fbd8cdf57",
+      "text": "Govinda sleeps in Vasudeva’s old bed.",
+      "itemId": "sid-12-v-sp-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "these are things and things can be loved but i cannot love words",
+      "sha1": "8cbc08a935241e1184d375a97f86752a7c2ecf30",
+      "text": "These are things, and things can be loved. But I cannot love words.",
+      "itemId": "sid-12-mw-fa-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "but i haven t stopped searching never i ll stop searching this seems to be my destiny",
+      "sha1": "d2b10d283c89ba916961bb4065c444c0b78bc816",
+      "text": "but I haven’t stopped searching. Never I’ll stop searching, this seems to be my destiny.",
+      "itemId": "sid-12-ws-fa-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "a beautiful courtesan has been my teacher for a long time and a rich merchant was my teacher and some gamblers with dice",
+      "sha1": "3be03b4313471e4a89ad16817ce33eb816094fe3",
+      "text": "A beautiful courtesan has been my teacher for a long time, and a rich merchant was my teacher, and some gamblers with dice.",
+      "itemId": "sid-12-oo-fa-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha says searching means having a goal",
+      "sha1": "e3fda96fd6da984d87e5e26097b52447edd40323",
+      "text": "Siddhartha says searching means having a goal",
+      "itemId": "sid-12-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha picks up a stone",
+      "sha1": "20f328ea088d4e180ce2a94d157039a6041dab61",
+      "text": "Siddhartha picks up a stone",
+      "itemId": "sid-12-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda hears of a wise ferryman",
+      "sha1": "b4bfd0d62838c99fa53e8ac42b26284042f30bea",
+      "text": "Govinda hears of a wise ferryman",
+      "itemId": "sid-12-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "wisdom cannot be passed on",
+      "sha1": "9c654a1ef27ca9d43b66e99b6ede8e5cd475aa2e",
+      "text": "wisdom cannot be passed on",
+      "itemId": "sid-12-v-fa-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "look my dear govinda this is one of my thoughts which i have found wisdom cannot be passed on",
+      "sha1": "7eef52f756af35ae67f20668b19e1c9d758989a2",
+      "text": "Look, my dear Govinda, this is one of my thoughts, which I have found: wisdom cannot be passed on.",
+      "itemId": "sid-12-v-fa-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha says wisdom cannot be passed on",
+      "sha1": "9f7b381a4188cbdbfdc7de0a05b8d6b2aaf553e3",
+      "text": "Siddhartha says wisdom cannot be passed on.",
+      "itemId": "sid-12-v-fa-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "but finding means being free being open having no goal",
+      "sha1": "366bbcf2fe361f90a6dcaa4b630a0293bb5b0783",
+      "text": "But finding means: being free, being open, having no goal.",
+      "itemId": "sid-12-mw-ce-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he commands benevolence clemency sympathy tolerance but not love he forbade us to tie our heart in love to earthly things",
+      "sha1": "23984622bec8da5023a161c62aa142d1f61d7c8f",
+      "text": "He commands benevolence, clemency, sympathy, tolerance, but not love; he forbade us to tie our heart in love to earthly things.",
+      "itemId": "sid-12-ws-ce-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "it would be hard for me to convey them to you",
+      "sha1": "9b72521b9f54a8601e12fff5929ce8920bf7d336",
+      "text": "it would be hard for me to convey them to you",
+      "itemId": "sid-12-wd-ce-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "there have been many thoughts but it would be hard for me to convey them to you",
+      "sha1": "46e87906acefd21c831fdd5590ec465dd62de6ba",
+      "text": "There have been many thoughts, but it would be hard for me to convey them to you.",
+      "itemId": "sid-12-wd-ce-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha weighs a stone in his hand",
+      "sha1": "bdf8b23d0fbb10ec9e051b702bdd8f2b4638b8fa",
+      "text": "Siddhartha weighs a stone in his hand",
+      "itemId": "sid-12-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda asks whether siddhartha has a teaching",
+      "sha1": "e80c35bc09119e002b06c7f893db3e47d35dbdbf",
+      "text": "Govinda asks whether Siddhartha has a teaching",
+      "itemId": "sid-12-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha says he learned from many teachers",
+      "sha1": "b1d653b5e50ac56c76af88ee7011f9d3082f72b2",
+      "text": "Siddhartha says he learned from many teachers",
+      "itemId": "sid-12-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha says wisdom cannot be passed on",
+      "sha1": "9f7b381a4188cbdbfdc7de0a05b8d6b2aaf553e3",
+      "text": "Siddhartha says wisdom cannot be passed on",
+      "itemId": "sid-12-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he was a very simple person vasudeva he was no thinker but he knew what is necessary just as well as gotama",
+      "sha1": "1deec1b4b9af899f08f5bb19ea55bc3dd46aa502",
+      "text": "He was a very simple person, Vasudeva, he was no thinker, but he knew what is necessary just as well as Gotama",
+      "itemId": "sid-12-v-ce-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he was a very simple person vasudeva he was no thinker but he knew what is necessary just as well as gotama he was a perfect man a saint",
+      "sha1": "46ab6975ea75b7c97f0f071c6959bb0b6640eda1",
+      "text": "He was a very simple person, Vasudeva, he was no thinker, but he knew what is necessary just as well as Gotama, he was a perfect man, a saint.”",
+      "itemId": "sid-12-v-ce-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha says vasudeva was a great thinker",
+      "sha1": "3cce8146c41bb96a5dd334001c1af7c980306c24",
+      "text": "Siddhartha says Vasudeva was a great thinker.",
+      "itemId": "sid-12-v-ce-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "knowledge can be conveyed but not wisdom",
+      "sha1": "bbc33f4fce8bf3eae366e3c0e01f227192419fc6",
+      "text": "Knowledge can be conveyed, but not wisdom.",
+      "itemId": "sid-12-mw-pe-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "i don t differentiate much between thoughts and words to be honest i also have no high opinion of thoughts i have a better opinion of things",
+      "sha1": "74ce18288c1aabc25ec99dbc41f5118470db5b96",
+      "text": "I don’t differentiate much between thoughts and words. To be honest, I also have no high opinion of thoughts. I have a better opinion of things.",
+      "itemId": "sid-12-ws-pe-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "these times to come are a deception are only a parable",
+      "sha1": "ed2a462b3906abf32f776693f7802e0082b769d6",
+      "text": "these ‘times to come’ are a deception, are only a parable!",
+      "itemId": "sid-12-wd-pe-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "the sinner which i am and which you are is a sinner but in times to come he will be brahma again he will reach the nirvana will be buddha and now see these times to come are a deception are only a parable",
+      "sha1": "0f3b9edfe111b47a6be50e6e3e54d0395d0b562d",
+      "text": "The sinner, which I am and which you are, is a sinner, but in times to come he will be Brahma again, he will reach the Nirvana, will be Buddha—and now see: these ‘times to come’ are a deception, are only a parable!",
+      "itemId": "sid-12-wd-pe-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "in the yellow in the gray in the hardness in the sound it makes when i knock at it in the dryness or wetness of its surface",
+      "sha1": "6abc6d25fe3ab255db606c08441c1948f8753b49",
+      "text": "in the yellow, in the gray, in the hardness, in the sound it makes when I knock at it, in the dryness or wetness of its surface",
+      "itemId": "sid-12-oo-pe-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "but today i think this stone is a stone it is also animal it is also god it is also buddha i do not venerate and love it because it could turn into this or that but rather because it is already and always everything and it is this very fact that it is a stone that it appears to me now and today as a stone this is why i love it and see worth and purpose in each of its veins and cavities in the yellow in the gray in the hardness in the sound it makes when i knock at it in the dryness or wetness of its surface",
+      "sha1": "87e578f48f5d732afae6d23e8bc1495b820665b8",
+      "text": "But today I think: this stone is a stone, it is also animal, it is also god, it is also Buddha, I do not venerate and love it because it could turn into this or that, but rather because it is already and always everything—and it is this very fact, that it is a stone, that it appears to me now and today as a stone, this is why I love it and see worth and purpose in each of its veins and cavities, in the yellow, in the gray, in the hardness, in the sound it makes when I knock at it, in the dryness or wetness of its surface.",
+      "itemId": "sid-12-oo-pe-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha said nothing and looked at him with the ever unchanged quiet smile",
+      "sha1": "d58946a664c2ab9745f0bfcd4fe8e79fb14d58ff",
+      "text": "Siddhartha said nothing and looked at him with the ever unchanged, quiet smile.",
+      "itemId": "sid-12-v-pe-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha answers govinda with an angry speech",
+      "sha1": "4668cc204ab330d0793955e26099196feba0c182",
+      "text": "Siddhartha answers Govinda with an angry speech.",
+      "itemId": "sid-12-v-pe-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "love o govinda seems to me to be the most important thing of all",
+      "sha1": "d7d7199da4383c05da587f08a4673922e7baa810",
+      "text": "love, O Govinda, seems to me to be the most important thing of all.",
+      "itemId": "sid-12-mw-gr-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "and this is now a teaching you will laugh about love o govinda seems to me to be the most important thing of all",
+      "sha1": "5377cb9fb1a2e762655ae001b854f637878142a1",
+      "text": "And this is now a teaching you will laugh about: love, O Govinda, seems to me to be the most important thing of all.",
+      "itemId": "sid-12-mw-gr-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "tell me o honourable one one more word give me something on my way which i can grasp which i can understand",
+      "sha1": "202cdcfe5ed3e1bdfa973ac44a1ad49444c32a74",
+      "text": "Tell me, O honourable one, one more word, give me something on my way which I can grasp, which I can understand!",
+      "itemId": "sid-12-ws-gr-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he who has discovered all elements of human existence in their transitoriness in their meaninglessness",
+      "sha1": "bd2385d0bf564bb490e3c6b43d5eeac6c8962220",
+      "text": "he, who has discovered all elements of human existence in their transitoriness, in their meaninglessness",
+      "itemId": "sid-12-wd-gr-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "how should he not know love he who has discovered all elements of human existence in their transitoriness in their meaninglessness and yet loved people thus much to use a long laborious life only to help them to teach them",
+      "sha1": "8628f2a222c6080633de3481999069a2671a163b",
+      "text": "How should he not know love, he, who has discovered all elements of human existence in their transitoriness, in their meaninglessness, and yet loved people thus much, to use a long, laborious life only to help them, to teach them!",
+      "itemId": "sid-12-wd-gr-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he commands benevolence clemency sympathy tolerance but not love",
+      "sha1": "9caee4d59d7ee15b157e426e3628631899a344ca",
+      "text": "He commands benevolence, clemency, sympathy, tolerance, but not love",
+      "itemId": "sid-12-oo-gr-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he commands benevolence clemency sympathy tolerance but not love he forbade us to tie our heart in love to earthly things",
+      "sha1": "23984622bec8da5023a161c62aa142d1f61d7c8f",
+      "text": "He commands benevolence, clemency, sympathy, tolerance, but not love; he forbade us to tie our heart in love to earthly things.”",
+      "itemId": "sid-12-oo-gr-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "govinda thinks siddhartha is strange but holy",
+      "sha1": "a3c37f8d83b9f50ce194c5e07c4b8120289708b5",
+      "text": "Govinda thinks Siddhartha is strange but holy",
+      "itemId": "sid-12-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda asks for a teaching",
+      "sha1": "dbd98edea4e53ccb8b87e9eb9a5f40492fe6e3f6",
+      "text": "Govinda asks for a teaching",
+      "itemId": "sid-12-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha says wisdom cannot be passed on",
+      "sha1": "9f7b381a4188cbdbfdc7de0a05b8d6b2aaf553e3",
+      "text": "Siddhartha says wisdom cannot be passed on",
+      "itemId": "sid-12-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha speaks of the stone",
+      "sha1": "099eb35cfe307ebe74d17dabd5d2794d83a27f4b",
+      "text": "Siddhartha speaks of the stone",
+      "itemId": "sid-12-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "any truth can only be expressed and put into words when it is one sided",
+      "sha1": "34379e7bb5884c23130305f2976e4a85acbe985a",
+      "text": "any truth can only be expressed and put into words when it is one-sided",
+      "itemId": "sid-12-mw-sx-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "that s like this any truth can only be expressed and put into words when it is one sided",
+      "sha1": "0a83462e1874f369f2e7f5277841d353669fcdf2",
+      "text": "That’s like this: any truth can only be expressed and put into words when it is one-sided.",
+      "itemId": "sid-12-mw-sx-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "they are partially strange thoughts not all have been instantly understandable to me this being as it may i thank you and i wish you to have calm days",
+      "sha1": "5157845ef1eadc5e70fbd6ee37ff70e89f47bac2",
+      "text": "They are partially strange thoughts, not all have been instantly understandable to me. This being as it may, I thank you, and I wish you to have calm days.",
+      "itemId": "sid-12-ws-sx-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "this siddhartha is a bizarre person he expresses bizarre thoughts his teachings sound foolish",
+      "sha1": "ced26ab008154f17b4a5090caa80b5ada9a28b73",
+      "text": "This Siddhartha is a bizarre person, he expresses bizarre thoughts, his teachings sound foolish.",
+      "itemId": "sid-12-wd-sx-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "but secretly he thought to himself this siddhartha is a bizarre person he expresses bizarre thoughts his teachings sound foolish",
+      "sha1": "7c94c0901d2b30c2cbc7b5d10039aba00bd75330",
+      "text": "(But secretly he thought to himself: This Siddhartha is a bizarre person, he expresses bizarre thoughts, his teachings sound foolish.",
+      "itemId": "sid-12-wd-sx-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "all small children already have the old person in themselves all infants already have death all dying people the eternal life",
+      "sha1": "5c495cdb43b9bb7daa0f013af0663ab104416a75",
+      "text": "all small children already have the old person in themselves, all infants already have death, all dying people the eternal life",
+      "itemId": "sid-12-oo-sx-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "the world my friend govinda is not imperfect or on a slow path towards perfection no it is perfect in every moment all sin already carries the divine forgiveness in itself all small children already have the old person in themselves all infants already have death all dying people the eternal life",
+      "sha1": "d9538c62ee8dcf3bffe35dc569a25cc3c479a70d",
+      "text": "The world, my friend Govinda, is not imperfect, or on a slow path towards perfection: no, it is perfect in every moment, all sin already carries the divine forgiveness in itself, all small children already have the old person in themselves, all infants already have death, all dying people the eternal life.",
+      "itemId": "sid-12-oo-sx-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "not in his speech not in his thoughts i see his greatness only in his actions in his life",
+      "sha1": "65d41f819251be218c145fe11954537ae79ee670",
+      "text": "Not in his speech, not in his thoughts, I see his greatness, only in his actions, in his life.",
+      "itemId": "sid-12-v-sx-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha says gotama s greatness lies in his actions and life",
+      "sha1": "5908b1687bdbaf8fd459a1754b15580e2721fbc8",
+      "text": "Siddhartha says Gotama’s greatness lies in his actions and life.",
+      "itemId": "sid-12-v-sx-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "feeling in his innermost self as if he had been wounded by a divine arrow the injury of which tasted sweet",
+      "sha1": "582e84344bde7db82fae008174b646be87c3d3e1",
+      "text": "feeling in his innermost self as if he had been wounded by a divine arrow, the injury of which tasted sweet",
+      "itemId": "sid-12-mw-ph-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "not knowing any more whether time existed whether the vision had lasted a second or a hundred years not knowing any more whether there existed a siddhartha a gotama a me and a you feeling in his innermost self as if he had been wounded by a divine arrow the injury of which tasted sweet being enchanted and dissolved in his innermost self govinda still stood for a little while bent over siddhartha s quiet face which he had just kissed which had just been the scene of all manifestations all transformations all existence",
+      "sha1": "3e17a33a864d00e129bc4c5dc7036d6c671eb840",
+      "text": "Not knowing any more whether time existed, whether the vision had lasted a second or a hundred years, not knowing any more whether there existed a Siddhartha, a Gotama, a me and a you, feeling in his innermost self as if he had been wounded by a divine arrow, the injury of which tasted sweet, being enchanted and dissolved in his innermost self, Govinda still stood for a little while bent over Siddhartha’s quiet face, which he had just kissed, which had just been the scene of all manifestations, all transformations, all existence.",
+      "itemId": "sid-12-mw-ph-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "why have you told me this about the stone",
+      "sha1": "227cef4e84976a12c9d7ca577a57dc7bc2bda216",
+      "text": "Why have you told me this about the stone?",
+      "itemId": "sid-12-ws-ph-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "being enchanted and dissolved in his innermost self govinda still stood for a little while bent over siddhartha s quiet face",
+      "sha1": "42800471f2a0f054f51644c74014059d53e477ca",
+      "text": "being enchanted and dissolved in his innermost self, Govinda still stood for a little while bent over Siddhartha’s quiet face",
+      "itemId": "sid-12-wd-ph-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "not knowing any more whether time existed whether the vision had lasted a second or a hundred years not knowing any more whether there existed a siddhartha a gotama a me and a you feeling in his innermost self as if he had been wounded by a divine arrow the injury of which tasted sweet being enchanted and dissolved in his innermost self govinda still stood for a little while bent over siddhartha s quiet face which he had just kissed which had just been the scene of all manifestations all transformations all existence",
+      "sha1": "3e17a33a864d00e129bc4c5dc7036d6c671eb840",
+      "text": "Not knowing any more whether time existed, whether the vision had lasted a second or a hundred years, not knowing any more whether there existed a Siddhartha, a Gotama, a me and a you, feeling in his innermost self as if he had been wounded by a divine arrow, the injury of which tasted sweet, being enchanted and dissolved in his innermost self, Govinda still stood for a little while bent over Siddhartha’s quiet face, which he had just kissed, which had just been the scene of all manifestations, all transformations, all existence.",
+      "itemId": "sid-12-wd-ph-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "tears he knew nothing of ran down his old face like a fire burnt the feeling of the most intimate love the humblest veneration in his heart",
+      "sha1": "c1e630abbb631951518f7be75145ed7deb708d51",
+      "text": "tears he knew nothing of ran down his old face; like a fire burnt the feeling of the most intimate love, the humblest veneration in his heart",
+      "itemId": "sid-12-oo-ph-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "deeply govinda bowed tears he knew nothing of ran down his old face like a fire burnt the feeling of the most intimate love the humblest veneration in his heart",
+      "sha1": "e0e12e8e29acbc0816c0143e4537c8f91c5455cc",
+      "text": "Deeply, Govinda bowed; tears he knew nothing of ran down his old face; like a fire burnt the feeling of the most intimate love, the humblest veneration in his heart.",
+      "itemId": "sid-12-oo-ph-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "govinda asks for one more word",
+      "sha1": "1eaf5199babb148e9e97d7dde04162bcd69b927d",
+      "text": "Govinda asks for one more word",
+      "itemId": "sid-12-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda bows with tears of love",
+      "sha1": "fb42e9586829a933f0faf89c68df26336a613afe",
+      "text": "Govinda bows with tears of love",
+      "itemId": "sid-12-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda recognizes his old friend",
+      "sha1": "633ec4dd3728f77689c39a8f4eccc280d98c0413",
+      "text": "Govinda recognizes his old friend",
+      "itemId": "sid-12-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha says wisdom cannot be passed on",
+      "sha1": "9f7b381a4188cbdbfdc7de0a05b8d6b2aaf553e3",
+      "text": "Siddhartha says wisdom cannot be passed on",
+      "itemId": "sid-12-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha shows the stone",
+      "sha1": "48167e60d9511d26a55513bd0aec35f7336ca3c6",
+      "text": "Siddhartha shows the stone",
+      "itemId": "sid-12-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    }
+  ]
+}

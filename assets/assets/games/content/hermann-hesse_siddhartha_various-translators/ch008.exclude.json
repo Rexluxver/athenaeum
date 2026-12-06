@@ -1,0 +1,682 @@
+{
+  "bookId": "hermann-hesse_siddhartha_various-translators",
+  "chapter": 9,
+  "chapterIndex0": 8,
+  "chapterConvention": "'chapter' is 1-based (chapterNumber); the Dart code counts from 0 (chapterIndex0).",
+  "role": "FILTER for the chapter-end quiz: drop a candidate sentence s if norm(s) is in excludeNormalized (exact set lookup).",
+  "normalizationPython": "unicodedata.normalize('NFKC',s) -> curly quotes to straight, dashes to space -> '__+'->' _ ' -> casefold -> REPLACE non-[\\w\\s] with a space -> collapse spaces",
+  "generatedBy": "siddhartha_rof_build.py (2026-11-18)",
+  "counts": {
+    "entries": 74,
+    "excludeNormalized": 72,
+    "gameItems": 35
+  },
+  "excludeNormalized": [
+    "and once again when the river had just increased its flow in the rainy season and made a powerful noise then said siddhartha isn t it so o friend the river has many voices very many voices",
+    "and time after time his smile became more similar to the ferryman s became almost just as bright almost just as throughly glowing with bliss just as shining out of thousand small wrinkles just as alike to a child s just as alike to an old man s",
+    "at the source and at the mouth at the waterfall at the ferry at the rapids in the sea in the mountains",
+    "by this river i want to stay",
+    "by this river i want to stay thought siddhartha it is the same which i have crossed a long time ago on my way to the childlike people a friendly ferryman had guided me then he is the one i want to go to starting out from his hut my path had led me at that time into a new life which had now grown old and is dead my present path my present new life shall also take its start there",
+    "happily vasudeva s face was smiling he bent over to siddhartha and spoke the holy om into his ear",
+    "hasn t it the voice of a king and of a warrior and of a bull and of a bird of the night and of a woman giving birth",
+    "hasn t it the voice of a king and of a warrior and of a bull and of a bird of the night and of a woman giving birth and of a sighing man and a thousand other voices more",
+    "he bent over to siddhartha and spoke the holy om into his ear",
+    "he learns from the river that there is no time",
+    "he saw this water ran and ran incessantly it ran and was nevertheless always there was always at all times the same and yet new in every moment",
+    "he tells his story to vasudeva",
+    "he worked with vasudeva in the rice field gathered wood plucked the fruit off the banana trees",
+    "i have transported many thousands and to all of them my river has been nothing but an obstacle on their travels",
+    "i m no learned man i have no special skill in speaking i also have no special skill in thinking",
+    "in ecstatic delight he had spoken",
+    "in ecstatic delight he had spoken but vasudeva smiled at him brightly and nodded in confirmation silently he nodded brushed his hand over siddhartha s shoulder turned back to his work",
+    "isn t it so o friend the river has many voices very many voices",
+    "it happened occasionally that a traveller after having looked at the face of one of the ferrymen started to tell the story of his life told about pains confessed evil things asked for comfort and advice",
+    "it is this what you mean isn t it that the river is everywhere at once at the source and at the mouth at the waterfall at the ferry at the rapids in the sea in the mountains everywhere at once and that there is only the present time for it not the shadow of the past not the shadow of the future",
+    "just as shining out of thousand small wrinkles just as alike to a child s just as alike to an old man s",
+    "kamala is bitten by a snake and reaches the ferry",
+    "kamala travels alone to see the buddha",
+    "many travellers seeing the two ferrymen thought they were brothers",
+    "monks speak of the buddha s coming death",
+    "my name is siddhartha and i was a samana when you ve last seen me",
+    "my river has been nothing but an obstacle on their travels",
+    "no my dear how should i be sad i who have been rich and happy have become even richer and happier now my son has been given to me",
+    "nothing was nothing will be everything is everything has existence and is present",
+    "now i see that your eyes have changed as well they ve become completely different",
+    "offered him bread and water and siddhartha ate with eager pleasure and also ate with eager pleasure of the mango fruits vasudeva offered him",
+    "often they sat in the evening together by the bank on the log said nothing and both listened to the water",
+    "often they sat in the evening together by the bank on the log said nothing and both listened to the water which was no water to them but the voice of life the voice of what exists of what is eternally taking shape",
+    "oh was not all suffering time were not all forms of tormenting oneself and being afraid time was not everything hard everything hostile in the world gone and overcome as soon as one had overcome time as soon as time would have been put out of existence by one s thoughts",
+    "see i m no learned man i have no special skill in speaking i also have no special skill in thinking",
+    "siddhartha and vasudeva build the funeral pile",
+    "siddhartha asks the ferryman to take him across",
+    "siddhartha asks to be the ferryman s helper",
+    "siddhartha asks to stay as the ferryman s helper",
+    "siddhartha learns the work of the ferry",
+    "siddhartha speaks of the river having no time",
+    "siddhartha stayed with the ferryman and learned to operate the boat and when there was nothing to do at the ferry he worked with vasudeva in the rice field gathered wood plucked the fruit off the banana trees",
+    "siddhartha stays and learns to run the boat",
+    "siddhartha tells the ferryman who he is",
+    "siddhartha tells vasudeva about his life",
+    "siddhartha tells vasudeva his story",
+    "started to tell the story of his life told about pains confessed evil things asked for comfort and advice",
+    "tenderly he looked into the rushing water into the transparent green",
+    "tenderly he looked into the rushing water into the transparent green into the crystal lines of its drawing so rich in secrets",
+    "the ferryman remembers him and gives his name",
+    "the rich and elegant siddhartha is becoming an oarsman s servant the learned brahmin siddhartha becomes a ferryman",
+    "the rich and elegant siddhartha is becoming an oarsman s servant the learned brahmin siddhartha becomes a ferryman this has also been told to you by the river",
+    "the river is everywhere at once at the source and at the mouth at the waterfall at the ferry at the rapids",
+    "the river teaches him to listen",
+    "they had been so it seemed to him proud and precocious words",
+    "they had been so it seemed to him proud and precocious words with a smile he remembered them",
+    "this was among the ferryman s virtues one of the greatest like only a few he knew how to listen",
+    "this water ran and ran incessantly it ran and was nevertheless always there was always at all times the same and yet new in every moment",
+    "together with siddhartha the boy her son she had gone on her way due to the news of the near death of gotama in simple clothes on foot",
+    "travelers think the two ferrymen are enemies",
+    "vasudeva invites him to stay",
+    "vasudeva says the river has spoken to him",
+    "vasudeva sees that sadness has not entered siddhartha s heart",
+    "vasudeva speaks the holy om into his ear",
+    "vasudeva was no friend of words rarely siddhartha succeeded in persuading him to speak",
+    "vasudeva whispers om to siddhartha",
+    "was not everything hard everything hostile in the world gone and overcome as soon as one had overcome time",
+    "when they had reached the bank he helped him to tie the boat to the stakes after this the ferryman asked him to enter the hut offered him bread and water and siddhartha ate with eager pleasure and also ate with eager pleasure of the mango fruits vasudeva offered him",
+    "wouldn t you ferryman like to accept these clothes which are a nuisance to me from me",
+    "you ve experienced suffering siddhartha but i see no sadness has entered your heart",
+    "you will so i hope be my guest today as well and sleep in my hut",
+    "you will so i hope be my guest today as well and sleep in my hut and tell me where you re coming from and why these beautiful clothes are such a nuisance to you"
+  ],
+  "entries": [
+    {
+      "norm": "by this river i want to stay",
+      "sha1": "22e3b7b11111bc7a352ee91b3204d25956ce5cec",
+      "text": "By this river I want to stay",
+      "itemId": "sid-09-mw-sp-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "by this river i want to stay thought siddhartha it is the same which i have crossed a long time ago on my way to the childlike people a friendly ferryman had guided me then he is the one i want to go to starting out from his hut my path had led me at that time into a new life which had now grown old and is dead my present path my present new life shall also take its start there",
+      "sha1": "8bfdff8124324ce592f73792b5495785c08b44a5",
+      "text": "By this river I want to stay, thought Siddhartha, it is the same which I have crossed a long time ago on my way to the childlike people, a friendly ferryman had guided me then, he is the one I want to go to, starting out from his hut, my path had led me at that time into a new life, which had now grown old and is dead—my present path, my present new life, shall also take its start there!",
+      "itemId": "sid-09-mw-sp-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "you will so i hope be my guest today as well and sleep in my hut",
+      "sha1": "8889fae210ed97f1eee780e3bf82e524a67a8799",
+      "text": "You will, so I hope, be my guest today as well and sleep in my hut",
+      "itemId": "sid-09-ws-sp-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "you will so i hope be my guest today as well and sleep in my hut and tell me where you re coming from and why these beautiful clothes are such a nuisance to you",
+      "sha1": "6e2767a1b053684588018f0c8a019084dedbbc66",
+      "text": "You will, so I hope, be my guest today as well and sleep in my hut, and tell me, where you’re coming from and why these beautiful clothes are such a nuisance to you.”",
+      "itemId": "sid-09-ws-sp-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "tenderly he looked into the rushing water into the transparent green",
+      "sha1": "69c581a7e594800ffeda7984c977832a84d1b616",
+      "text": "Tenderly, he looked into the rushing water, into the transparent green",
+      "itemId": "sid-09-wd-sp-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "tenderly he looked into the rushing water into the transparent green into the crystal lines of its drawing so rich in secrets",
+      "sha1": "1ab712dd79f841d60801e58ae1fdaebce01760e8",
+      "text": "Tenderly, he looked into the rushing water, into the transparent green, into the crystal lines of its drawing, so rich in secrets.",
+      "itemId": "sid-09-wd-sp-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "the ferryman remembers him and gives his name",
+      "sha1": "7b6db14e50f376e344f7ccd06512c95adeba16d6",
+      "text": "The ferryman remembers him and gives his name",
+      "itemId": "sid-09-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha stays and learns to run the boat",
+      "sha1": "c384dc1f7e3e2b05122df5473bf7f4f55f6b6d65",
+      "text": "Siddhartha stays and learns to run the boat",
+      "itemId": "sid-09-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha asks the ferryman to take him across",
+      "sha1": "ea890ae9438ed2bd261e86e078863b498bd6e18a",
+      "text": "Siddhartha asks the ferryman to take him across",
+      "itemId": "sid-09-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "my name is siddhartha and i was a samana when you ve last seen me",
+      "sha1": "00c001f722994d289ec0e09d57c4f11db69e7a47",
+      "text": "My name is Siddhartha, and I was a Samana, when you’ve last seen me.",
+      "itemId": "sid-09-v-sp-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha tells the ferryman who he is",
+      "sha1": "50d2a550a5878c65ea27a442fdc8ce1746b1e1d1",
+      "text": "Siddhartha tells the ferryman who he is.",
+      "itemId": "sid-09-v-sp-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "the rich and elegant siddhartha is becoming an oarsman s servant the learned brahmin siddhartha becomes a ferryman",
+      "sha1": "be40c1a8d289f10dc97e36b9f7f3917873cbc838",
+      "text": "The rich and elegant Siddhartha is becoming an oarsman’s servant, the learned Brahmin Siddhartha becomes a ferryman",
+      "itemId": "sid-09-mw-fa-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "the rich and elegant siddhartha is becoming an oarsman s servant the learned brahmin siddhartha becomes a ferryman this has also been told to you by the river",
+      "sha1": "04e6fb6fa871a7cc2dc38fa681db472c8a8125dc",
+      "text": "The rich and elegant Siddhartha is becoming an oarsman’s servant, the learned Brahmin Siddhartha becomes a ferryman: this has also been told to you by the river.",
+      "itemId": "sid-09-mw-fa-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "i m no learned man i have no special skill in speaking i also have no special skill in thinking",
+      "sha1": "4210fd5ddf49a86aa2aff06ec16c03b448983218",
+      "text": "I’m no learned man, I have no special skill in speaking, I also have no special skill in thinking.",
+      "itemId": "sid-09-ws-fa-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "see i m no learned man i have no special skill in speaking i also have no special skill in thinking",
+      "sha1": "6d0f1006c7f4fb7520f7155b25f5b712b088c406",
+      "text": "See, I’m no learned man, I have no special skill in speaking, I also have no special skill in thinking.",
+      "itemId": "sid-09-ws-fa-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he worked with vasudeva in the rice field gathered wood plucked the fruit off the banana trees",
+      "sha1": "e9ae48db532599c3adf30dc012a2a449f709b1f6",
+      "text": "he worked with Vasudeva in the rice field, gathered wood, plucked the fruit off the banana trees",
+      "itemId": "sid-09-oo-fa-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha stayed with the ferryman and learned to operate the boat and when there was nothing to do at the ferry he worked with vasudeva in the rice field gathered wood plucked the fruit off the banana trees",
+      "sha1": "821237ef080bf500eefd52584123766a9cb8b528",
+      "text": "Siddhartha stayed with the ferryman and learned to operate the boat, and when there was nothing to do at the ferry, he worked with Vasudeva in the rice field, gathered wood, plucked the fruit off the banana trees.",
+      "itemId": "sid-09-oo-fa-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha learns the work of the ferry",
+      "sha1": "e0a00676d901a95559b1261468bd25c33a69ab3c",
+      "text": "Siddhartha learns the work of the ferry",
+      "itemId": "sid-09-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha tells vasudeva his story",
+      "sha1": "46f41292764e8b6997f08f18ac8297b21dcaea3d",
+      "text": "Siddhartha tells Vasudeva his story",
+      "itemId": "sid-09-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva invites him to stay",
+      "sha1": "fd6223f13cf1db19032eca4f8456d5570e6d9d15",
+      "text": "Vasudeva invites him to stay",
+      "itemId": "sid-09-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "many travellers seeing the two ferrymen thought they were brothers",
+      "sha1": "0d74dcc6d0314b1c03c3aa06b95f12140f377674",
+      "text": "Many travellers, seeing the two ferrymen, thought they were brothers.",
+      "itemId": "sid-09-v-fa-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "travelers think the two ferrymen are enemies",
+      "sha1": "65233e9ff4846562a0c7963861fe144c70550912",
+      "text": "Travelers think the two ferrymen are enemies.",
+      "itemId": "sid-09-v-fa-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "this was among the ferryman s virtues one of the greatest like only a few he knew how to listen",
+      "sha1": "3706e589631b1ab996cfe95c2c143ae0c637ea3a",
+      "text": "This was among the ferryman’s virtues one of the greatest: like only a few, he knew how to listen",
+      "itemId": "sid-09-mw-ce-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "isn t it so o friend the river has many voices very many voices",
+      "sha1": "a800cd7b02e78d548f483639c74e243e7ceedbbf",
+      "text": "Isn’t it so, O friend, the river has many voices, very many voices?",
+      "itemId": "sid-09-ws-ce-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "and once again when the river had just increased its flow in the rainy season and made a powerful noise then said siddhartha isn t it so o friend the river has many voices very many voices",
+      "sha1": "0ee1707f3005bed49a7998a5df2304ade117d343",
+      "text": "And once again, when the river had just increased its flow in the rainy season and made a powerful noise, then said Siddhartha: “Isn’t it so, O friend, the river has many voices, very many voices?",
+      "itemId": "sid-09-ws-ce-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "in ecstatic delight he had spoken",
+      "sha1": "81057b8960c2067afec68e7e541ca9f05dc70c64",
+      "text": "In ecstatic delight, he had spoken",
+      "itemId": "sid-09-wd-ce-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "in ecstatic delight he had spoken but vasudeva smiled at him brightly and nodded in confirmation silently he nodded brushed his hand over siddhartha s shoulder turned back to his work",
+      "sha1": "5c0579c44508277030742d041480af6981cb4e57",
+      "text": "In ecstatic delight, he had spoken, but Vasudeva smiled at him brightly and nodded in confirmation; silently he nodded, brushed his hand over Siddhartha’s shoulder, turned back to his work.",
+      "itemId": "sid-09-wd-ce-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha speaks of the river having no time",
+      "sha1": "f92a71bc869c47b6be91e5f05422f5f64fcac736",
+      "text": "Siddhartha speaks of the river having no time",
+      "itemId": "sid-09-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva speaks the holy om into his ear",
+      "sha1": "d5925b5be81b01e26152c6de4a598d905cc881e4",
+      "text": "Vasudeva speaks the holy Om into his ear",
+      "itemId": "sid-09-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha tells vasudeva about his life",
+      "sha1": "26ad662a8ca5b0e91d3cd45abe0005aca043a6db",
+      "text": "Siddhartha tells Vasudeva about his life",
+      "itemId": "sid-09-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva says the river has spoken to him",
+      "sha1": "a4265aab42b9a32b85a4c4c722ecd0b5e3ee3094",
+      "text": "Vasudeva says the river has spoken to him",
+      "itemId": "sid-09-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he bent over to siddhartha and spoke the holy om into his ear",
+      "sha1": "5883f0e1ea451dc59301e32d59ac582c03f1f531",
+      "text": "he bent over to Siddhartha and spoke the holy Om into his ear",
+      "itemId": "sid-09-v-ce-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "happily vasudeva s face was smiling he bent over to siddhartha and spoke the holy om into his ear",
+      "sha1": "70318d466105ddb4f04a589cebd6446f3b697440",
+      "text": "Happily, Vasudeva’s face was smiling, he bent over to Siddhartha and spoke the holy Om into his ear.",
+      "itemId": "sid-09-v-ce-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva whispers om to siddhartha",
+      "sha1": "1fd07448130c85353f1d0ba2fb29b7eba378a1ca",
+      "text": "Vasudeva whispers Om to Siddhartha.",
+      "itemId": "sid-09-v-ce-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "was not everything hard everything hostile in the world gone and overcome as soon as one had overcome time",
+      "sha1": "cd73dfae50d466814a9b1ba4a414d043e7fa1028",
+      "text": "was not everything hard, everything hostile in the world gone and overcome as soon as one had overcome time",
+      "itemId": "sid-09-mw-pe-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "oh was not all suffering time were not all forms of tormenting oneself and being afraid time was not everything hard everything hostile in the world gone and overcome as soon as one had overcome time as soon as time would have been put out of existence by one s thoughts",
+      "sha1": "59e58f21ad8e44361d809911a4bf01cd9d37bf17",
+      "text": "Oh, was not all suffering time, were not all forms of tormenting oneself and being afraid time, was not everything hard, everything hostile in the world gone and overcome as soon as one had overcome time, as soon as time would have been put out of existence by one’s thoughts?",
+      "itemId": "sid-09-mw-pe-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "the river is everywhere at once at the source and at the mouth at the waterfall at the ferry at the rapids",
+      "sha1": "37f7f991a31a63da6068c580c35d45c9dc37213d",
+      "text": "the river is everywhere at once, at the source and at the mouth, at the waterfall, at the ferry, at the rapids",
+      "itemId": "sid-09-ws-pe-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "it is this what you mean isn t it that the river is everywhere at once at the source and at the mouth at the waterfall at the ferry at the rapids in the sea in the mountains everywhere at once and that there is only the present time for it not the shadow of the past not the shadow of the future",
+      "sha1": "afe1ee6ee92d110b057fe3ece85c8ed320e62729",
+      "text": "“It is this what you mean, isn’t it: that the river is everywhere at once, at the source and at the mouth, at the waterfall, at the ferry, at the rapids, in the sea, in the mountains, everywhere at once, and that there is only the present time for it, not the shadow of the past, not the shadow of the future?”",
+      "itemId": "sid-09-ws-pe-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "hasn t it the voice of a king and of a warrior and of a bull and of a bird of the night and of a woman giving birth",
+      "sha1": "b97fb5b2e2cb28a5d9e735881c1931f3ff1a52b5",
+      "text": "Hasn’t it the voice of a king, and of a warrior, and of a bull, and of a bird of the night, and of a woman giving birth",
+      "itemId": "sid-09-oo-pe-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "hasn t it the voice of a king and of a warrior and of a bull and of a bird of the night and of a woman giving birth and of a sighing man and a thousand other voices more",
+      "sha1": "65f0045b165424dffaa6d146b578384e90776f08",
+      "text": "Hasn’t it the voice of a king, and of a warrior, and of a bull, and of a bird of the night, and of a woman giving birth, and of a sighing man, and a thousand other voices more?”",
+      "itemId": "sid-09-oo-pe-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "started to tell the story of his life told about pains confessed evil things asked for comfort and advice",
+      "sha1": "843f1378283b8a5a4a03e5a8bc7e9c2dca031783",
+      "text": "started to tell the story of his life, told about pains, confessed evil things, asked for comfort and advice",
+      "itemId": "sid-09-wd-pe-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "it happened occasionally that a traveller after having looked at the face of one of the ferrymen started to tell the story of his life told about pains confessed evil things asked for comfort and advice",
+      "sha1": "817d6375ee5d0109b488613963397fb4966f2f6b",
+      "text": "It happened occasionally that a traveller, after having looked at the face of one of the ferrymen, started to tell the story of his life, told about pains, confessed evil things, asked for comfort and advice.",
+      "itemId": "sid-09-wd-pe-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "together with siddhartha the boy her son she had gone on her way due to the news of the near death of gotama in simple clothes on foot",
+      "sha1": "87478ce11556d9e440d9f93f51f2856feb7b7fdd",
+      "text": "Together with Siddhartha the boy, her son, she had gone on her way due to the news of the near death of Gotama, in simple clothes, on foot.",
+      "itemId": "sid-09-v-pe-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "kamala travels alone to see the buddha",
+      "sha1": "9df62f9370ef5db2eb4a1acf37548e30af1a82d7",
+      "text": "Kamala travels alone to see the Buddha.",
+      "itemId": "sid-09-v-pe-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "this water ran and ran incessantly it ran and was nevertheless always there was always at all times the same and yet new in every moment",
+      "sha1": "dc150f5b94e77a51c4ee74d3c8b9c96418cde7f5",
+      "text": "this water ran and ran, incessantly it ran, and was nevertheless always there, was always at all times the same and yet new in every moment",
+      "itemId": "sid-09-mw-gr-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he saw this water ran and ran incessantly it ran and was nevertheless always there was always at all times the same and yet new in every moment",
+      "sha1": "86aac1a99d11fa3f43f2b3b6374cc640ad75aaf8",
+      "text": "He saw: this water ran and ran, incessantly it ran, and was nevertheless always there, was always at all times the same and yet new in every moment!",
+      "itemId": "sid-09-mw-gr-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "now i see that your eyes have changed as well they ve become completely different",
+      "sha1": "10858bc316608c7f62c59091ce67d3bf103fe7b2",
+      "text": "Now I see that your eyes have changed as well. They’ve become completely different.",
+      "itemId": "sid-09-ws-gr-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "my river has been nothing but an obstacle on their travels",
+      "sha1": "9199c1dd151647d5807e10e4f6a15b47398d5cdc",
+      "text": "my river has been nothing but an obstacle on their travels",
+      "itemId": "sid-09-wd-gr-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "i have transported many thousands and to all of them my river has been nothing but an obstacle on their travels",
+      "sha1": "c2c9e3bb00c85cd77cb2b29b14b83637324d2df2",
+      "text": "I have transported many, thousands; and to all of them, my river has been nothing but an obstacle on their travels.",
+      "itemId": "sid-09-wd-gr-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "offered him bread and water and siddhartha ate with eager pleasure and also ate with eager pleasure of the mango fruits vasudeva offered him",
+      "sha1": "f2c46d29a5df0f008253a652857350a454dce144",
+      "text": "offered him bread and water, and Siddhartha ate with eager pleasure, and also ate with eager pleasure of the mango fruits Vasudeva offered him",
+      "itemId": "sid-09-oo-gr-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "when they had reached the bank he helped him to tie the boat to the stakes after this the ferryman asked him to enter the hut offered him bread and water and siddhartha ate with eager pleasure and also ate with eager pleasure of the mango fruits vasudeva offered him",
+      "sha1": "1092af7bcfe2be7ed23a612fc586855cef4e1e6b",
+      "text": "When they had reached the bank, he helped him to tie the boat to the stakes; after this, the ferryman asked him to enter the hut, offered him bread and water, and Siddhartha ate with eager pleasure, and also ate with eager pleasure of the mango fruits Vasudeva offered him.",
+      "itemId": "sid-09-oo-gr-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "the river teaches him to listen",
+      "sha1": "d8f346070bb37302e32079a87d4b72341e8d12ec",
+      "text": "The river teaches him to listen",
+      "itemId": "sid-09-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "monks speak of the buddha s coming death",
+      "sha1": "eb3cb35b8d4dbda1bf8e5399ed34e54abf161008",
+      "text": "Monks speak of the Buddha's coming death",
+      "itemId": "sid-09-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha asks to stay as the ferryman s helper",
+      "sha1": "a0a6c96046a4bcb5a4eba5bdf0358a8aa418bb0b",
+      "text": "Siddhartha asks to stay as the ferryman's helper",
+      "itemId": "sid-09-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "the ferryman remembers him and gives his name",
+      "sha1": "7b6db14e50f376e344f7ccd06512c95adeba16d6",
+      "text": "The ferryman remembers him and gives his name",
+      "itemId": "sid-09-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "nothing was nothing will be everything is everything has existence and is present",
+      "sha1": "264d85a383466e72afa611a982bf7176d72a9fb6",
+      "text": "Nothing was, nothing will be; everything is, everything has existence and is present.",
+      "itemId": "sid-09-mw-sx-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "no my dear how should i be sad i who have been rich and happy have become even richer and happier now my son has been given to me",
+      "sha1": "913ed3cc69579b4fbdbb9af27b4ccbade4422b5d",
+      "text": "No, my dear, how should I be sad? I, who have been rich and happy, have become even richer and happier now. My son has been given to me.",
+      "itemId": "sid-09-ws-sx-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "wouldn t you ferryman like to accept these clothes which are a nuisance to me from me",
+      "sha1": "50356f0e8d79022fab2d42aee3e5d5034ac08ba9",
+      "text": "Wouldn’t you, ferryman, like to accept these clothes, which are a nuisance to me, from me?",
+      "itemId": "sid-09-wd-sx-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "just as shining out of thousand small wrinkles just as alike to a child s just as alike to an old man s",
+      "sha1": "f0119e43a823146b90ee4c2e7394a2379106c6c0",
+      "text": "just as shining out of thousand small wrinkles, just as alike to a child’s, just as alike to an old man’s",
+      "itemId": "sid-09-oo-sx-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "and time after time his smile became more similar to the ferryman s became almost just as bright almost just as throughly glowing with bliss just as shining out of thousand small wrinkles just as alike to a child s just as alike to an old man s",
+      "sha1": "0ebd1bf7eefe879822b4c40a40dbe1d3784eb7da",
+      "text": "And time after time, his smile became more similar to the ferryman’s, became almost just as bright, almost just as throughly glowing with bliss, just as shining out of thousand small wrinkles, just as alike to a child’s, just as alike to an old man’s.",
+      "itemId": "sid-09-oo-sx-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "you ve experienced suffering siddhartha but i see no sadness has entered your heart",
+      "sha1": "399ce38d11efe17bf30741172f08a36e2849506b",
+      "text": "You’ve experienced suffering, Siddhartha, but I see: no sadness has entered your heart.",
+      "itemId": "sid-09-v-sx-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva sees that sadness has not entered siddhartha s heart",
+      "sha1": "65a507d0661aad30155e6848bc706290aa8afd97",
+      "text": "Vasudeva sees that sadness has not entered Siddhartha's heart.",
+      "itemId": "sid-09-v-sx-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "vasudeva was no friend of words rarely siddhartha succeeded in persuading him to speak",
+      "sha1": "5a6b554fd24aab0e9741ade7e59bec8d60d9bd76",
+      "text": "Vasudeva was no friend of words; rarely, Siddhartha succeeded in persuading him to speak",
+      "itemId": "sid-09-mw-ph-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "often they sat in the evening together by the bank on the log said nothing and both listened to the water",
+      "sha1": "57d0caa29535121ccc8809e091bbf4e67b01a7ec",
+      "text": "Often, they sat in the evening together by the bank on the log, said nothing and both listened to the water",
+      "itemId": "sid-09-ws-ph-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "often they sat in the evening together by the bank on the log said nothing and both listened to the water which was no water to them but the voice of life the voice of what exists of what is eternally taking shape",
+      "sha1": "13641eb86845c1aa27c8b387b745612e1ed7a37f",
+      "text": "Often, they sat in the evening together by the bank on the log, said nothing and both listened to the water, which was no water to them, but the voice of life, the voice of what exists, of what is eternally taking shape.",
+      "itemId": "sid-09-ws-ph-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "they had been so it seemed to him proud and precocious words",
+      "sha1": "fd8aeaaa7aebee0bbd22d4c7a630ae705ae0085d",
+      "text": "They had been, so it seemed to him, proud and precocious words",
+      "itemId": "sid-09-wd-ph-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "they had been so it seemed to him proud and precocious words with a smile he remembered them",
+      "sha1": "d1a5ee58963c221ed60e4cc8969f322ef8808b33",
+      "text": "They had been, so it seemed to him, proud and precocious words; with a smile, he remembered them.",
+      "itemId": "sid-09-wd-ph-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "at the source and at the mouth at the waterfall at the ferry at the rapids in the sea in the mountains",
+      "sha1": "62a30f62c68c6ef23d507cd81fa5e4c9996da4e2",
+      "text": "at the source and at the mouth, at the waterfall, at the ferry, at the rapids, in the sea, in the mountains",
+      "itemId": "sid-09-oo-ph-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "it is this what you mean isn t it that the river is everywhere at once at the source and at the mouth at the waterfall at the ferry at the rapids in the sea in the mountains everywhere at once and that there is only the present time for it not the shadow of the past not the shadow of the future",
+      "sha1": "afe1ee6ee92d110b057fe3ece85c8ed320e62729",
+      "text": "“It is this what you mean, isn’t it: that the river is everywhere at once, at the source and at the mouth, at the waterfall, at the ferry, at the rapids, in the sea, in the mountains, everywhere at once, and that there is only the present time for it, not the shadow of the past, not the shadow of the future?”",
+      "itemId": "sid-09-oo-ph-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha and vasudeva build the funeral pile",
+      "sha1": "ea41e8573e3fcbb86544b4ec9f9e40debe1fea1a",
+      "text": "Siddhartha and Vasudeva build the funeral pile",
+      "itemId": "sid-09-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha asks to be the ferryman s helper",
+      "sha1": "902986b068f04dc4c086f68534d7da637d7f0d4d",
+      "text": "Siddhartha asks to be the ferryman's helper",
+      "itemId": "sid-09-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he tells his story to vasudeva",
+      "sha1": "6dc4d9cacb7d0d3e1bf0e6bfe5851f02ecce3ab6",
+      "text": "He tells his story to Vasudeva",
+      "itemId": "sid-09-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he learns from the river that there is no time",
+      "sha1": "30b3c79e3d1ecb0ef62346873bbcb4829d540ba4",
+      "text": "He learns from the river that there is no time",
+      "itemId": "sid-09-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "kamala is bitten by a snake and reaches the ferry",
+      "sha1": "7e2494b962170f7533a4d95e8dc123aa39f3a09c",
+      "text": "Kamala is bitten by a snake and reaches the ferry",
+      "itemId": "sid-09-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    }
+  ]
+}

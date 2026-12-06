@@ -1,0 +1,646 @@
+{
+  "bookId": "hermann-hesse_siddhartha_various-translators",
+  "chapter": 1,
+  "chapterIndex0": 0,
+  "chapterConvention": "'chapter' is 1-based (chapterNumber); the Dart code counts from 0 (chapterIndex0).",
+  "role": "FILTER for the chapter-end quiz: drop a candidate sentence s if norm(s) is in excludeNormalized (exact set lookup).",
+  "normalizationPython": "unicodedata.normalize('NFKC',s) -> curly quotes to straight, dashes to space -> '__+'->' _ ' -> casefold -> REPLACE non-[\\w\\s] with a space -> collapse spaces",
+  "generatedBy": "siddhartha_rof_build.py (2026-11-18)",
+  "counts": {
+    "entries": 70,
+    "excludeNormalized": 68,
+    "gameItems": 35
+  },
+  "excludeNormalized": [
+    "all knowledge of the wisest ones had been collected here in magic words pure as honey collected by bees",
+    "at dawn his father sees that he has already left in spirit",
+    "behind them blew a hot scent of quiet passion of destructive service of merciless self denial",
+    "but indignation is in my heart",
+    "dreams and restless thoughts came into his mind flowing from the water of the river sparkling from the stars of the night melting from the beams of the sun dreams came to him and a restlessness of the soul fuming from the sacrifices breathing forth from the verses of the rig veda being infused into him drop by drop from the teachings of the old brahmins",
+    "dreams came to him and a restlessness of the soul",
+    "even he who knew so much did he live in blissfulness did he have peace was he not also just a searching man a thirsty man",
+    "everything else was searching was a detour was getting lost",
+    "govinda joins him on the road",
+    "govinda knew he would not become a common brahmin not a lazy official in charge of offerings not a greedy merchant with magic spells not a vain vacuous speaker not a mean deceitful priest and also not a decent stupid sheep in the herd of the many",
+    "govinda turns pale at the news",
+    "he already knew to feel atman in the depths of his being indestructible one with the universe",
+    "he announces that he will go to the samanas",
+    "he decides to leave for the samanas",
+    "he doubts that his teachers can give him lasting peace",
+    "he had started to suspect that his venerable father and his other teachers that the wise brahmins had already revealed to him the most and best of their wisdom that they had already filled his expecting vessel with their richness and the vessel was not full the spirit was not content the soul was not calm the heart was not satisfied",
+    "he loved siddhartha s eye and sweet voice he loved his walk and the perfect decency of his movements he loved everything siddhartha did and said and what he loved most was his spirit his transcendent fiery thoughts his ardent will his high calling",
+    "he put his limbs back under control bowed to his father and went to his mother to do as his father had said",
+    "he repeats a verse about the heavenly world",
+    "he sits lost in meditation while govinda calls him",
+    "he sits under the banyan tree his soul sent after the brahman like an arrow",
+    "he stands in his father s chamber and asks permission",
+    "he wanted to follow siddhartha the beloved the splendid",
+    "he wonders why even his father must wash away sin every day",
+    "his father at last gives permission",
+    "his father was to be admired quiet and noble were his manners pure his life wise his words delicate and noble thoughts lived behind its brow but even he who knew so much did he live in blissfulness did he have peace was he not also just a searching man a thirsty man",
+    "his transcendent fiery thoughts his ardent will his high calling",
+    "i will stand and wait",
+    "in the shade of the house in the sunshine of the riverbank near the boats in the shade of the sal wood forest",
+    "in the shade of the house in the sunshine of the riverbank near the boats in the shade of the sal wood forest in the shade of the fig tree is where siddhartha grew up the handsome son of the brahmin the young falcon together with his friend govinda son of a brahmin",
+    "in the sunshine of the riverbank near the boats",
+    "marvellous wisdom was in these verses all knowledge of the wisest ones had been collected here in magic words pure as honey collected by bees",
+    "not a lazy official in charge of offerings not a greedy merchant with magic spells not a vain vacuous speaker not a mean deceitful priest",
+    "not proper it is for a brahmin to speak harsh and angry words",
+    "o siddhartha he exclaimed will your father permit you to do that",
+    "of merciless self denial",
+    "once samanas had travelled through siddhartha s town ascetics on a pilgrimage three skinny withered men neither old nor young with dusty and bloody shoulders almost naked scorched by the sun surrounded by loneliness strangers and enemies to the world strangers and lank jackals in the realm of humans",
+    "performing the sacred ablutions the sacred offerings",
+    "quiet and noble were his manners pure his life wise his words",
+    "siddhartha asks govinda to meditate with him",
+    "siddhartha asks his father for permission",
+    "siddhartha has always obeyed his father",
+    "siddhartha is certain that his father has already found lasting peace",
+    "siddhartha learns to speak the om silently and to feel atman in himself",
+    "siddhartha meditates under the banyan tree",
+    "siddhartha says he will never obey his father again",
+    "siddhartha smiles when govinda joins him",
+    "siddhartha tells govinda he will join the samanas",
+    "so long that the stars in the small window wandered and changed their relative positions ere the silence was broken",
+    "the ablutions were good but they were water they did not wash off the sin they did not heal the spirit s thirst they did not relieve the fear in his heart",
+    "the brahmin fell silent and remained silent for so long that the stars in the small window wandered and changed their relative positions ere the silence was broken",
+    "the father asks what siddhartha is waiting for",
+    "the father believes siddhartha will change his mind by morning",
+    "the father finds siddhartha still standing in the same place",
+    "the father tells him he may go",
+    "the sun tanned his light shoulders by the banks of the river when bathing performing the sacred ablutions the sacred offerings",
+    "the vessel was not full the spirit was not content the soul was not calm the heart was not satisfied",
+    "then his father realized that even now siddhartha no longer dwelt with him in his home that he had already left him",
+    "then spoke the father not proper it is for a brahmin to speak harsh and angry words",
+    "there he saw siddhartha standing his arms folded not moving from his spot",
+    "they did not wash off the sin they did not heal the spirit s thirst",
+    "three skinny withered men neither old nor young with dusty and bloody shoulders almost naked",
+    "through the small window of the chamber he looked back inside and there he saw siddhartha standing his arms folded not moving from his spot",
+    "tomorrow at daybreak i will begin the life of the samanas speak no more of it",
+    "were the gods not creations created like me and you subject to time mortal",
+    "when you ll have found blissfulness in the forest then come back and teach me to be blissful",
+    "with your permission my father i came to tell you that it is my longing to leave your house tomorrow and go to the ascetics",
+    "you have come said siddhartha and smiled"
+  ],
+  "entries": [
+    {
+      "norm": "in the sunshine of the riverbank near the boats",
+      "sha1": "02aaa949ea93f8e1d4b9296cac9a844034b46305",
+      "text": "in the sunshine of the riverbank near the boats",
+      "itemId": "sid-01-mw-sp-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "in the shade of the house in the sunshine of the riverbank near the boats in the shade of the sal wood forest in the shade of the fig tree is where siddhartha grew up the handsome son of the brahmin the young falcon together with his friend govinda son of a brahmin",
+      "sha1": "5a601eefc09062e984e9f6e3212c172303a00c18",
+      "text": "In the shade of the house, in the sunshine of the riverbank near the boats, in the shade of the Sal-wood forest, in the shade of the fig tree is where Siddhartha grew up, the handsome son of the Brahmin, the young falcon, together with his friend Govinda, son of a Brahmin.",
+      "itemId": "sid-01-mw-sp-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "tomorrow at daybreak i will begin the life of the samanas speak no more of it",
+      "sha1": "ed8cb3a531025f8a61307cccb96f72a280f75b22",
+      "text": "Tomorrow, at daybreak I will begin the life of the Samanas. Speak no more of it.",
+      "itemId": "sid-01-ws-sp-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "performing the sacred ablutions the sacred offerings",
+      "sha1": "c4251426915a950e8ee226bab6cd7462539a3b25",
+      "text": "performing the sacred ablutions, the sacred offerings",
+      "itemId": "sid-01-wd-sp-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "the sun tanned his light shoulders by the banks of the river when bathing performing the sacred ablutions the sacred offerings",
+      "sha1": "83966314a93cca838edffbfce9d383ec24f05708",
+      "text": "The sun tanned his light shoulders by the banks of the river when bathing, performing the sacred ablutions, the sacred offerings.",
+      "itemId": "sid-01-wd-sp-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha tells govinda he will join the samanas",
+      "sha1": "ac878835e26181e9047293b467bef6c8ecbff805",
+      "text": "Siddhartha tells Govinda he will join the Samanas",
+      "itemId": "sid-01-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "the father asks what siddhartha is waiting for",
+      "sha1": "b7dcdcccf1c75bed343fa6eb255a7c8e671ac632",
+      "text": "The father asks what Siddhartha is waiting for",
+      "itemId": "sid-01-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha asks govinda to meditate with him",
+      "sha1": "512091e5f4c4cb4ce09a89633ef75850a83b8b6e",
+      "text": "Siddhartha asks Govinda to meditate with him",
+      "itemId": "sid-01-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "you have come said siddhartha and smiled",
+      "sha1": "8c8e7f4af9f9b40789d2393665fb8064759b0cbb",
+      "text": "You have come,” said Siddhartha and smiled.",
+      "itemId": "sid-01-v-sp-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha smiles when govinda joins him",
+      "sha1": "8045225ff2b37d898a5fb3f08a7ff11b56303555",
+      "text": "Siddhartha smiles when Govinda joins him.",
+      "itemId": "sid-01-v-sp-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "he wanted to follow siddhartha the beloved the splendid",
+      "sha1": "0bbd3abdcd3d2bb47ff0e6d54305b64dee97d9da",
+      "text": "He wanted to follow Siddhartha, the beloved, the splendid.",
+      "itemId": "sid-01-mw-fa-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "not proper it is for a brahmin to speak harsh and angry words",
+      "sha1": "84bdbd25b1efb16006675562f8bf47b38a7fb5be",
+      "text": "Not proper it is for a Brahmin to speak harsh and angry words.",
+      "itemId": "sid-01-ws-fa-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "then spoke the father not proper it is for a brahmin to speak harsh and angry words",
+      "sha1": "675b54af5a77433da94ec48bfc421516b9b5d060",
+      "text": "Then spoke the father: “Not proper it is for a Brahmin to speak harsh and angry words.",
+      "itemId": "sid-01-ws-fa-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "in the shade of the house in the sunshine of the riverbank near the boats in the shade of the sal wood forest",
+      "sha1": "1c2699bf35c529fc06740df32c817d42ee13a095",
+      "text": "In the shade of the house, in the sunshine of the riverbank near the boats, in the shade of the Sal-wood forest",
+      "itemId": "sid-01-oo-fa-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "in the shade of the house in the sunshine of the riverbank near the boats in the shade of the sal wood forest in the shade of the fig tree is where siddhartha grew up the handsome son of the brahmin the young falcon together with his friend govinda son of a brahmin",
+      "sha1": "5a601eefc09062e984e9f6e3212c172303a00c18",
+      "text": "In the shade of the house, in the sunshine of the riverbank near the boats, in the shade of the Sal-wood forest, in the shade of the fig tree is where Siddhartha grew up, the handsome son of the Brahmin, the young falcon, together with his friend Govinda, son of a Brahmin.",
+      "itemId": "sid-01-oo-fa-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "the father tells him he may go",
+      "sha1": "e02f00c6f608c8812b3a4a6700ce31d7d404e061",
+      "text": "The father tells him he may go",
+      "itemId": "sid-01-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda turns pale at the news",
+      "sha1": "69a3cb397c9bd3aa31a6ad8ec47f105c54e03800",
+      "text": "Govinda turns pale at the news",
+      "itemId": "sid-01-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha asks his father for permission",
+      "sha1": "72a5ec56afe9eb6021d7ae9b9533c63c5922c979",
+      "text": "Siddhartha asks his father for permission",
+      "itemId": "sid-01-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha has always obeyed his father",
+      "sha1": "c1b9397432fdf519b55ae5b0f9ae2e43eb2f0954",
+      "text": "Siddhartha has always obeyed his father.",
+      "itemId": "sid-01-v-fa-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha says he will never obey his father again",
+      "sha1": "9109b64807fff2117a50b3f15e58682937343af4",
+      "text": "Siddhartha says he will never obey his father again.",
+      "itemId": "sid-01-v-fa-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "they did not wash off the sin they did not heal the spirit s thirst",
+      "sha1": "b4c78aac563afe477ca46ab5e9b591f425b6eb21",
+      "text": "they did not wash off the sin, they did not heal the spirit’s thirst",
+      "itemId": "sid-01-mw-ce-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "the ablutions were good but they were water they did not wash off the sin they did not heal the spirit s thirst they did not relieve the fear in his heart",
+      "sha1": "6e74d38206786dc9112db42ce1c3e759dcb49609",
+      "text": "The ablutions were good, but they were water, they did not wash off the sin, they did not heal the spirit’s thirst, they did not relieve the fear in his heart.",
+      "itemId": "sid-01-mw-ce-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "i will stand and wait",
+      "sha1": "71a5e7665058db2ed6c9f1fdd8e64b0a702cd055",
+      "text": "I will stand and wait.",
+      "itemId": "sid-01-ws-ce-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "dreams came to him and a restlessness of the soul",
+      "sha1": "51f4cdbd8cd919f6e89ce0ac353165f4c7f8273c",
+      "text": "dreams came to him and a restlessness of the soul",
+      "itemId": "sid-01-wd-ce-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "dreams and restless thoughts came into his mind flowing from the water of the river sparkling from the stars of the night melting from the beams of the sun dreams came to him and a restlessness of the soul fuming from the sacrifices breathing forth from the verses of the rig veda being infused into him drop by drop from the teachings of the old brahmins",
+      "sha1": "0e8520f27ab4457ec42846d72145fea0d3428a12",
+      "text": "Dreams and restless thoughts came into his mind, flowing from the water of the river, sparkling from the stars of the night, melting from the beams of the sun, dreams came to him and a restlessness of the soul, fuming from the sacrifices, breathing forth from the verses of the Rig-Veda, being infused into him, drop by drop, from the teachings of the old Brahmins.",
+      "itemId": "sid-01-wd-ce-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he stands in his father s chamber and asks permission",
+      "sha1": "c4efe32bc82463e1e33cc483aaec7514fd931bd7",
+      "text": "He stands in his father's chamber and asks permission",
+      "itemId": "sid-01-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "his father at last gives permission",
+      "sha1": "267925b42b5016b7129b7a374d50912c82b5bffc",
+      "text": "His father at last gives permission",
+      "itemId": "sid-01-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha meditates under the banyan tree",
+      "sha1": "df92972614ed62cc437480cc869ecdd8b203d3cf",
+      "text": "Siddhartha meditates under the banyan tree",
+      "itemId": "sid-01-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he announces that he will go to the samanas",
+      "sha1": "541c99ffe7e11975ffb9b1bd4eb1de5ea017237e",
+      "text": "He announces that he will go to the Samanas",
+      "itemId": "sid-01-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "there he saw siddhartha standing his arms folded not moving from his spot",
+      "sha1": "6ab3dafd230277ce8e2a289506f845040ea586e5",
+      "text": "there he saw Siddhartha standing, his arms folded, not moving from his spot",
+      "itemId": "sid-01-v-ce-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "through the small window of the chamber he looked back inside and there he saw siddhartha standing his arms folded not moving from his spot",
+      "sha1": "6bf510aece4f90503252a490bd406c6754098a44",
+      "text": "Through the small window of the chamber he looked back inside, and there he saw Siddhartha standing, his arms folded, not moving from his spot.",
+      "itemId": "sid-01-v-ce-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "the father finds siddhartha still standing in the same place",
+      "sha1": "9d50519f9a00dc93043a604667b1d5906e22a179",
+      "text": "The father finds Siddhartha still standing in the same place.",
+      "itemId": "sid-01-v-ce-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "all knowledge of the wisest ones had been collected here in magic words pure as honey collected by bees",
+      "sha1": "a2cd16ed3aa3d55b782196bd2941ae30ee1f20d2",
+      "text": "all knowledge of the wisest ones had been collected here in magic words, pure as honey collected by bees",
+      "itemId": "sid-01-mw-pe-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "marvellous wisdom was in these verses all knowledge of the wisest ones had been collected here in magic words pure as honey collected by bees",
+      "sha1": "590a7972b43b013a60f70464c8d3b4546310e048",
+      "text": "Marvellous wisdom was in these verses, all knowledge of the wisest ones had been collected here in magic words, pure as honey collected by bees.",
+      "itemId": "sid-01-mw-pe-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "o siddhartha he exclaimed will your father permit you to do that",
+      "sha1": "f1efa90cf9fcf72ecd532372567c6d18f9e54ce1",
+      "text": "O Siddhartha,” he exclaimed, “will your father permit you to do that?",
+      "itemId": "sid-01-ws-pe-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "quiet and noble were his manners pure his life wise his words",
+      "sha1": "c33888a6eb3ee042e0ad292821abf2f969da8962",
+      "text": "quiet and noble were his manners, pure his life, wise his words",
+      "itemId": "sid-01-oo-pe-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "his father was to be admired quiet and noble were his manners pure his life wise his words delicate and noble thoughts lived behind its brow but even he who knew so much did he live in blissfulness did he have peace was he not also just a searching man a thirsty man",
+      "sha1": "78e5a3ed83c3a18b6d690638f1020f0770abe6b2",
+      "text": "His father was to be admired, quiet and noble were his manners, pure his life, wise his words, delicate and noble thoughts lived behind its brow—but even he, who knew so much, did he live in blissfulness, did he have peace, was he not also just a searching man, a thirsty man?",
+      "itemId": "sid-01-oo-pe-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "but indignation is in my heart",
+      "sha1": "87dbcb4dcd22ed11b90a818336c47990a4752025",
+      "text": "But indignation is in my heart.",
+      "itemId": "sid-01-wd-pe-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "then his father realized that even now siddhartha no longer dwelt with him in his home that he had already left him",
+      "sha1": "09fa534369bb6a1f60f7c6fdce4e5f640acbaa43",
+      "text": "Then his father realized that even now Siddhartha no longer dwelt with him in his home, that he had already left him.",
+      "itemId": "sid-01-v-pe-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "the father believes siddhartha will change his mind by morning",
+      "sha1": "2c45661eb662926532f19838c9b4971ce84fb0fd",
+      "text": "The father believes Siddhartha will change his mind by morning.",
+      "itemId": "sid-01-v-pe-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "he already knew to feel atman in the depths of his being indestructible one with the universe",
+      "sha1": "55d586e241df83be91f6e80c4630ac6e320562eb",
+      "text": "He already knew to feel Atman in the depths of his being, indestructible, one with the universe.",
+      "itemId": "sid-01-mw-gr-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "when you ll have found blissfulness in the forest then come back and teach me to be blissful",
+      "sha1": "742609fbbd01e96abb356d8098c5033a5b36681f",
+      "text": "When you’ll have found blissfulness in the forest, then come back and teach me to be blissful.",
+      "itemId": "sid-01-ws-gr-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "of merciless self denial",
+      "sha1": "900f61c8363d79429d1fde597041dcbde9e1e0bd",
+      "text": "of merciless self-denial",
+      "itemId": "sid-01-wd-gr-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "behind them blew a hot scent of quiet passion of destructive service of merciless self denial",
+      "sha1": "c6ddd2f581f04337f3d0263374ba3960de76f693",
+      "text": "Behind them blew a hot scent of quiet passion, of destructive service, of merciless self-denial.",
+      "itemId": "sid-01-wd-gr-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "three skinny withered men neither old nor young with dusty and bloody shoulders almost naked",
+      "sha1": "6db8ff922fdfb2d3c1ac68b9b498824792baf4ee",
+      "text": "three skinny, withered men, neither old nor young, with dusty and bloody shoulders, almost naked",
+      "itemId": "sid-01-oo-gr-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "once samanas had travelled through siddhartha s town ascetics on a pilgrimage three skinny withered men neither old nor young with dusty and bloody shoulders almost naked scorched by the sun surrounded by loneliness strangers and enemies to the world strangers and lank jackals in the realm of humans",
+      "sha1": "3a80b6d78e57fa553ba412b1cb41ea77c59efeb2",
+      "text": "Once, Samanas had travelled through Siddhartha’s town, ascetics on a pilgrimage, three skinny, withered men, neither old nor young, with dusty and bloody shoulders, almost naked, scorched by the sun, surrounded by loneliness, strangers and enemies to the world, strangers and lank jackals in the realm of humans.",
+      "itemId": "sid-01-oo-gr-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he decides to leave for the samanas",
+      "sha1": "0d46a2c4dc12d4c51fc4204d8e70ad911cb0f194",
+      "text": "He decides to leave for the Samanas",
+      "itemId": "sid-01-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he doubts that his teachers can give him lasting peace",
+      "sha1": "94fa16021c204d13bf232d02fbd790f55fa84883",
+      "text": "He doubts that his teachers can give him lasting peace",
+      "itemId": "sid-01-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he repeats a verse about the heavenly world",
+      "sha1": "4bf2810817684b8f8e5063f69d2a4f9a2f9ab294",
+      "text": "He repeats a verse about the heavenly world",
+      "itemId": "sid-01-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he sits lost in meditation while govinda calls him",
+      "sha1": "612f37367fb368326dcb0a64ff897e557fd17454",
+      "text": "He sits lost in meditation while Govinda calls him",
+      "itemId": "sid-01-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "were the gods not creations created like me and you subject to time mortal",
+      "sha1": "0065c3891cb6ff993528c5801011569f7bd38dcc",
+      "text": "Were the gods not creations, created like me and you, subject to time, mortal?",
+      "itemId": "sid-01-mw-sx-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "with your permission my father i came to tell you that it is my longing to leave your house tomorrow and go to the ascetics",
+      "sha1": "14a7932e668f021d42417064c0206cca2943f2e7",
+      "text": "With your permission, my father. I came to tell you that it is my longing to leave your house tomorrow and go to the ascetics.",
+      "itemId": "sid-01-ws-sx-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "his transcendent fiery thoughts his ardent will his high calling",
+      "sha1": "7fd8a30170480b80aabe321132b838ff156a8c7d",
+      "text": "his transcendent, fiery thoughts, his ardent will, his high calling",
+      "itemId": "sid-01-wd-sx-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he loved siddhartha s eye and sweet voice he loved his walk and the perfect decency of his movements he loved everything siddhartha did and said and what he loved most was his spirit his transcendent fiery thoughts his ardent will his high calling",
+      "sha1": "248bf31d9debb4828009f34989bc8ded8d694795",
+      "text": "He loved Siddhartha’s eye and sweet voice, he loved his walk and the perfect decency of his movements, he loved everything Siddhartha did and said and what he loved most was his spirit, his transcendent, fiery thoughts, his ardent will, his high calling.",
+      "itemId": "sid-01-wd-sx-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "the vessel was not full the spirit was not content the soul was not calm the heart was not satisfied",
+      "sha1": "8aafad6c4c9681cae8de03cdbbeb315f196aa769",
+      "text": "the vessel was not full, the spirit was not content, the soul was not calm, the heart was not satisfied",
+      "itemId": "sid-01-oo-sx-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he had started to suspect that his venerable father and his other teachers that the wise brahmins had already revealed to him the most and best of their wisdom that they had already filled his expecting vessel with their richness and the vessel was not full the spirit was not content the soul was not calm the heart was not satisfied",
+      "sha1": "925a5b11677c0ef40a92b645361400a0ac8613b3",
+      "text": "He had started to suspect that his venerable father and his other teachers, that the wise Brahmins had already revealed to him the most and best of their wisdom, that they had already filled his expecting vessel with their richness, and the vessel was not full, the spirit was not content, the soul was not calm, the heart was not satisfied.",
+      "itemId": "sid-01-oo-sx-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "even he who knew so much did he live in blissfulness did he have peace was he not also just a searching man a thirsty man",
+      "sha1": "ee4d81fd175649f175125fff7f386b4c7867c6d7",
+      "text": "even he, who knew so much, did he live in blissfulness, did he have peace, was he not also just a searching man, a thirsty man?",
+      "itemId": "sid-01-v-sx-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "his father was to be admired quiet and noble were his manners pure his life wise his words delicate and noble thoughts lived behind its brow but even he who knew so much did he live in blissfulness did he have peace was he not also just a searching man a thirsty man",
+      "sha1": "78e5a3ed83c3a18b6d690638f1020f0770abe6b2",
+      "text": "His father was to be admired, quiet and noble were his manners, pure his life, wise his words, delicate and noble thoughts lived behind its brow—but even he, who knew so much, did he live in blissfulness, did he have peace, was he not also just a searching man, a thirsty man?",
+      "itemId": "sid-01-v-sx-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha is certain that his father has already found lasting peace",
+      "sha1": "752584106652fcf725f1eb20b36cfab97bdc99a9",
+      "text": "Siddhartha is certain that his father has already found lasting peace.",
+      "itemId": "sid-01-v-sx-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "everything else was searching was a detour was getting lost",
+      "sha1": "fe270c76adc805db65fa87cbbf896051a297cbae",
+      "text": "Everything else was searching, was a detour, was getting lost.",
+      "itemId": "sid-01-mw-ph-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he put his limbs back under control bowed to his father and went to his mother to do as his father had said",
+      "sha1": "d8237b7248b1899c46208100c15af71cd2fef68a",
+      "text": "He put his limbs back under control, bowed to his father, and went to his mother to do as his father had said.",
+      "itemId": "sid-01-ws-ph-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "so long that the stars in the small window wandered and changed their relative positions ere the silence was broken",
+      "sha1": "50113dad7e06856a84f5925cd5dc85cc56b62907",
+      "text": "so long that the stars in the small window wandered and changed their relative positions, ere the silence was broken",
+      "itemId": "sid-01-wd-ph-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "the brahmin fell silent and remained silent for so long that the stars in the small window wandered and changed their relative positions ere the silence was broken",
+      "sha1": "b870e5c747d45cdfbe3d7df28954e3c57c375213",
+      "text": "The Brahmin fell silent, and remained silent for so long that the stars in the small window wandered and changed their relative positions, ere the silence was broken.",
+      "itemId": "sid-01-wd-ph-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "not a lazy official in charge of offerings not a greedy merchant with magic spells not a vain vacuous speaker not a mean deceitful priest",
+      "sha1": "3ae8cb27be0807019dd319c8723de17f2f70074b",
+      "text": "not a lazy official in charge of offerings; not a greedy merchant with magic spells; not a vain, vacuous speaker; not a mean, deceitful priest",
+      "itemId": "sid-01-oo-ph-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "govinda knew he would not become a common brahmin not a lazy official in charge of offerings not a greedy merchant with magic spells not a vain vacuous speaker not a mean deceitful priest and also not a decent stupid sheep in the herd of the many",
+      "sha1": "5033e7604a861e0992c58419f2951fb0ed49e428",
+      "text": "Govinda knew: he would not become a common Brahmin, not a lazy official in charge of offerings; not a greedy merchant with magic spells; not a vain, vacuous speaker; not a mean, deceitful priest; and also not a decent, stupid sheep in the herd of the many.",
+      "itemId": "sid-01-oo-ph-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he wonders why even his father must wash away sin every day",
+      "sha1": "27b6f94c533b5e841e6f00ad53fe44294580ece0",
+      "text": "He wonders why even his father must wash away sin every day",
+      "itemId": "sid-01-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he sits under the banyan tree his soul sent after the brahman like an arrow",
+      "sha1": "9cc4da9180e374ee202fbcd54d53848efc2d952a",
+      "text": "He sits under the banyan tree, his soul sent after the Brahman like an arrow",
+      "itemId": "sid-01-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "at dawn his father sees that he has already left in spirit",
+      "sha1": "ab905a8346a43f31c0b452fa93e7e15c9ccdfb68",
+      "text": "At dawn his father sees that he has already left in spirit",
+      "itemId": "sid-01-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda joins him on the road",
+      "sha1": "50ea4668b969c66e66d4bb33527bd1a7337ef453",
+      "text": "Govinda joins him on the road",
+      "itemId": "sid-01-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha learns to speak the om silently and to feel atman in himself",
+      "sha1": "1faa370f66cf4e55f291378f325e59db457b1a10",
+      "text": "Siddhartha learns to speak the Om silently and to feel Atman in himself",
+      "itemId": "sid-01-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    }
+  ]
+}

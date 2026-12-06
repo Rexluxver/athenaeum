@@ -75,6 +75,7 @@ Credits screen.
 | panini_pantheon_interior.jpg | Giovanni Paolo Panini, *Interior of the Pantheon, Rome*, 1747 · Cleveland Museum of Art, CC0 · clevelandart.org/art/1974.39 | API CC0; `1974.39_print.jpg` | True to the Text? |
 | church_twilight_wilderness.jpg | Frederic Edwin Church, *Twilight in the Wilderness*, 1860 · Cleveland Museum of Art, CC0 · clevelandart.org/art/1965.233 | API CC0; `1965.233_print.jpg` | Round results and every share card |
 | renoir_oarsmen_chatou.jpg | Pierre-Auguste Renoir, *Oarsmen at Chatou*, 1879 · National Gallery of Art, Washington, Gift of Sam A. Lewisohn, 1951.5.2 (museum record: "Auguste Renoir") · Public domain (NGA Open Access, CC0) · objectid 39759 | NGA open data `published_images.csv`: uuid 1153f2b7-bfe6-4159-8ca4-211ce86564b1, objectid 39759, openaccess=1, 12867×10469; `objects.csv`: 39759, 1951.5.2, "Oarsmen at Chatou", 1879. Downloaded via IIIF `/full/1290,/0/default.jpg` | Crossword (crop `Alignment(-0.6, 0)`, top scrim 0.80) |
+| waldmuller_prater_landscape.jpg | Ferdinand Georg Waldmüller, *Prater Landscape*, c. 1831 · Cleveland Museum of Art, CC0 · clevelandart.org/art/1983.155 | Cleveland Open Access API `share_license_status: CC0` (checked Nov 17, 2026); `1983.155_print.jpg` (1902×1536), resized to 1280 px wide. **Solon's rights check pending** (Brandon approved the pick Nov 17, 2026) | Games hub backdrop (`kGamesHubPainting`) |
 
 Short credit on share cards (Solon's format), e.g.
 "Frederic Edwin Church, Twilight in the Wilderness (1860) · Cleveland Museum

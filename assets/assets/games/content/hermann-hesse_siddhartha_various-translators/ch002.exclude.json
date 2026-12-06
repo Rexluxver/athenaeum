@@ -1,0 +1,725 @@
+{
+  "bookId": "hermann-hesse_siddhartha_various-translators",
+  "chapter": 3,
+  "chapterIndex0": 2,
+  "chapterConvention": "'chapter' is 1-based (chapterNumber); the Dart code counts from 0 (chapterIndex0).",
+  "role": "FILTER for the chapter-end quiz: drop a candidate sentence s if norm(s) is in excludeNormalized (exact set lookup).",
+  "normalizationPython": "unicodedata.normalize('NFKC',s) -> curly quotes to straight, dashes to space -> '__+'->' _ ' -> casefold -> REPLACE non-[\\w\\s] with a space -> collapse spaces",
+  "generatedBy": "siddhartha_rof_build.py (2026-11-18)",
+  "counts": {
+    "entries": 79,
+    "excludeNormalized": 75,
+    "gameItems": 35
+  },
+  "excludeNormalized": [
+    "a single man before whom i would have to lower my glance",
+    "and do you believe o stranger o samana do you believe that it would be better for them all to abandon the teachings and to return into the life of the world and of desires",
+    "behold then govinda the shy one also stepped forward and spoke i also take my refuge in the exalted one and his teachings",
+    "but be warned o seeker of knowledge of the thicket of opinions and of arguing about words",
+    "but his face and his walk his quietly lowered glance his quietly dangling hand and even every finger of his quietly dangling hand expressed peace expressed perfection did not search did not imitate breathed softly in an unwithering calm in an unwithering light an untouchable peace",
+    "but the teachings you ve heard from me are no opinion and their goal is not to explain the world to those who seek knowledge",
+    "did not search did not imitate breathed softly in an unwithering calm in an unwithering light an untouchable peace",
+    "do you believe that it would be better for them all to abandon the teachings and to return into the life of the world and of desires",
+    "does it please the venerable one to listen to me for one moment longer",
+    "every child knew the name of the exalted buddha",
+    "everything in your teachings is perfectly clear is proven you are presenting the world as a perfect chain a chain which is never and nowhere broken an eternal chain the links of which are causes and effects",
+    "govinda asks siddhartha to join them",
+    "govinda asks to join the community",
+    "govinda joins the buddha s followers",
+    "govinda joins the community",
+    "govinda leaves with the new monks",
+    "govinda says he takes refuge in the buddha",
+    "govinda weeps because his friend is leaving him",
+    "he saw him a simple man in a yellow robe bearing the alms dish in his hand",
+    "he saw him a simple man in a yellow robe bearing the alms dish in his hand walking silently",
+    "i also take my refuge in the exalted one and his teachings",
+    "i am deprived by the buddha thought siddhartha i am deprived and even more he has given to me",
+    "i have never before seen a person glance and smile sit and walk this way he thought truly i wish to be able to glance and smile sit and walk this way too thus free thus venerable thus concealed thus open thus childlike and mysterious",
+    "i have not doubted for a single moment that you are buddha that you have reached the goal",
+    "i have not doubted for a single moment that you are buddha that you have reached the goal the highest goal towards which so many thousands of brahmins and sons of brahmins are on their way",
+    "i m repeating it i wish that you would go this path up to its end that you shall find salvation",
+    "i saw a man siddhartha thought a single man before whom i would have to lower my glance",
+    "i wish that you would go this path up to its end that you shall find salvation",
+    "if i merely were one of your disciples o venerable one i d fear that it might happen to me that only seemingly only deceptively my self would be calm and be redeemed but that in truth it would live on and grow for then i had replaced my self with the teachings my duty to follow you my love for you and the community of the monks",
+    "in the town of savathi every child knew the name of the exalted buddha and every house was prepared to fill the alms dish of gotama s disciples the silently begging ones",
+    "many times i have seen him the exalted one",
+    "never before had siddhartha venerated a person so much",
+    "never before had siddhartha venerated a person so much never before had he loved a person as much as this one",
+    "never before has this been presented so irrefutably",
+    "never before has this been seen so clearly never before has this been presented so irrefutably truly the heart of every brahmin has to beat stronger with love once he has seen the world through your teachings perfectly connected without gaps clear as a crystal not depending on chance not depending on gods",
+    "no searching no desire no imitation no effort to be seen only light and peace",
+    "not to seek other better teachings for i know there are none but to depart from all teachings and all teachers",
+    "on all paths of the marvellous grove monks walked in yellow robes under the trees they sat here and there in deep contemplation or in a conversation about spiritual matters the shady gardens looked like a city full of people bustling like bees",
+    "only a person who has succeeded in reaching the innermost part of his self would glance and walk this way",
+    "only seemingly only deceptively my self would be calm and be redeemed",
+    "perfectly connected without gaps clear as a crystal not depending on chance not depending on gods",
+    "quoth the woman many times i have seen him the exalted one",
+    "siddhartha feels deep reverence as he watches the buddha",
+    "siddhartha is leaving to look for better teachings elsewhere",
+    "siddhartha points out the buddha",
+    "siddhartha points out the buddha among the monks",
+    "siddhartha says the buddha s teachings are false",
+    "siddhartha speaks to the buddha alone",
+    "siddhartha tells govinda he will leave him",
+    "siddhartha thinks that the buddha has given him himself",
+    "siddhartha wishes govinda well on the path he has chosen",
+    "suffering was life full of suffering was the world but salvation from suffering had been found",
+    "suffering was life full of suffering was the world but salvation from suffering had been found salvation was obtained by him who would walk the path of the buddha",
+    "taught the four main doctrines taught the eightfold path patiently he went the usual path of the teachings of the examples of the repetitions",
+    "the buddha teaches in the evening",
+    "the buddha teaches the crowd",
+    "the friends ask a woman where the buddha lives",
+    "the friends beg for food in savathi",
+    "the friends see that the buddha eats very little",
+    "the shady gardens looked like a city full of people bustling like bees",
+    "the two samanas recognised him solely by the perfection of his calm",
+    "the woman says she has never seen the buddha",
+    "the young man summoned his courage and asked the venerable one for the permission to talk to him",
+    "their goal is not to explain the world to those who seek knowledge",
+    "then he happened to meet gotama the exalted one and when he greeted him with respect and the buddha s glance was so full of kindness and calm the young man summoned his courage and asked the venerable one for the permission to talk to him",
+    "they saw gotama returning what he ate could not even have satisfied a bird s appetite and they saw him retiring into the shade of the mango trees",
+    "this is why i am continuing my travels not to seek other better teachings for i know there are none but to depart from all teachings and all teachers and to reach my goal by myself or to die",
+    "this one is the buddha",
+    "thus free thus venerable thus concealed thus open thus childlike and mysterious",
+    "thus gotama walked towards the town to collect alms and the two samanas recognised him solely by the perfection of his calm by the quietness of his appearance in which there was no searching no desire no imitation no effort to be seen only light and peace",
+    "truly only a person who has succeeded in reaching the innermost part of his self would glance and walk this way",
+    "what he ate could not even have satisfied a bird s appetite",
+    "with a soft yet firm voice the exalted one spoke taught the four main doctrines taught the eightfold path patiently he went the usual path of the teachings of the examples of the repetitions brightly and quietly his voice hovered over the listeners like a light like a starry sky",
+    "you are presenting the world as a perfect chain a chain which is never and nowhere broken",
+    "you have renounced your home and your parents renounced your birth and possessions renounced your free will renounced all friendship"
+  ],
+  "entries": [
+    {
+      "norm": "every child knew the name of the exalted buddha",
+      "sha1": "85b3114019d093cad26dd2c3b368efe45e0d78d0",
+      "text": "every child knew the name of the exalted Buddha",
+      "itemId": "sid-03-mw-sp-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "in the town of savathi every child knew the name of the exalted buddha and every house was prepared to fill the alms dish of gotama s disciples the silently begging ones",
+      "sha1": "d639f71ec05da8615d14ede4e7ac0bb08aba52f2",
+      "text": "In the town of Savathi, every child knew the name of the exalted Buddha, and every house was prepared to fill the alms-dish of Gotama’s disciples, the silently begging ones.",
+      "itemId": "sid-03-mw-sp-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "this one is the buddha",
+      "sha1": "aa4a74da90e84b32bb725d3e5eee27d2a48623c6",
+      "text": "This one is the Buddha.",
+      "itemId": "sid-03-ws-sp-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "the shady gardens looked like a city full of people bustling like bees",
+      "sha1": "a8cb9cf746413de31c0d6747a0e29347b26fed30",
+      "text": "the shady gardens looked like a city, full of people, bustling like bees",
+      "itemId": "sid-03-wd-sp-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "on all paths of the marvellous grove monks walked in yellow robes under the trees they sat here and there in deep contemplation or in a conversation about spiritual matters the shady gardens looked like a city full of people bustling like bees",
+      "sha1": "a73b41c5e00bf37a749edb779ef19be260f6ccc8",
+      "text": "On all paths of the marvellous grove, monks walked in yellow robes, under the trees they sat here and there, in deep contemplation—or in a conversation about spiritual matters, the shady gardens looked like a city, full of people, bustling like bees.",
+      "itemId": "sid-03-wd-sp-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha points out the buddha",
+      "sha1": "366f94bfa2a974fac37bff1c8ff4ddfddd7898ab",
+      "text": "Siddhartha points out the Buddha",
+      "itemId": "sid-03-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda joins the buddha s followers",
+      "sha1": "68dcc4892c9001a2dccc6ca919a9c99526cfeaf3",
+      "text": "Govinda joins the Buddha's followers",
+      "itemId": "sid-03-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "the friends beg for food in savathi",
+      "sha1": "ecfb33fa0eb79b2f81ce23ee2f815df6d284e531",
+      "text": "The friends beg for food in Savathi",
+      "itemId": "sid-03-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "many times i have seen him the exalted one",
+      "sha1": "044dc78898873d85f31500b913f4f371c16439af",
+      "text": "Many times I have seen him, the exalted one.",
+      "itemId": "sid-03-v-sp-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "quoth the woman many times i have seen him the exalted one",
+      "sha1": "2c958867391baefe96f582e9f7698567f2e7eb5e",
+      "text": "Quoth the woman: “Many times I have seen him, the exalted one.",
+      "itemId": "sid-03-v-sp-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "the woman says she has never seen the buddha",
+      "sha1": "a13dcc22afb1d714a073bfbae4087d06ed80dd8c",
+      "text": "The woman says she has never seen the Buddha.",
+      "itemId": "sid-03-v-sp-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "he saw him a simple man in a yellow robe bearing the alms dish in his hand",
+      "sha1": "5cc718e349d7ccfc35cfc56eb6058d3d091bc14e",
+      "text": "He saw him, a simple man in a yellow robe, bearing the alms-dish in his hand",
+      "itemId": "sid-03-mw-fa-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he saw him a simple man in a yellow robe bearing the alms dish in his hand walking silently",
+      "sha1": "5302b5a40fc26b128222029d5a41eafcd93b0c5e",
+      "text": "He saw him, a simple man in a yellow robe, bearing the alms-dish in his hand, walking silently.",
+      "itemId": "sid-03-mw-fa-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "i also take my refuge in the exalted one and his teachings",
+      "sha1": "a548ae5b3437d20eafb3ffb868ff49458e3fa519",
+      "text": "I also take my refuge in the exalted one and his teachings",
+      "itemId": "sid-03-ws-fa-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "behold then govinda the shy one also stepped forward and spoke i also take my refuge in the exalted one and his teachings",
+      "sha1": "0cc72bf86ad2716f93c52e7246bfae66dadcbc3e",
+      "text": "Behold, then Govinda, the shy one, also stepped forward and spoke: “I also take my refuge in the exalted one and his teachings,”",
+      "itemId": "sid-03-ws-fa-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "no searching no desire no imitation no effort to be seen only light and peace",
+      "sha1": "e9ddbdf485627e6c53a4574ae588b51fde3deeb0",
+      "text": "no searching, no desire, no imitation, no effort to be seen, only light and peace",
+      "itemId": "sid-03-oo-fa-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "thus gotama walked towards the town to collect alms and the two samanas recognised him solely by the perfection of his calm by the quietness of his appearance in which there was no searching no desire no imitation no effort to be seen only light and peace",
+      "sha1": "9a188027a33fe2fdfb94c1e6bb273135a8c12138",
+      "text": "Thus Gotama walked towards the town, to collect alms, and the two Samanas recognised him solely by the perfection of his calm, by the quietness of his appearance, in which there was no searching, no desire, no imitation, no effort to be seen, only light and peace.",
+      "itemId": "sid-03-oo-fa-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "govinda weeps because his friend is leaving him",
+      "sha1": "27bcbb2575b9080f0244fdb856d7ffa12e9bd158",
+      "text": "Govinda weeps because his friend is leaving him",
+      "itemId": "sid-03-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda leaves with the new monks",
+      "sha1": "f94d28381962d41d9df80dd8c8f5d641b09c59ac",
+      "text": "Govinda leaves with the new monks",
+      "itemId": "sid-03-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda says he takes refuge in the buddha",
+      "sha1": "c8e952627eb1d426804dd43ae3832125ec66b05f",
+      "text": "Govinda says he takes refuge in the Buddha",
+      "itemId": "sid-03-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "i wish that you would go this path up to its end that you shall find salvation",
+      "sha1": "5f49da6b07c3112ae90daa3afe408d4f465d3fdd",
+      "text": "I wish that you would go this path up to its end, that you shall find salvation!",
+      "itemId": "sid-03-v-fa-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "i m repeating it i wish that you would go this path up to its end that you shall find salvation",
+      "sha1": "448858e0130325f0b125a7da79f8c3fbdcd73884",
+      "text": "I’m repeating it: I wish that you would go this path up to its end, that you shall find salvation!”",
+      "itemId": "sid-03-v-fa-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha wishes govinda well on the path he has chosen",
+      "sha1": "555804d6c19618b919cf6bfbf3955fb5c6cdda8b",
+      "text": "Siddhartha wishes Govinda well on the path he has chosen.",
+      "itemId": "sid-03-v-fa-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "suffering was life full of suffering was the world but salvation from suffering had been found",
+      "sha1": "350f36c7ad2ac6d71e51c5fefc6eed97461e1cc5",
+      "text": "Suffering was life, full of suffering was the world, but salvation from suffering had been found",
+      "itemId": "sid-03-mw-ce-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "suffering was life full of suffering was the world but salvation from suffering had been found salvation was obtained by him who would walk the path of the buddha",
+      "sha1": "f31ddd64754497d4b5e4bf12d1fa203fd5f79bd8",
+      "text": "Suffering was life, full of suffering was the world, but salvation from suffering had been found: salvation was obtained by him who would walk the path of the Buddha.",
+      "itemId": "sid-03-mw-ce-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "does it please the venerable one to listen to me for one moment longer",
+      "sha1": "af597b5977c3533ab42adccaf5737e668f1e1f74",
+      "text": "Does it please the venerable one to listen to me for one moment longer?",
+      "itemId": "sid-03-ws-ce-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "never before had siddhartha venerated a person so much",
+      "sha1": "36fa76692705a827d63f955079eb6135eca653d6",
+      "text": "Never before had Siddhartha venerated a person so much",
+      "itemId": "sid-03-wd-ce-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "never before had siddhartha venerated a person so much never before had he loved a person as much as this one",
+      "sha1": "5a58cbaba477b50bf5ec74f96c585e11600cfcf2",
+      "text": "Never before had Siddhartha venerated a person so much, never before had he loved a person as much as this one.",
+      "itemId": "sid-03-wd-ce-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha points out the buddha among the monks",
+      "sha1": "92d7782726c6dbaa4799d3620abbb01cacda6743",
+      "text": "Siddhartha points out the Buddha among the monks",
+      "itemId": "sid-03-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "the buddha teaches in the evening",
+      "sha1": "8ce773ed01277f872f65554cced9f52e28da56db",
+      "text": "The Buddha teaches in the evening",
+      "itemId": "sid-03-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda asks to join the community",
+      "sha1": "8263b72689a7255e06c6ef8d1ac41c5ed9af4876",
+      "text": "Govinda asks to join the community",
+      "itemId": "sid-03-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "the friends ask a woman where the buddha lives",
+      "sha1": "f27acad3ddf0c45f58274786c49e9494d4a82cb6",
+      "text": "The friends ask a woman where the Buddha lives",
+      "itemId": "sid-03-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "what he ate could not even have satisfied a bird s appetite",
+      "sha1": "cdf24b4a85f41b4824b7d7e2a75b68aabbbd4f9e",
+      "text": "what he ate could not even have satisfied a bird’s appetite",
+      "itemId": "sid-03-v-ce-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "they saw gotama returning what he ate could not even have satisfied a bird s appetite and they saw him retiring into the shade of the mango trees",
+      "sha1": "40dea7a61c365f0583a948601f7e561bd0ff4fd2",
+      "text": "They saw Gotama returning—what he ate could not even have satisfied a bird’s appetite, and they saw him retiring into the shade of the mango trees.",
+      "itemId": "sid-03-v-ce-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "the friends see that the buddha eats very little",
+      "sha1": "bcb5f6405cf6e5aadccb6d55cdaaab1a7be0d7bd",
+      "text": "The friends see that the Buddha eats very little.",
+      "itemId": "sid-03-v-ce-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "the two samanas recognised him solely by the perfection of his calm",
+      "sha1": "911ebe3bb6492c770e35f85514be09c26a03b46a",
+      "text": "the two Samanas recognised him solely by the perfection of his calm",
+      "itemId": "sid-03-mw-pe-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "thus gotama walked towards the town to collect alms and the two samanas recognised him solely by the perfection of his calm by the quietness of his appearance in which there was no searching no desire no imitation no effort to be seen only light and peace",
+      "sha1": "9a188027a33fe2fdfb94c1e6bb273135a8c12138",
+      "text": "Thus Gotama walked towards the town, to collect alms, and the two Samanas recognised him solely by the perfection of his calm, by the quietness of his appearance, in which there was no searching, no desire, no imitation, no effort to be seen, only light and peace.",
+      "itemId": "sid-03-mw-pe-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "but be warned o seeker of knowledge of the thicket of opinions and of arguing about words",
+      "sha1": "227212d2e0022426a49f3a14887f9f3dac4acc7b",
+      "text": "But be warned, O seeker of knowledge, of the thicket of opinions and of arguing about words.",
+      "itemId": "sid-03-ws-pe-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "taught the four main doctrines taught the eightfold path patiently he went the usual path of the teachings of the examples of the repetitions",
+      "sha1": "4cfeb1817c15c7ebbcdcacb5cc6cb40e9d858c80",
+      "text": "taught the four main doctrines, taught the eightfold path, patiently he went the usual path of the teachings, of the examples, of the repetitions",
+      "itemId": "sid-03-oo-pe-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "with a soft yet firm voice the exalted one spoke taught the four main doctrines taught the eightfold path patiently he went the usual path of the teachings of the examples of the repetitions brightly and quietly his voice hovered over the listeners like a light like a starry sky",
+      "sha1": "0feb0ca16b362f8edc4597a62914f1af9fbcb184",
+      "text": "With a soft, yet firm voice the exalted one spoke, taught the four main doctrines, taught the eightfold path, patiently he went the usual path of the teachings, of the examples, of the repetitions, brightly and quietly his voice hovered over the listeners, like a light, like a starry sky.",
+      "itemId": "sid-03-oo-pe-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "the young man summoned his courage and asked the venerable one for the permission to talk to him",
+      "sha1": "d306974d7354e7f27193353f8c3eeddbeffa384c",
+      "text": "the young man summoned his courage and asked the venerable one for the permission to talk to him",
+      "itemId": "sid-03-wd-pe-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "then he happened to meet gotama the exalted one and when he greeted him with respect and the buddha s glance was so full of kindness and calm the young man summoned his courage and asked the venerable one for the permission to talk to him",
+      "sha1": "99c02a9f5ee14d299d5366b3e8dc059774f38922",
+      "text": "Then he happened to meet Gotama, the exalted one, and when he greeted him with respect and the Buddha’s glance was so full of kindness and calm, the young man summoned his courage and asked the venerable one for the permission to talk to him.",
+      "itemId": "sid-03-wd-pe-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "i have not doubted for a single moment that you are buddha that you have reached the goal",
+      "sha1": "b9c87dc67622ea2341fe34b8aa631abd489118e3",
+      "text": "I have not doubted for a single moment that you are Buddha, that you have reached the goal",
+      "itemId": "sid-03-v-pe-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "i have not doubted for a single moment that you are buddha that you have reached the goal the highest goal towards which so many thousands of brahmins and sons of brahmins are on their way",
+      "sha1": "e6272028ebde003f51ff11fb3917a7b3ed362ab2",
+      "text": "I have not doubted for a single moment that you are Buddha, that you have reached the goal, the highest goal towards which so many thousands of Brahmins and sons of Brahmins are on their way.",
+      "itemId": "sid-03-v-pe-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha says the buddha s teachings are false",
+      "sha1": "c23e4af66fdf7a5d2bc4d7dbf0cf12066f55af6f",
+      "text": "Siddhartha says the Buddha's teachings are false.",
+      "itemId": "sid-03-v-pe-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "you are presenting the world as a perfect chain a chain which is never and nowhere broken",
+      "sha1": "c7720203b6dbe9561c99bd28c8c6a8d7a76407ce",
+      "text": "you are presenting the world as a perfect chain, a chain which is never and nowhere broken",
+      "itemId": "sid-03-mw-gr-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "everything in your teachings is perfectly clear is proven you are presenting the world as a perfect chain a chain which is never and nowhere broken an eternal chain the links of which are causes and effects",
+      "sha1": "41209c70862bde77d3efe9aae9c173c45f0c9a09",
+      "text": "Everything in your teachings is perfectly clear, is proven; you are presenting the world as a perfect chain, a chain which is never and nowhere broken, an eternal chain the links of which are causes and effects.",
+      "itemId": "sid-03-mw-gr-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "do you believe that it would be better for them all to abandon the teachings and to return into the life of the world and of desires",
+      "sha1": "a903152304461331e8375991dd819b7de6ab0ffd",
+      "text": "do you believe that it would be better for them all to abandon the teachings and to return into the life of the world and of desires?",
+      "itemId": "sid-03-ws-gr-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "and do you believe o stranger o samana do you believe that it would be better for them all to abandon the teachings and to return into the life of the world and of desires",
+      "sha1": "a2e52788cc6f88fa4df798eb904da6691c3da27b",
+      "text": "And do you believe, O stranger, O Samana, do you believe that it would be better for them all to abandon the teachings and to return into the life of the world and of desires?”",
+      "itemId": "sid-03-ws-gr-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "never before has this been presented so irrefutably",
+      "sha1": "6d9153b89d29f1ddb641f030d60355dce4deb5d7",
+      "text": "never before has this been presented so irrefutably",
+      "itemId": "sid-03-wd-gr-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "never before has this been seen so clearly never before has this been presented so irrefutably truly the heart of every brahmin has to beat stronger with love once he has seen the world through your teachings perfectly connected without gaps clear as a crystal not depending on chance not depending on gods",
+      "sha1": "91f0a484cd0602ab94804c5b5a5cf08aa0d6d2b0",
+      "text": "Never before has this been seen so clearly; never before has this been presented so irrefutably; truly, the heart of every Brahmin has to beat stronger with love, once he has seen the world through your teachings perfectly connected, without gaps, clear as a crystal, not depending on chance, not depending on gods.",
+      "itemId": "sid-03-wd-gr-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "thus free thus venerable thus concealed thus open thus childlike and mysterious",
+      "sha1": "6d512f1d6e2a1a339968f028a9bea183981ba93f",
+      "text": "thus free, thus venerable, thus concealed, thus open, thus childlike and mysterious",
+      "itemId": "sid-03-oo-gr-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "i have never before seen a person glance and smile sit and walk this way he thought truly i wish to be able to glance and smile sit and walk this way too thus free thus venerable thus concealed thus open thus childlike and mysterious",
+      "sha1": "af6f8eefb09b6b96369ac42a5cf8c79dbb71a825",
+      "text": "I have never before seen a person glance and smile, sit and walk this way, he thought; truly, I wish to be able to glance and smile, sit and walk this way, too, thus free, thus venerable, thus concealed, thus open, thus childlike and mysterious.",
+      "itemId": "sid-03-oo-gr-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "the buddha teaches the crowd",
+      "sha1": "71f98187e51a6886876ffb12a405d58ed93d68fe",
+      "text": "The Buddha teaches the crowd",
+      "itemId": "sid-03-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda asks siddhartha to join them",
+      "sha1": "20064f58ae70a4e76c20404e179a1710e27be866",
+      "text": "Govinda asks Siddhartha to join them",
+      "itemId": "sid-03-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha tells govinda he will leave him",
+      "sha1": "49b2786e87b2e2d1239b542b19eb3d4d73c75533",
+      "text": "Siddhartha tells Govinda he will leave him",
+      "itemId": "sid-03-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha feels deep reverence as he watches the buddha",
+      "sha1": "cddfb11f140aa586674437258748b5d5aca2f362",
+      "text": "Siddhartha feels deep reverence as he watches the Buddha",
+      "itemId": "sid-03-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "their goal is not to explain the world to those who seek knowledge",
+      "sha1": "f2374405b28c9d844aac07accd03d60e891d3e13",
+      "text": "their goal is not to explain the world to those who seek knowledge",
+      "itemId": "sid-03-mw-sx-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "but the teachings you ve heard from me are no opinion and their goal is not to explain the world to those who seek knowledge",
+      "sha1": "94951276f97d2a454034a96ee4c6285e617cf3b9",
+      "text": "But the teachings, you’ve heard from me, are no opinion, and their goal is not to explain the world to those who seek knowledge.",
+      "itemId": "sid-03-mw-sx-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "a single man before whom i would have to lower my glance",
+      "sha1": "f9b2c854e674c8a5777f43d7fa4ade3ed1c24fe4",
+      "text": "a single man, before whom I would have to lower my glance",
+      "itemId": "sid-03-ws-sx-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "i saw a man siddhartha thought a single man before whom i would have to lower my glance",
+      "sha1": "fbccffa733d0c36e13e935a2cc637e5f04752fba",
+      "text": "I saw a man, Siddhartha thought, a single man, before whom I would have to lower my glance.",
+      "itemId": "sid-03-ws-sx-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "only seemingly only deceptively my self would be calm and be redeemed",
+      "sha1": "a102de912b5033a6af3512f133fe5af5e8cd7b9b",
+      "text": "only seemingly, only deceptively my self would be calm and be redeemed",
+      "itemId": "sid-03-wd-sx-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "if i merely were one of your disciples o venerable one i d fear that it might happen to me that only seemingly only deceptively my self would be calm and be redeemed but that in truth it would live on and grow for then i had replaced my self with the teachings my duty to follow you my love for you and the community of the monks",
+      "sha1": "56ae0c519b1d2931b7423f2bdf6d727c9977440a",
+      "text": "If I merely were one of your disciples, O venerable one, I’d fear that it might happen to me that only seemingly, only deceptively my self would be calm and be redeemed, but that in truth it would live on and grow, for then I had replaced my self with the teachings, my duty to follow you, my love for you, and the community of the monks!”",
+      "itemId": "sid-03-wd-sx-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "perfectly connected without gaps clear as a crystal not depending on chance not depending on gods",
+      "sha1": "f4b7b563c4486398407e5eb5398a6254a27960b8",
+      "text": "perfectly connected, without gaps, clear as a crystal, not depending on chance, not depending on gods",
+      "itemId": "sid-03-oo-sx-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "never before has this been seen so clearly never before has this been presented so irrefutably truly the heart of every brahmin has to beat stronger with love once he has seen the world through your teachings perfectly connected without gaps clear as a crystal not depending on chance not depending on gods",
+      "sha1": "91f0a484cd0602ab94804c5b5a5cf08aa0d6d2b0",
+      "text": "Never before has this been seen so clearly; never before has this been presented so irrefutably; truly, the heart of every Brahmin has to beat stronger with love, once he has seen the world through your teachings perfectly connected, without gaps, clear as a crystal, not depending on chance, not depending on gods.",
+      "itemId": "sid-03-oo-sx-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "not to seek other better teachings for i know there are none but to depart from all teachings and all teachers",
+      "sha1": "83642805fa95feae2e9cfaf40f796a7e7bf503ba",
+      "text": "not to seek other, better teachings, for I know there are none, but to depart from all teachings and all teachers",
+      "itemId": "sid-03-v-sx-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "this is why i am continuing my travels not to seek other better teachings for i know there are none but to depart from all teachings and all teachers and to reach my goal by myself or to die",
+      "sha1": "f661be1602b442395e9ea45e94d61a244f8c427d",
+      "text": "This is why I am continuing my travels—not to seek other, better teachings, for I know there are none, but to depart from all teachings and all teachers and to reach my goal by myself or to die.",
+      "itemId": "sid-03-v-sx-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha is leaving to look for better teachings elsewhere",
+      "sha1": "0acd6adbe358ba388395089f9c7d5bce880e2c1c",
+      "text": "Siddhartha is leaving to look for better teachings elsewhere.",
+      "itemId": "sid-03-v-sx-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "only a person who has succeeded in reaching the innermost part of his self would glance and walk this way",
+      "sha1": "160531c493377a8cdb48ffcfefaffe5e5cf90a51",
+      "text": "only a person who has succeeded in reaching the innermost part of his self would glance and walk this way",
+      "itemId": "sid-03-mw-ph-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "truly only a person who has succeeded in reaching the innermost part of his self would glance and walk this way",
+      "sha1": "2e6c6f7ad3bbae247ecf9485035612ca2edfbc9c",
+      "text": "Truly, only a person who has succeeded in reaching the innermost part of his self would glance and walk this way.",
+      "itemId": "sid-03-mw-ph-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "you have renounced your home and your parents renounced your birth and possessions renounced your free will renounced all friendship",
+      "sha1": "5103b3fa366bcd9b6657c8d1c4d44cda0c52181a",
+      "text": "You have renounced your home and your parents, renounced your birth and possessions, renounced your free will, renounced all friendship.",
+      "itemId": "sid-03-ws-ph-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "i am deprived by the buddha thought siddhartha i am deprived and even more he has given to me",
+      "sha1": "20380712590d5332426a3315dbbd9fdf5a76571e",
+      "text": "I am deprived by the Buddha, thought Siddhartha, I am deprived, and even more he has given to me",
+      "itemId": "sid-03-wd-ph-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "did not search did not imitate breathed softly in an unwithering calm in an unwithering light an untouchable peace",
+      "sha1": "f584a9db131aa7171cd1532f739ebea6f4d25937",
+      "text": "did not search, did not imitate, breathed softly in an unwithering calm, in an unwithering light, an untouchable peace",
+      "itemId": "sid-03-oo-ph-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "but his face and his walk his quietly lowered glance his quietly dangling hand and even every finger of his quietly dangling hand expressed peace expressed perfection did not search did not imitate breathed softly in an unwithering calm in an unwithering light an untouchable peace",
+      "sha1": "036e5c0f202ca51fd7a062821223ec08091fff2d",
+      "text": "But his face and his walk, his quietly lowered glance, his quietly dangling hand and even every finger of his quietly dangling hand expressed peace, expressed perfection, did not search, did not imitate, breathed softly in an unwithering calm, in an unwithering light, an untouchable peace.",
+      "itemId": "sid-03-oo-ph-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "govinda joins the community",
+      "sha1": "ddc7e0c50c77a45079931156c93f655c62e7bc8f",
+      "text": "Govinda joins the community",
+      "itemId": "sid-03-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha speaks to the buddha alone",
+      "sha1": "0d0e4c617ccd73e895e8799f9319a27e21f064ad",
+      "text": "Siddhartha speaks to the Buddha alone",
+      "itemId": "sid-03-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha thinks that the buddha has given him himself",
+      "sha1": "f8d4993783d64af2cb9e2ff63e76e09725701cbf",
+      "text": "Siddhartha thinks that the Buddha has given him himself",
+      "itemId": "sid-03-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "the friends beg for food in savathi",
+      "sha1": "ecfb33fa0eb79b2f81ce23ee2f815df6d284e531",
+      "text": "The friends beg for food in Savathi",
+      "itemId": "sid-03-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha points out the buddha",
+      "sha1": "366f94bfa2a974fac37bff1c8ff4ddfddd7898ab",
+      "text": "Siddhartha points out the Buddha",
+      "itemId": "sid-03-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    }
+  ]
+}
