@@ -43,6 +43,27 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script src="flutter_bootstrap.js" async></script>
+  <script>
+    // One-time clean-up per build: drop old service workers and their caches
+    // so a phone cannot keep serving an older build, then reload once.
+    (function () {
+      try {
+        var id = '8c4e05ba';
+        if (id.indexOf('BUILD_ID') > -1 || !('serviceWorker' in navigator)) return;
+        if (localStorage.getItem('lel-build-seen') === id) return;
+        navigator.serviceWorker.getRegistrations().then(function (rs) {
+          return Promise.all(rs.map(function (r) { return r.unregister(); }));
+        }).then(function () {
+          return window.caches ? caches.keys().then(function (ks) {
+            return Promise.all(ks.map(function (k) { return caches.delete(k); }));
+          }) : null;
+        }).then(function () {
+          localStorage.setItem('lel-build-seen', id);
+          if (navigator.serviceWorker.controller) location.reload();
+        });
+      } catch (e) {}
+    })();
+  </script>
+  <script src="flutter_bootstrap.js?v=8c4e05ba" async></script>
 </body>
 </html>
