@@ -48,7 +48,7 @@
     // so a phone cannot keep serving an older build, then reload once.
     (function () {
       try {
-        var id = '803e14df';
+        var id = '773ef48a';
         if (id.indexOf('BUILD_ID') > -1 || !('serviceWorker' in navigator)) return;
         if (localStorage.getItem('lel-build-seen') === id) return;
         navigator.serviceWorker.getRegistrations().then(function (rs) {
@@ -64,6 +64,6 @@
       } catch (e) {}
     })();
   </script>
-  <script src="flutter_bootstrap.js?v=803e14df" async></script>
+  <script src="flutter_bootstrap.js?v=773ef48a" async></script>
 </body>
 </html>
