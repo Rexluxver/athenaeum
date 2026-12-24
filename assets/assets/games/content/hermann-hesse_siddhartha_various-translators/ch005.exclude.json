@@ -1,0 +1,665 @@
+{
+  "bookId": "hermann-hesse_siddhartha_various-translators",
+  "chapter": 6,
+  "chapterIndex0": 5,
+  "chapterConvention": "'chapter' is 1-based (chapterNumber); the Dart code counts from 0 (chapterIndex0).",
+  "role": "FILTER for the chapter-end quiz: drop a candidate sentence s if norm(s) is in excludeNormalized (exact set lookup).",
+  "normalizationPython": "unicodedata.normalize('NFKC',s) -> curly quotes to straight, dashes to space -> '__+'->' _ ' -> casefold -> REPLACE non-[\\w\\s] with a space -> collapse spaces",
+  "generatedBy": "siddhartha_rof_build.py (2026-11-18)",
+  "counts": {
+    "entries": 72,
+    "excludeNormalized": 71,
+    "gameItems": 35
+  },
+  "excludeNormalized": [
+    "a brahmin has become my friend children have sat on my knees farmers have shown me their fields",
+    "a dying quiet voice which admonished him quietly lamented quietly",
+    "a friend advises giving him a share of profits and losses",
+    "a swiftly smoothly moving man with very gray hair with very intelligent cautious eyes",
+    "as a ballplayer plays with his balls he played with his business deals with the people around him watched them found amusement in them with his heart with the source of his being he was not with them",
+    "at times he felt deep in his chest a dying quiet voice which admonished him quietly lamented quietly he hardly perceived it",
+    "but daily at the hour appointed by her he visited beautiful kamala wearing pretty clothes fine shoes and soon he brought her gifts as well",
+    "but like this siddhartha can wait calmly he knows no impatience he knows no emergency for a long time he can allow hunger to besiege him and can laugh about it",
+    "clothes were brought to him and shoes and every day a servant prepared a bath for him",
+    "consented that he was a little bit right only as much as he considered indispensable",
+    "he moves into the merchant s house",
+    "he said to a friend is no proper merchant and will never be one there is never any passion in his soul when he conducts our business",
+    "he saw mankind going through life in a childlike or animallike manner which he loved and also despised at the same time",
+    "he saw them toiling saw them suffering and becoming gray",
+    "he saw them toiling saw them suffering and becoming gray for the sake of things which seemed to him to entirely unworthy of this price for money for little pleasures for being slightly honoured he saw them scolding and insulting each other he saw them complaining about pain at which a samana would only smile and suffering because of deprivations which a samana would not feel",
+    "he senses a quiet voice warning him in his chest",
+    "he soon saw that siddhartha knew little about rice and wool shipping and trade but that he acted in a fortunate manner and that siddhartha surpassed him the merchant in calmness and equanimity and in the art of listening and deeply understanding previously unknown people",
+    "he starts to take part in the merchant s business",
+    "he stays in a village after the rice is sold",
+    "he tells the merchant to stop scolding",
+    "he travels to a village and stays for several days",
+    "he visited beautiful kamala wearing pretty clothes fine shoes and soon he brought her gifts as well",
+    "he was open to everything these people brought his way",
+    "he was still aware that there was something which separated him from them and this separating factor was him being a samana",
+    "he writes that thinking is better than writing",
+    "however easily he succeeded in talking to all of them in living with all of them in learning from all of them he was still aware that there was something which separated him from them and this separating factor was him being a samana",
+    "i have gotten to know many kinds of people a brahmin has become my friend children have sat on my knees farmers have shown me their fields nobody knew that i was a merchant",
+    "inside of you there is a peace and refuge to which you can go at every hour of the day and be at home at yourself",
+    "is no proper merchant and will never be one there is never any passion in his soul when he conducts our business",
+    "kamaswami asks what he can do",
+    "kamaswami asks what siddhartha can do",
+    "kamaswami entered a swiftly smoothly moving man with very gray hair with very intelligent cautious eyes with a greedy mouth",
+    "kamaswami follows advice to share profits and losses with him",
+    "kamaswami follows the advice to share profits and losses",
+    "kamaswami invites him to live in his house",
+    "kamaswami is just as smart as i and still has no refuge in himself",
+    "kamaswami read writing is good thinking is better",
+    "kamaswami thinks siddhartha is the best merchant he has ever met",
+    "might you have become destitute brahmin so that you seek to serve",
+    "most people kamala are like a falling leaf which is blown and is turning around through the air",
+    "most people kamala are like a falling leaf which is blown and is turning around through the air and wavers and tumbles to the ground",
+    "perhaps people of our kind can t love the childlike people can that s their secret",
+    "siddhartha admits that he travelled partly for his amusement",
+    "siddhartha can wait calmly he knows no impatience he knows no emergency for a long time he can allow hunger to besiege him and can laugh about it",
+    "siddhartha explains what fasting is good for",
+    "siddhartha is upset when he loses money",
+    "siddhartha laughed surely i have travelled for my amusement",
+    "siddhartha moves into the merchant s house",
+    "siddhartha reads a contract for him",
+    "siddhartha reads and writes for the merchant",
+    "siddhartha says kamaswami lacks an inner refuge even though he is smart",
+    "siddhartha stays in the village after the rice is sold",
+    "siddhartha surpassed him the merchant in calmness and equanimity",
+    "siddhartha writes that thinking is better than writing",
+    "stop scolding dear friend nothing was ever achieved by scolding",
+    "surely i am without possessions but i am so voluntarily and therefore i am not destitute",
+    "surely i have travelled for my amusement",
+    "the warrior gives strength the merchant gives merchandise the teacher teachings the farmer rice the fisher fish",
+    "then he ll become more zealous",
+    "to utter a few words of worry or anger to have wrinkles on the forehead to sleep badly",
+    "welcome was the merchant who offered him linen for sale welcome was the debtor who sought another loan welcome was the beggar who told him for one hour the story of his poverty",
+    "welcome was the merchant who offered him linen for sale welcome was the debtor who sought another loan welcome was the beggar who told him for one hour the story of his poverty and who was not half as poor as any given samana",
+    "well said but he wouldn t take anything from another person for nothing he would give his merchandise in return",
+    "what i ve learned from you is how much a basket of fish costs and how much interests may be charged on loaned money",
+    "when he made a profit he accepted it with equanimity when he made losses he laughed",
+    "when he made a profit he accepted it with equanimity when he made losses he laughed and said well look at this so this one turned out badly",
+    "when kamaswami came to him to complain about his worries or to reproach him concerning his business he listened curiously and happily was puzzled by him tried to understand him consented that he was a little bit right only as much as he considered indispensable and turned away from him towards the next person who would ask for him",
+    "whether there was a business deal going on which was in danger of failing or whether a shipment of merchandise seemed to have been lost or a debtor seemed to be unable to pay kamaswami could never convince his partner that it would be useful to utter a few words of worry or anger to have wrinkles on the forehead to sleep badly",
+    "with his heart with the source of his being he was not with them",
+    "writing is good thinking is better",
+    "you are kamala nothing else and inside of you there is a peace and refuge to which you can go at every hour of the day and be at home at yourself as i can also do"
+  ],
+  "entries": [
+    {
+      "norm": "a swiftly smoothly moving man with very gray hair with very intelligent cautious eyes",
+      "sha1": "c53e91fcc9737b159702b39b6ce56b08b5710ebf",
+      "text": "a swiftly, smoothly moving man with very gray hair, with very intelligent, cautious eyes",
+      "itemId": "sid-06-mw-sp-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "kamaswami entered a swiftly smoothly moving man with very gray hair with very intelligent cautious eyes with a greedy mouth",
+      "sha1": "ec37cbe37c370406d48f2a7cb695c73009b1b570",
+      "text": "Kamaswami entered, a swiftly, smoothly moving man with very gray hair, with very intelligent, cautious eyes, with a greedy mouth.",
+      "itemId": "sid-06-mw-sp-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "surely i am without possessions but i am so voluntarily and therefore i am not destitute",
+      "sha1": "767e28f57c73703b3a1517782ec7794f7eed3056",
+      "text": "Surely, I am without possessions. But I am so voluntarily, and therefore I am not destitute.",
+      "itemId": "sid-06-ws-sp-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "might you have become destitute brahmin so that you seek to serve",
+      "sha1": "fa11ef953db2039a766846785ed8b40de1c7bb7e",
+      "text": "Might you have become destitute, Brahmin, so that you seek to serve?",
+      "itemId": "sid-06-wd-sp-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "kamaswami invites him to live in his house",
+      "sha1": "fe03ae7df8a9e2b23671b044792ea8ca3ab8d3f1",
+      "text": "Kamaswami invites him to live in his house",
+      "itemId": "sid-06-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "kamaswami asks what siddhartha can do",
+      "sha1": "676fe287451b683d1ddff97b50179a5701600564",
+      "text": "Kamaswami asks what Siddhartha can do",
+      "itemId": "sid-06-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha reads a contract for him",
+      "sha1": "166e85ebffbea250291d62290466f9cd86aa9ba7",
+      "text": "Siddhartha reads a contract for him",
+      "itemId": "sid-06-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "writing is good thinking is better",
+      "sha1": "4aa1f1800766048aea47ba024bd593dc3b572cd8",
+      "text": "Writing is good, thinking is better.",
+      "itemId": "sid-06-v-sp-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "kamaswami read writing is good thinking is better",
+      "sha1": "f2b9564ca83734b8cfcf5165be036350c9985cff",
+      "text": "Kamaswami read: “Writing is good, thinking is better.",
+      "itemId": "sid-06-v-sp-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha writes that thinking is better than writing",
+      "sha1": "557540b57745713ab7ecbcc878cd86edae4b6b4d",
+      "text": "Siddhartha writes that thinking is better than writing.",
+      "itemId": "sid-06-v-sp-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "the warrior gives strength the merchant gives merchandise the teacher teachings the farmer rice the fisher fish",
+      "sha1": "efba5b1447134576c3df0ce9daae6ef8ae1bf4a4",
+      "text": "The warrior gives strength, the merchant gives merchandise, the teacher teachings, the farmer rice, the fisher fish",
+      "itemId": "sid-06-mw-fa-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "stop scolding dear friend nothing was ever achieved by scolding",
+      "sha1": "ce8c1a87d7ef12332dfd0736047834d2c1f69047",
+      "text": "Stop scolding, dear friend! Nothing was ever achieved by scolding.",
+      "itemId": "sid-06-ws-fa-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "a brahmin has become my friend children have sat on my knees farmers have shown me their fields",
+      "sha1": "b0426c2c008411c6ec6cf5ed782ec9707dba9f61",
+      "text": "a Brahmin has become my friend, children have sat on my knees, farmers have shown me their fields",
+      "itemId": "sid-06-oo-fa-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "i have gotten to know many kinds of people a brahmin has become my friend children have sat on my knees farmers have shown me their fields nobody knew that i was a merchant",
+      "sha1": "002e6243f564c51dce7baef4aebbbb29145aaeaf",
+      "text": "I have gotten to know many kinds of people, a Brahmin has become my friend, children have sat on my knees, farmers have shown me their fields, nobody knew that I was a merchant.”",
+      "itemId": "sid-06-oo-fa-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he stays in a village after the rice is sold",
+      "sha1": "68ed264bbaed589483c21ff30773130946ea1901",
+      "text": "He stays in a village after the rice is sold",
+      "itemId": "sid-06-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he moves into the merchant s house",
+      "sha1": "146c4b3e0cd2e1bc26b0cbbb2b11b0b7321fb66b",
+      "text": "He moves into the merchant's house",
+      "itemId": "sid-06-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "kamaswami follows advice to share profits and losses with him",
+      "sha1": "e1e843d594a3403c7d39c7c61adce61cf6c841ee",
+      "text": "Kamaswami follows advice to share profits and losses with him",
+      "itemId": "sid-06-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "when he made a profit he accepted it with equanimity when he made losses he laughed",
+      "sha1": "d12b2c65003b9402badfa89f13f97e2d1211c645",
+      "text": "When he made a profit, he accepted it with equanimity; when he made losses, he laughed",
+      "itemId": "sid-06-v-fa-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "when he made a profit he accepted it with equanimity when he made losses he laughed and said well look at this so this one turned out badly",
+      "sha1": "c368736f8a1fd86d63123b509274b957f420d732",
+      "text": "When he made a profit, he accepted it with equanimity; when he made losses, he laughed and said: “Well, look at this, so this one turned out badly!”",
+      "itemId": "sid-06-v-fa-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha is upset when he loses money",
+      "sha1": "84d591b74ce89f3736c57da0caaed3e78a32b239",
+      "text": "Siddhartha is upset when he loses money.",
+      "itemId": "sid-06-v-fa-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "he saw mankind going through life in a childlike or animallike manner which he loved and also despised at the same time",
+      "sha1": "8fc98c4d66b6b97940098f82163a24102e0ef639",
+      "text": "He saw mankind going through life in a childlike or animallike manner, which he loved and also despised at the same time",
+      "itemId": "sid-06-mw-ce-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "what i ve learned from you is how much a basket of fish costs and how much interests may be charged on loaned money",
+      "sha1": "363c306f1979983fc1e6fb2090fd3e690fdbe80f",
+      "text": "What I’ve learned from you is how much a basket of fish costs and how much interests may be charged on loaned money.",
+      "itemId": "sid-06-ws-ce-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha surpassed him the merchant in calmness and equanimity",
+      "sha1": "2b261b97b9a8d18d0f92a275826f83b197aa6721",
+      "text": "Siddhartha surpassed him, the merchant, in calmness and equanimity",
+      "itemId": "sid-06-wd-ce-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he soon saw that siddhartha knew little about rice and wool shipping and trade but that he acted in a fortunate manner and that siddhartha surpassed him the merchant in calmness and equanimity and in the art of listening and deeply understanding previously unknown people",
+      "sha1": "329bf648c7030c8da6ed54d14e0caa82d52d5599",
+      "text": "He soon saw that Siddhartha knew little about rice and wool, shipping and trade, but that he acted in a fortunate manner, and that Siddhartha surpassed him, the merchant, in calmness and equanimity, and in the art of listening and deeply understanding previously unknown people.",
+      "itemId": "sid-06-wd-ce-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha reads and writes for the merchant",
+      "sha1": "ad1ebf1619620b43b3e0debf87ff799fb77fe5bc",
+      "text": "Siddhartha reads and writes for the merchant",
+      "itemId": "sid-06-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he starts to take part in the merchant s business",
+      "sha1": "fe922cd10f5bdaf8a64e115413089d4a28a1eadf",
+      "text": "He starts to take part in the merchant's business",
+      "itemId": "sid-06-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he travels to a village and stays for several days",
+      "sha1": "376e3144b4b90b2c429e1bc654da16d082208101",
+      "text": "He travels to a village and stays for several days",
+      "itemId": "sid-06-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "kamaswami asks what he can do",
+      "sha1": "4b2f5f1caa9a824f54c2636308c394eaec7894ca",
+      "text": "Kamaswami asks what he can do",
+      "itemId": "sid-06-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "surely i have travelled for my amusement",
+      "sha1": "427361cfd2408f1ebe3c35098a0d9520a2fc4bf0",
+      "text": "surely I have travelled for my amusement",
+      "itemId": "sid-06-v-ce-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha laughed surely i have travelled for my amusement",
+      "sha1": "0e137e578d8703defb4f3470a11f864882b837f0",
+      "text": "Siddhartha laughed, “surely I have travelled for my amusement.",
+      "itemId": "sid-06-v-ce-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha admits that he travelled partly for his amusement",
+      "sha1": "eae312fd0311ac4388680d44a3b2c5f0111fbbf6",
+      "text": "Siddhartha admits that he travelled partly for his amusement.",
+      "itemId": "sid-06-v-ce-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "inside of you there is a peace and refuge to which you can go at every hour of the day and be at home at yourself",
+      "sha1": "e3297d90b9a3c3aa1f6a0d54b19068ca38db9a11",
+      "text": "inside of you, there is a peace and refuge, to which you can go at every hour of the day and be at home at yourself",
+      "itemId": "sid-06-mw-pe-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "you are kamala nothing else and inside of you there is a peace and refuge to which you can go at every hour of the day and be at home at yourself as i can also do",
+      "sha1": "76077c7208b95da0071d37808bee9811388846f9",
+      "text": "You are Kamala, nothing else, and inside of you, there is a peace and refuge, to which you can go at every hour of the day and be at home at yourself, as I can also do.",
+      "itemId": "sid-06-mw-pe-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "most people kamala are like a falling leaf which is blown and is turning around through the air",
+      "sha1": "c23f93e274d8dbc33b16e142ebb08344c8bfbf48",
+      "text": "Most people, Kamala, are like a falling leaf, which is blown and is turning around through the air",
+      "itemId": "sid-06-ws-pe-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "most people kamala are like a falling leaf which is blown and is turning around through the air and wavers and tumbles to the ground",
+      "sha1": "ade2e79eb96a7755c9356e94ea01edebfdc48a21",
+      "text": "Most people, Kamala, are like a falling leaf, which is blown and is turning around through the air, and wavers, and tumbles to the ground.",
+      "itemId": "sid-06-ws-pe-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he visited beautiful kamala wearing pretty clothes fine shoes and soon he brought her gifts as well",
+      "sha1": "f8e2355ec15123ddbbad2bea38967829e54d099f",
+      "text": "he visited beautiful Kamala, wearing pretty clothes, fine shoes, and soon he brought her gifts as well",
+      "itemId": "sid-06-oo-pe-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "but daily at the hour appointed by her he visited beautiful kamala wearing pretty clothes fine shoes and soon he brought her gifts as well",
+      "sha1": "f88f15ea36c84a2b5842b8a62219e6b0ec78e418",
+      "text": "But daily, at the hour appointed by her, he visited beautiful Kamala, wearing pretty clothes, fine shoes, and soon he brought her gifts as well.",
+      "itemId": "sid-06-oo-pe-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he saw them toiling saw them suffering and becoming gray",
+      "sha1": "311cb726b729ca1265151f5af3ee8ab75a0376f3",
+      "text": "He saw them toiling, saw them suffering, and becoming gray",
+      "itemId": "sid-06-wd-pe-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he saw them toiling saw them suffering and becoming gray for the sake of things which seemed to him to entirely unworthy of this price for money for little pleasures for being slightly honoured he saw them scolding and insulting each other he saw them complaining about pain at which a samana would only smile and suffering because of deprivations which a samana would not feel",
+      "sha1": "1562d6a14a84fb7b860befa7c4ba0e551e0615ca",
+      "text": "He saw them toiling, saw them suffering, and becoming gray for the sake of things which seemed to him to entirely unworthy of this price, for money, for little pleasures, for being slightly honoured, he saw them scolding and insulting each other, he saw them complaining about pain at which a Samana would only smile, and suffering because of deprivations which a Samana would not feel.",
+      "itemId": "sid-06-wd-pe-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "is no proper merchant and will never be one there is never any passion in his soul when he conducts our business",
+      "sha1": "1337f1f049ec7f985dea30c485a120bd8545686e",
+      "text": "is no proper merchant and will never be one, there is never any passion in his soul when he conducts our business",
+      "itemId": "sid-06-v-pe-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he said to a friend is no proper merchant and will never be one there is never any passion in his soul when he conducts our business",
+      "sha1": "82d7a349c3b458c85c1924be5c143b20afcee3e6",
+      "text": "he said to a friend, “is no proper merchant and will never be one, there is never any passion in his soul when he conducts our business.",
+      "itemId": "sid-06-v-pe-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "kamaswami thinks siddhartha is the best merchant he has ever met",
+      "sha1": "f5a5eefc2911a3ec1c3d437abc0fd32b32902d6d",
+      "text": "Kamaswami thinks Siddhartha is the best merchant he has ever met.",
+      "itemId": "sid-06-v-pe-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha can wait calmly he knows no impatience he knows no emergency for a long time he can allow hunger to besiege him and can laugh about it",
+      "sha1": "a04b4cdee4fddceed14a10822c4509dda8eaa297",
+      "text": "Siddhartha can wait calmly, he knows no impatience, he knows no emergency, for a long time he can allow hunger to besiege him and can laugh about it",
+      "itemId": "sid-06-mw-gr-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "but like this siddhartha can wait calmly he knows no impatience he knows no emergency for a long time he can allow hunger to besiege him and can laugh about it",
+      "sha1": "2809dc4d0137b9a058f744fc46deb322aaa4b9dc",
+      "text": "But like this, Siddhartha can wait calmly, he knows no impatience, he knows no emergency, for a long time he can allow hunger to besiege him and can laugh about it.",
+      "itemId": "sid-06-mw-gr-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "well said but he wouldn t take anything from another person for nothing he would give his merchandise in return",
+      "sha1": "29f28239b891d654a80753798f6397cc40153a43",
+      "text": "Well said. But he wouldn’t take anything from another person for nothing; he would give his merchandise in return.",
+      "itemId": "sid-06-ws-gr-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "then he ll become more zealous",
+      "sha1": "b15b8158c81a65de00a66204639d761ab49af7c6",
+      "text": "Then, he’ll become more zealous.",
+      "itemId": "sid-06-wd-gr-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "clothes were brought to him and shoes and every day a servant prepared a bath for him",
+      "sha1": "efb43d3ed2ce4b0a994e650971078d6aa0fed107",
+      "text": "Clothes were brought to him, and shoes, and every day a servant prepared a bath for him",
+      "itemId": "sid-06-oo-gr-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he tells the merchant to stop scolding",
+      "sha1": "8bb7d5a55d1a2b25515415d590c8e090261595ea",
+      "text": "He tells the merchant to stop scolding",
+      "itemId": "sid-06-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha explains what fasting is good for",
+      "sha1": "ae19a87166b88319fd3e93430b71d8d63938f61a",
+      "text": "Siddhartha explains what fasting is good for",
+      "itemId": "sid-06-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he writes that thinking is better than writing",
+      "sha1": "42a27058beb8bb440a4433c3786b93b316e99a29",
+      "text": "He writes that thinking is better than writing",
+      "itemId": "sid-06-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "a friend advises giving him a share of profits and losses",
+      "sha1": "ebb06fa1450c6d30ebedb6a389c002b098f60e91",
+      "text": "A friend advises giving him a share of profits and losses",
+      "itemId": "sid-06-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "with his heart with the source of his being he was not with them",
+      "sha1": "7d73ccc4a783e1f830fd74786176f49e30534d96",
+      "text": "with his heart, with the source of his being, he was not with them",
+      "itemId": "sid-06-mw-sx-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "as a ballplayer plays with his balls he played with his business deals with the people around him watched them found amusement in them with his heart with the source of his being he was not with them",
+      "sha1": "217d71b6acfacf445100e448f2884c076c42899b",
+      "text": "As a ballplayer plays with his balls, he played with his business deals, with the people around him, watched them, found amusement in them; with his heart, with the source of his being, he was not with them.",
+      "itemId": "sid-06-mw-sx-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he was open to everything these people brought his way",
+      "sha1": "7c5956393e4533054217d079578dabebb9dc3181",
+      "text": "He was open to everything, these people brought his way.",
+      "itemId": "sid-06-ws-sx-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "consented that he was a little bit right only as much as he considered indispensable",
+      "sha1": "e0142bd8bbd3aee2d5dbe8b123bad68e43499254",
+      "text": "consented that he was a little bit right, only as much as he considered indispensable",
+      "itemId": "sid-06-wd-sx-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "when kamaswami came to him to complain about his worries or to reproach him concerning his business he listened curiously and happily was puzzled by him tried to understand him consented that he was a little bit right only as much as he considered indispensable and turned away from him towards the next person who would ask for him",
+      "sha1": "ace1959554b62ade09ceadbc8d00629921df6442",
+      "text": "When Kamaswami came to him, to complain about his worries or to reproach him concerning his business, he listened curiously and happily, was puzzled by him, tried to understand him, consented that he was a little bit right, only as much as he considered indispensable, and turned away from him, towards the next person who would ask for him.",
+      "itemId": "sid-06-wd-sx-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "welcome was the merchant who offered him linen for sale welcome was the debtor who sought another loan welcome was the beggar who told him for one hour the story of his poverty",
+      "sha1": "f192007ee965fb525cf267e58920a053e7da6f35",
+      "text": "Welcome was the merchant who offered him linen for sale, welcome was the debtor who sought another loan, welcome was the beggar who told him for one hour the story of his poverty",
+      "itemId": "sid-06-oo-sx-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "welcome was the merchant who offered him linen for sale welcome was the debtor who sought another loan welcome was the beggar who told him for one hour the story of his poverty and who was not half as poor as any given samana",
+      "sha1": "d51cc4aad4355a6465e13d49cfff5398d5d52f4a",
+      "text": "Welcome was the merchant who offered him linen for sale, welcome was the debtor who sought another loan, welcome was the beggar who told him for one hour the story of his poverty and who was not half as poor as any given Samana.",
+      "itemId": "sid-06-oo-sx-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "kamaswami is just as smart as i and still has no refuge in himself",
+      "sha1": "a0fe9e9f3a03e140760315dcae009362ee9942f0",
+      "text": "Kamaswami is just as smart as I, and still has no refuge in himself.",
+      "itemId": "sid-06-v-sx-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha says kamaswami lacks an inner refuge even though he is smart",
+      "sha1": "f574503c5fd4541b265f5786a9efab1a754307ce",
+      "text": "Siddhartha says Kamaswami lacks an inner refuge even though he is smart.",
+      "itemId": "sid-06-v-sx-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "he was still aware that there was something which separated him from them and this separating factor was him being a samana",
+      "sha1": "826c1705136e046bb1783781f37480589f1d40f7",
+      "text": "he was still aware that there was something which separated him from them and this separating factor was him being a Samana",
+      "itemId": "sid-06-mw-ph-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "however easily he succeeded in talking to all of them in living with all of them in learning from all of them he was still aware that there was something which separated him from them and this separating factor was him being a samana",
+      "sha1": "d631419fa1435f56b21f0cbc92ed078e095f4697",
+      "text": "However easily he succeeded in talking to all of them, in living with all of them, in learning from all of them, he was still aware that there was something which separated him from them and this separating factor was him being a Samana.",
+      "itemId": "sid-06-mw-ph-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "perhaps people of our kind can t love the childlike people can that s their secret",
+      "sha1": "83ec5b8969ca4bad429ca10af99efbebb4d68e82",
+      "text": "Perhaps people of our kind can’t love. The childlike people can; that’s their secret.",
+      "itemId": "sid-06-ws-ph-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "a dying quiet voice which admonished him quietly lamented quietly",
+      "sha1": "54784493a46ab9366f84864621c6b947ec731f9a",
+      "text": "a dying, quiet voice, which admonished him quietly, lamented quietly",
+      "itemId": "sid-06-wd-ph-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "at times he felt deep in his chest a dying quiet voice which admonished him quietly lamented quietly he hardly perceived it",
+      "sha1": "f30a4c5bf22076676770b1e493d73aa21a2ae813",
+      "text": "At times he felt, deep in his chest, a dying, quiet voice, which admonished him quietly, lamented quietly; he hardly perceived it.",
+      "itemId": "sid-06-wd-ph-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "to utter a few words of worry or anger to have wrinkles on the forehead to sleep badly",
+      "sha1": "7e1370631d2dedc2dd09681e696d7ce058b02bf8",
+      "text": "to utter a few words of worry or anger, to have wrinkles on the forehead, to sleep badly",
+      "itemId": "sid-06-oo-ph-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "whether there was a business deal going on which was in danger of failing or whether a shipment of merchandise seemed to have been lost or a debtor seemed to be unable to pay kamaswami could never convince his partner that it would be useful to utter a few words of worry or anger to have wrinkles on the forehead to sleep badly",
+      "sha1": "c959479b2f0d59735198e03dd58473bb2044cc17",
+      "text": "Whether there was a business deal going on which was in danger of failing, or whether a shipment of merchandise seemed to have been lost, or a debtor seemed to be unable to pay, Kamaswami could never convince his partner that it would be useful to utter a few words of worry or anger, to have wrinkles on the forehead, to sleep badly.",
+      "itemId": "sid-06-oo-ph-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha stays in the village after the rice is sold",
+      "sha1": "64af99db7f26409e3a3953223ca55a3bba343c15",
+      "text": "Siddhartha stays in the village after the rice is sold",
+      "itemId": "sid-06-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he senses a quiet voice warning him in his chest",
+      "sha1": "f0fdd0b6489b05fd4f45c956b1e988003a85586e",
+      "text": "He senses a quiet voice warning him in his chest",
+      "itemId": "sid-06-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "kamaswami asks what siddhartha can do",
+      "sha1": "676fe287451b683d1ddff97b50179a5701600564",
+      "text": "Kamaswami asks what Siddhartha can do",
+      "itemId": "sid-06-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha moves into the merchant s house",
+      "sha1": "0f93171f75795f3b12ce6a96452804ca4ec562e1",
+      "text": "Siddhartha moves into the merchant's house",
+      "itemId": "sid-06-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "kamaswami follows the advice to share profits and losses",
+      "sha1": "69117875af72917e08d644352628257e583c7b5a",
+      "text": "Kamaswami follows the advice to share profits and losses",
+      "itemId": "sid-06-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    }
+  ]
+}

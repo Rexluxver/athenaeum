@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/athenaeum/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Liber et Libri: Classics Reader. 100 great books, a page reader and speed-reading.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Liber et Libri">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Liber et Libri: Classics Reader</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script>
+    // One-time clean-up per build: drop old service workers and their caches
+    // so a phone cannot keep serving an older build, then reload once.
+    (function () {
+      try {
+        var id = '__BUILD_ID__';
+        if (id.indexOf('BUILD_ID') > -1 || !('serviceWorker' in navigator)) return;
+        if (localStorage.getItem('lel-build-seen') === id) return;
+        navigator.serviceWorker.getRegistrations().then(function (rs) {
+          return Promise.all(rs.map(function (r) { return r.unregister(); }));
+        }).then(function () {
+          return window.caches ? caches.keys().then(function (ks) {
+            return Promise.all(ks.map(function (k) { return caches.delete(k); }));
+          }) : null;
+        }).then(function () {
+          localStorage.setItem('lel-build-seen', id);
+          if (navigator.serviceWorker.controller) location.reload();
+        });
+      } catch (e) {}
+    })();
+  </script>
+  <script>
+    // Liber et Libri game audio unlock for iPhone / iPad Safari.
+    // 1) iOS treats Web Audio as "ambient" sound, which the Ring/Silent
+    //    switch mutes. Ask for a "playback" audio session (iOS 16.4+) so
+    //    game sounds and victory fanfares play like music/video.
+    // 2) iOS keeps an AudioContext suspended until it is resumed (and a
+    //    sound started) synchronously inside a real touch. Do that here in
+    //    plain JS on the very first gesture, before Flutter handles it, and
+    //    share the one context (window.__parlorAudioCtx) with the Dart
+    //    game-audio backends.
+    (function () {
+      try {
+        var w = window;
+        function playbackSession() {
+          try {
+            if (navigator.audioSession && navigator.audioSession.type !== 'playback') {
+              navigator.audioSession.type = 'playback';
+            }
+          } catch (e) {}
+        }
+        function unlock() {
+          playbackSession();
+          try {
+            var Ctx = w.AudioContext || w.webkitAudioContext;
+            if (!Ctx) return;
+            var c = w.__parlorAudioCtx;
+            if (!c || c.state === 'closed') {
+              c = w.__parlorAudioCtx = new Ctx();
+            }
+            if (c.state !== 'running') {
+              var p = c.resume();
+              if (p && p.catch) p.catch(function () {});
+            }
+            // A one-sample silent buffer started inside the gesture fully
+            // unlocks Web Audio on iOS.
+            var b = c.createBuffer(1, 1, c.sampleRate || 22050);
+            var s = c.createBufferSource();
+            s.buffer = b;
+            s.connect(c.destination);
+            s.start(0);
+          } catch (e) {}
+        }
+        playbackSession();
+        var evs = ['touchstart', 'touchend', 'pointerdown', 'pointerup', 'mousedown', 'click', 'keydown'];
+        for (var i = 0; i < evs.length; i++) {
+          w.addEventListener(evs[i], unlock, { capture: true, passive: true });
+          document.addEventListener(evs[i], unlock, { capture: true, passive: true });
+        }
+        // iOS can "interrupt" audio (calls, Siri, backgrounding). Try to
+        // resume when the page is visible again; the next tap also resumes.
+        document.addEventListener('visibilitychange', function () {
+          try {
+            var c = w.__parlorAudioCtx;
+            if (!document.hidden && c && c.state !== 'running') {
+              playbackSession();
+              var p = c.resume();
+              if (p && p.catch) p.catch(function () {});
+            }
+          } catch (e) {}
+        });
+      } catch (e) {}
+    })();
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

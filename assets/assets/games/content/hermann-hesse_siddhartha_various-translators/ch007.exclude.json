@@ -1,0 +1,668 @@
+{
+  "bookId": "hermann-hesse_siddhartha_various-translators",
+  "chapter": 8,
+  "chapterIndex0": 7,
+  "chapterConvention": "'chapter' is 1-based (chapterNumber); the Dart code counts from 0 (chapterIndex0).",
+  "role": "FILTER for the chapter-end quiz: drop a candidate sentence s if norm(s) is in excludeNormalized (exact set lookup).",
+  "normalizationPython": "unicodedata.normalize('NFKC',s) -> curly quotes to straight, dashes to space -> '__+'->' _ ' -> casefold -> REPLACE non-[\\w\\s] with a space -> collapse spaces",
+  "generatedBy": "siddhartha_rof_build.py (2026-11-18)",
+  "counts": {
+    "entries": 73,
+    "excludeNormalized": 66,
+    "gameItems": 35
+  },
+  "excludeNormalized": [
+    "a monk in a yellow robe with a shaven head sitting in the position of pondering",
+    "always the smartest always working the most always one step ahead of all others always the knowing and spiritual one always the priest or wise one",
+    "and how could he not have loved everybody and everything in this moment in the glorious hour after his wonderful sleep filled with om",
+    "as a boy i had only to do with gods and offerings as a youth i had only to do with asceticism with thinking and meditation",
+    "but no he knew himself he knew his hand and his feet knew the place where he lay knew this self in his chest this siddhartha the eccentric the weird one but this siddhartha was nevertheless transformed was renewed was strangely well rested strangely awake joyful and curious",
+    "cheerfully he looked into the rushing river never before he had like a water so well as this one",
+    "cheerfully he looked into the rushing river never before he had like a water so well as this one never before he had perceived the voice and the parable of the moving water thus strongly and beautifully",
+    "full of arrogance he had been always the smartest",
+    "full of arrogance he had been always the smartest always working the most always one step ahead of all others always the knowing and spiritual one always the priest or wise one",
+    "govinda does not recognize him",
+    "govinda finally recognizes his old friend",
+    "govinda goes on his way",
+    "govinda notices his rich clothes",
+    "govinda recognizes his old friend",
+    "govinda the friend of his youth govinda who had taken his refuge with the exalted buddha",
+    "he explains why he wears a rich man s clothes",
+    "he feels like a child starting over",
+    "he had boasted of three things to kamala",
+    "he knew his hand and his feet knew the place where he lay knew this self in his chest",
+    "he laughs and feels joy at the river",
+    "he observed the man who had neither hair on his head nor a beard and he had not observed him for long when he recognised this monk as govinda the friend of his youth govinda who had taken his refuge with the exalted buddha",
+    "he recognizes govinda who does not recognize him",
+    "he recognizes the monk as govinda",
+    "he remembers his three feats",
+    "he said to himself and laughed about it",
+    "he said to himself and laughed about it and as he was saying it he happened to glance at the river and he also saw the river going downhill always moving on downhill and singing and being happy through it all",
+    "he sees a monk who turns out to be govinda",
+    "he sees that he must start again as a child",
+    "he wakes and thinks of his past as a distant dream",
+    "how could he not have loved everybody and everything in this moment in the glorious hour after his wonderful sleep filled with om",
+    "hunger gave him much pain for by now he had not eaten for two days",
+    "i don t know it i don t know it just like you i m travelling",
+    "i haven t said to you that i was a samana i said i m on a pilgrimage",
+    "i m wearing them because i have been a rich man and i m wearing my hair like the worldly and lustful people",
+    "i m wearing them because i have been a rich man and i m wearing my hair like the worldly and lustful people for i have been one of them",
+    "in those days so he remembered he had boasted of three things to kamala had been able to do three noble and undefeatable feats fasting waiting thinking",
+    "it is not good to be sleeping in such places where snakes often are and the animals of the forest have their paths",
+    "never again i will as i used to like doing so much delude myself into thinking that siddhartha was wise",
+    "no never again i will as i used to like doing so much delude myself into thinking that siddhartha was wise",
+    "non eternal things change quickly govinda you know it",
+    "not eternal is the world of appearances not eternal anything but eternal are our garments and the style of our hair",
+    "now i m recognising you and don t comprehend any more how i couldn t recognise you right away",
+    "now that i m no longer young that my hair is already half gray that my strength is fading now i m starting again at the beginning and as a child",
+    "remember my dear not eternal is the world of appearances not eternal anything but eternal are our garments and the style of our hair and our hair and bodies themselves",
+    "siddhartha has not eaten for two days",
+    "siddhartha says the world of appearances is not eternal",
+    "siddhartha straightened up then he saw a person sitting opposite to him an unknown man a monk in a yellow robe with a shaven head sitting in the position of pondering",
+    "siddhartha tells govinda that all things change quickly",
+    "siddhartha tells govinda that he is a samana",
+    "siddhartha wakes after a deep sleep",
+    "siddhartha weeps bitterly when he says things are going downhill",
+    "that he was full of joyful love for everything he saw",
+    "the enchantment which had happened inside of him in his sleep and by means of the om was this very thing that he loved everything that he was full of joyful love for everything he saw",
+    "the sleep had strengthened him much but hunger gave him much pain for by now he had not eaten for two days and the times were long past when he had been tough against hunger",
+    "there everything smelled of ointments of spices of wine of excess of sloth",
+    "there where i ran away from there everything smelled of ointments of spices of wine of excess of sloth",
+    "three noble and undefeatable feats fasting waiting thinking",
+    "we always move from one place to another live according to the rules of the teachings passed on to us accept alms move on",
+    "we monks are always travelling whenever it is not the rainy season we always move from one place to another",
+    "we monks are always travelling whenever it is not the rainy season we always move from one place to another live according to the rules of the teachings passed on to us accept alms move on",
+    "what a wonderful sleep had this been",
+    "with me too friend it is as it is with you i m going nowhere i m just travelling i m on a pilgrimage",
+    "wonderfully he felt joy rolling like waves in his chest",
+    "wondrous indeed was my life so he thought wondrous detours it has taken",
+    "you re wearing a rich man s garments you re wearing the shoes of a distinguished gentleman",
+    "you re wearing a rich man s garments you re wearing the shoes of a distinguished gentleman and your hair with the fragrance of perfume is not a pilgrim s hair not the hair of a samana"
+  ],
+  "entries": [
+    {
+      "norm": "what a wonderful sleep had this been",
+      "sha1": "e8bd040955868daef12e86419f9623596dc8c408",
+      "text": "What a wonderful sleep had this been!",
+      "itemId": "sid-08-mw-sp-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "it is not good to be sleeping in such places where snakes often are and the animals of the forest have their paths",
+      "sha1": "cfe7fa608a2890e137c36603d249294c88e10cf6",
+      "text": "It is not good to be sleeping in such places, where snakes often are and the animals of the forest have their paths.",
+      "itemId": "sid-08-ws-sp-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "a monk in a yellow robe with a shaven head sitting in the position of pondering",
+      "sha1": "00e537243f11c44f7d25222c70645ea1bef24b94",
+      "text": "a monk in a yellow robe with a shaven head, sitting in the position of pondering",
+      "itemId": "sid-08-wd-sp-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha straightened up then he saw a person sitting opposite to him an unknown man a monk in a yellow robe with a shaven head sitting in the position of pondering",
+      "sha1": "ed51d8cdf0992d3ea9790ad07d4ea84fb6331714",
+      "text": "Siddhartha straightened up, then he saw a person sitting opposite to him, an unknown man, a monk in a yellow robe with a shaven head, sitting in the position of pondering.",
+      "itemId": "sid-08-wd-sp-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he sees a monk who turns out to be govinda",
+      "sha1": "0d4a3ac82041c0028e337569ce288d082c3b1739",
+      "text": "He sees a monk who turns out to be Govinda",
+      "itemId": "sid-08-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda goes on his way",
+      "sha1": "0c362192408479734f93f0a0860e490705d10eef",
+      "text": "Govinda goes on his way",
+      "itemId": "sid-08-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha wakes after a deep sleep",
+      "sha1": "01d2a126725a4a3f37c331d74853bb6ad54d1353",
+      "text": "Siddhartha wakes after a deep sleep",
+      "itemId": "sid-08-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "now i m recognising you and don t comprehend any more how i couldn t recognise you right away",
+      "sha1": "2983e69b4c8e1c01494e1cf971dc3453856a8b21",
+      "text": "Now, I’m recognising you, and don’t comprehend any more how I couldn’t recognise you right away.",
+      "itemId": "sid-08-v-sp-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "govinda finally recognizes his old friend",
+      "sha1": "2307dc85325c865e9c36355a53e91582b544ca64",
+      "text": "Govinda finally recognizes his old friend.",
+      "itemId": "sid-08-v-sp-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "govinda the friend of his youth govinda who had taken his refuge with the exalted buddha",
+      "sha1": "eb7a21b82140e623ce8b58edb9035769a1eda91d",
+      "text": "Govinda, the friend of his youth, Govinda who had taken his refuge with the exalted Buddha",
+      "itemId": "sid-08-mw-fa-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he observed the man who had neither hair on his head nor a beard and he had not observed him for long when he recognised this monk as govinda the friend of his youth govinda who had taken his refuge with the exalted buddha",
+      "sha1": "1b932207223614affce415b4f102617ac92c334a",
+      "text": "He observed the man, who had neither hair on his head nor a beard, and he had not observed him for long when he recognised this monk as Govinda, the friend of his youth, Govinda who had taken his refuge with the exalted Buddha.",
+      "itemId": "sid-08-mw-fa-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "you re wearing a rich man s garments you re wearing the shoes of a distinguished gentleman",
+      "sha1": "7d981b3f318df27ef7a99018f95d6751abac4ccb",
+      "text": "You’re wearing a rich man’s garments, you’re wearing the shoes of a distinguished gentleman",
+      "itemId": "sid-08-ws-fa-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "you re wearing a rich man s garments you re wearing the shoes of a distinguished gentleman and your hair with the fragrance of perfume is not a pilgrim s hair not the hair of a samana",
+      "sha1": "f9534c773cefe478af6d491d0f2457c256f0ded6",
+      "text": "You’re wearing a rich man’s garments, you’re wearing the shoes of a distinguished gentleman, and your hair, with the fragrance of perfume, is not a pilgrim’s hair, not the hair of a Samana.”",
+      "itemId": "sid-08-ws-fa-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he knew his hand and his feet knew the place where he lay knew this self in his chest",
+      "sha1": "c65a67d2a955f0d171e3ea0ddb7bac253c5ac939",
+      "text": "he knew his hand and his feet, knew the place where he lay, knew this self in his chest",
+      "itemId": "sid-08-oo-fa-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "but no he knew himself he knew his hand and his feet knew the place where he lay knew this self in his chest this siddhartha the eccentric the weird one but this siddhartha was nevertheless transformed was renewed was strangely well rested strangely awake joyful and curious",
+      "sha1": "a177bc815d5e3f9d0f6b6602a609370687e5d66e",
+      "text": "But no, he knew himself, he knew his hand and his feet, knew the place where he lay, knew this self in his chest, this Siddhartha, the eccentric, the weird one, but this Siddhartha was nevertheless transformed, was renewed, was strangely well rested, strangely awake, joyful and curious.",
+      "itemId": "sid-08-oo-fa-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "govinda goes on his way",
+      "sha1": "0c362192408479734f93f0a0860e490705d10eef",
+      "text": "Govinda goes on his way",
+      "itemId": "sid-08-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda does not recognize him",
+      "sha1": "9f2e63d3ee2e9682109dcb8046e006aa11f903c0",
+      "text": "Govinda does not recognize him",
+      "itemId": "sid-08-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "govinda recognizes his old friend",
+      "sha1": "633ec4dd3728f77689c39a8f4eccc280d98c0413",
+      "text": "Govinda recognizes his old friend",
+      "itemId": "sid-08-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "i haven t said to you that i was a samana i said i m on a pilgrimage",
+      "sha1": "41f42728490492bc98f19fe52a53c0d3198cc8fb",
+      "text": "I haven’t said to you that I was a Samana. I said: I’m on a pilgrimage.",
+      "itemId": "sid-08-v-fa-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha tells govinda that he is a samana",
+      "sha1": "20a537f8df1e4b96f5c2fbcfebd52b199b995f6b",
+      "text": "Siddhartha tells Govinda that he is a Samana.",
+      "itemId": "sid-08-v-fa-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "i m wearing them because i have been a rich man and i m wearing my hair like the worldly and lustful people",
+      "sha1": "1bcf02f9341e3845b372045640d8ecb25e76d865",
+      "text": "I’m wearing them, because I have been a rich man, and I’m wearing my hair like the worldly and lustful people",
+      "itemId": "sid-08-mw-ce-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "i m wearing them because i have been a rich man and i m wearing my hair like the worldly and lustful people for i have been one of them",
+      "sha1": "c69b3db826443fc67407782e6dd15a2d2f284da5",
+      "text": "I’m wearing them, because I have been a rich man, and I’m wearing my hair like the worldly and lustful people, for I have been one of them.”",
+      "itemId": "sid-08-mw-ce-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "i don t know it i don t know it just like you i m travelling",
+      "sha1": "3fc3072667a3854db327007e27471bca9a6b9763",
+      "text": "I don’t know it, I don’t know it just like you. I’m travelling.",
+      "itemId": "sid-08-ws-ce-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "we always move from one place to another live according to the rules of the teachings passed on to us accept alms move on",
+      "sha1": "e8a79f1fcc704ba206cd6afec345c01a1da03d1c",
+      "text": "we always move from one place to another, live according to the rules of the teachings passed on to us, accept alms, move on",
+      "itemId": "sid-08-wd-ce-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "we monks are always travelling whenever it is not the rainy season we always move from one place to another live according to the rules of the teachings passed on to us accept alms move on",
+      "sha1": "bd89b7dcfb827862f48df66adf89c45ce82b461c",
+      "text": "We monks are always travelling, whenever it is not the rainy season, we always move from one place to another, live according to the rules of the teachings passed on to us, accept alms, move on.",
+      "itemId": "sid-08-wd-ce-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "govinda notices his rich clothes",
+      "sha1": "b30cb2324d6ac02fdc9b8a20efe033a73ddbf5da",
+      "text": "Govinda notices his rich clothes",
+      "itemId": "sid-08-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha says the world of appearances is not eternal",
+      "sha1": "442cb380b8d5188a0bc39a00a27c491a92f5b539",
+      "text": "Siddhartha says the world of appearances is not eternal",
+      "itemId": "sid-08-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha wakes after a deep sleep",
+      "sha1": "01d2a126725a4a3f37c331d74853bb6ad54d1353",
+      "text": "Siddhartha wakes after a deep sleep",
+      "itemId": "sid-08-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he recognizes the monk as govinda",
+      "sha1": "64737f53eb390b99369f26e33cdb26e6e74bd14a",
+      "text": "He recognizes the monk as Govinda",
+      "itemId": "sid-08-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "non eternal things change quickly govinda you know it",
+      "sha1": "24d9cecc88c04f92704554853a53ce254db0ebc2",
+      "text": "Non-eternal things change quickly, Govinda, you know it.",
+      "itemId": "sid-08-v-ce-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha tells govinda that all things change quickly",
+      "sha1": "540ef414a87443f70220a5a073c5c3b45b0b0f00",
+      "text": "Siddhartha tells Govinda that all things change quickly.",
+      "itemId": "sid-08-v-ce-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "that he was full of joyful love for everything he saw",
+      "sha1": "fae4d51049311d52b40207082207703eea4be225",
+      "text": "that he was full of joyful love for everything he saw",
+      "itemId": "sid-08-mw-pe-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "the enchantment which had happened inside of him in his sleep and by means of the om was this very thing that he loved everything that he was full of joyful love for everything he saw",
+      "sha1": "8ac1b2c5726b45873e7da659a24f497cdf524c4a",
+      "text": "The enchantment, which had happened inside of him in his sleep and by means of the Om, was this very thing that he loved everything, that he was full of joyful love for everything he saw.",
+      "itemId": "sid-08-mw-pe-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "not eternal is the world of appearances not eternal anything but eternal are our garments and the style of our hair",
+      "sha1": "e049087d48a34140ff476e7adf2997569a0a7ebc",
+      "text": "Not eternal is the world of appearances, not eternal, anything but eternal are our garments and the style of our hair",
+      "itemId": "sid-08-ws-pe-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "remember my dear not eternal is the world of appearances not eternal anything but eternal are our garments and the style of our hair and our hair and bodies themselves",
+      "sha1": "a56d091538de27ce1d538af48999fa6ef1c755b9",
+      "text": "Remember, my dear: Not eternal is the world of appearances, not eternal, anything but eternal are our garments and the style of our hair, and our hair and bodies themselves.",
+      "itemId": "sid-08-ws-pe-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "three noble and undefeatable feats fasting waiting thinking",
+      "sha1": "466b3fdbcb037167aa319e3bcf14e1ef3a45f2b7",
+      "text": "three noble and undefeatable feats: fasting—waiting—thinking",
+      "itemId": "sid-08-oo-pe-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "in those days so he remembered he had boasted of three things to kamala had been able to do three noble and undefeatable feats fasting waiting thinking",
+      "sha1": "e0d7fd3239d78e7371e0232a7b84f3994d3dfd26",
+      "text": "In those days, so he remembered, he had boasted of three things to Kamala, had been able to do three noble and undefeatable feats: fasting—waiting—thinking.",
+      "itemId": "sid-08-oo-pe-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "never again i will as i used to like doing so much delude myself into thinking that siddhartha was wise",
+      "sha1": "4f0fcf5b2ee426bfc7d51ff42a2698e63cbfb391",
+      "text": "never again I will, as I used to like doing so much, delude myself into thinking that Siddhartha was wise",
+      "itemId": "sid-08-wd-pe-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "no never again i will as i used to like doing so much delude myself into thinking that siddhartha was wise",
+      "sha1": "42832ec683d39586f3e11c3536f5bed77b384601",
+      "text": "No, never again I will, as I used to like doing so much, delude myself into thinking that Siddhartha was wise!",
+      "itemId": "sid-08-wd-pe-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he said to himself and laughed about it",
+      "sha1": "3a796066dfb1e202a189dc563ae22b4ee262269c",
+      "text": "he said to himself, and laughed about it",
+      "itemId": "sid-08-v-pe-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he said to himself and laughed about it and as he was saying it he happened to glance at the river and he also saw the river going downhill always moving on downhill and singing and being happy through it all",
+      "sha1": "db4cf69353d465941ab74791b83d60bf4636bf12",
+      "text": "he said to himself, and laughed about it, and as he was saying it, he happened to glance at the river, and he also saw the river going downhill, always moving on downhill, and singing and being happy through it all.",
+      "itemId": "sid-08-v-pe-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha weeps bitterly when he says things are going downhill",
+      "sha1": "6cd95c9f681ceb2c798aa2ad988a7de6ed53ffac",
+      "text": "Siddhartha weeps bitterly when he says things are going downhill.",
+      "itemId": "sid-08-v-pe-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "cheerfully he looked into the rushing river never before he had like a water so well as this one",
+      "sha1": "8898735994f53a475c9e47bc10da31a388d23588",
+      "text": "Cheerfully, he looked into the rushing river, never before he had like a water so well as this one",
+      "itemId": "sid-08-mw-gr-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "cheerfully he looked into the rushing river never before he had like a water so well as this one never before he had perceived the voice and the parable of the moving water thus strongly and beautifully",
+      "sha1": "f56961a0f261e8473bf9a24f138227c0fb982a92",
+      "text": "Cheerfully, he looked into the rushing river, never before he had like a water so well as this one, never before he had perceived the voice and the parable of the moving water thus strongly and beautifully.",
+      "itemId": "sid-08-mw-gr-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "we monks are always travelling whenever it is not the rainy season we always move from one place to another",
+      "sha1": "fea908795f240f3a7b32c1e2a36f06cd92e268c0",
+      "text": "We monks are always travelling, whenever it is not the rainy season, we always move from one place to another",
+      "itemId": "sid-08-ws-gr-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "we monks are always travelling whenever it is not the rainy season we always move from one place to another live according to the rules of the teachings passed on to us accept alms move on",
+      "sha1": "bd89b7dcfb827862f48df66adf89c45ce82b461c",
+      "text": "We monks are always travelling, whenever it is not the rainy season, we always move from one place to another, live according to the rules of the teachings passed on to us, accept alms, move on.",
+      "itemId": "sid-08-ws-gr-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "full of arrogance he had been always the smartest",
+      "sha1": "3f9c13d6b4a31b768173bb94b2594dabc3a62707",
+      "text": "Full of arrogance, he had been, always the smartest",
+      "itemId": "sid-08-wd-gr-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "full of arrogance he had been always the smartest always working the most always one step ahead of all others always the knowing and spiritual one always the priest or wise one",
+      "sha1": "be628d2aa181db957ebdc9549f775ad6bcce4d55",
+      "text": "Full of arrogance, he had been, always the smartest, always working the most, always one step ahead of all others, always the knowing and spiritual one, always the priest or wise one.",
+      "itemId": "sid-08-wd-gr-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "as a boy i had only to do with gods and offerings as a youth i had only to do with asceticism with thinking and meditation",
+      "sha1": "029f03e6a72bb31f45c9ba57cc3098df4f949867",
+      "text": "As a boy, I had only to do with gods and offerings. As a youth, I had only to do with asceticism, with thinking and meditation",
+      "itemId": "sid-08-oo-gr-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he sees that he must start again as a child",
+      "sha1": "f0d66ddb550ef53be90d5fa564977eb1fd2ca63e",
+      "text": "He sees that he must start again as a child",
+      "itemId": "sid-08-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he laughs and feels joy at the river",
+      "sha1": "8a402ced4203348a6b3b0402170af61575aeed21",
+      "text": "He laughs and feels joy at the river",
+      "itemId": "sid-08-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he wakes and thinks of his past as a distant dream",
+      "sha1": "44f316cfaf0f6c21e2b93007f2802dc8a5ccb459",
+      "text": "He wakes and thinks of his past as a distant dream",
+      "itemId": "sid-08-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he explains why he wears a rich man s clothes",
+      "sha1": "5fc15a740c0dc6f380fab66c19e471ce228ac051",
+      "text": "He explains why he wears a rich man's clothes",
+      "itemId": "sid-08-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "how could he not have loved everybody and everything in this moment in the glorious hour after his wonderful sleep filled with om",
+      "sha1": "76403e68035699c035d8913420bec771763dd21a",
+      "text": "how could he not have loved everybody and everything in this moment, in the glorious hour after his wonderful sleep, filled with Om",
+      "itemId": "sid-08-mw-sx-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "and how could he not have loved everybody and everything in this moment in the glorious hour after his wonderful sleep filled with om",
+      "sha1": "f0149d6124f271e0b5381b9fad0d34c49ba282e0",
+      "text": "And how could he not have loved everybody and everything in this moment, in the glorious hour after his wonderful sleep, filled with Om!",
+      "itemId": "sid-08-mw-sx-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "wonderfully he felt joy rolling like waves in his chest",
+      "sha1": "c1592091832bef86f9426f20c7a6d881a3cdaa42",
+      "text": "Wonderfully, he felt joy rolling like waves in his chest.",
+      "itemId": "sid-08-ws-sx-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he had boasted of three things to kamala",
+      "sha1": "61366fec3de8a63b865b3f9416a6ff18f6b35594",
+      "text": "he had boasted of three things to Kamala",
+      "itemId": "sid-08-wd-sx-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "in those days so he remembered he had boasted of three things to kamala had been able to do three noble and undefeatable feats fasting waiting thinking",
+      "sha1": "e0d7fd3239d78e7371e0232a7b84f3994d3dfd26",
+      "text": "In those days, so he remembered, he had boasted of three things to Kamala, had been able to do three noble and undefeatable feats: fasting—waiting—thinking.",
+      "itemId": "sid-08-wd-sx-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "there everything smelled of ointments of spices of wine of excess of sloth",
+      "sha1": "28b112c41eda392fc7d544a2b2360583f0bb3b1f",
+      "text": "there everything smelled of ointments, of spices, of wine, of excess, of sloth",
+      "itemId": "sid-08-oo-sx-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "there where i ran away from there everything smelled of ointments of spices of wine of excess of sloth",
+      "sha1": "3e531a14126c33616f17cdc50bcc62afe2a413ca",
+      "text": "There, where I ran away from, there everything smelled of ointments, of spices, of wine, of excess, of sloth.",
+      "itemId": "sid-08-oo-sx-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "hunger gave him much pain for by now he had not eaten for two days",
+      "sha1": "4ce9e4fe452c4918ae872baf181e183c8e260c42",
+      "text": "hunger gave him much pain, for by now he had not eaten for two days",
+      "itemId": "sid-08-v-sx-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "the sleep had strengthened him much but hunger gave him much pain for by now he had not eaten for two days and the times were long past when he had been tough against hunger",
+      "sha1": "0c519948205c7fa7180f7024a3b1a4f695b01001",
+      "text": "The sleep had strengthened him much, but hunger gave him much pain, for by now he had not eaten for two days, and the times were long past when he had been tough against hunger.",
+      "itemId": "sid-08-v-sx-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha has not eaten for two days",
+      "sha1": "b8bebe531c13e6b60f0bbb6b7994741f053bc488",
+      "text": "Siddhartha has not eaten for two days.",
+      "itemId": "sid-08-v-sx-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "now that i m no longer young that my hair is already half gray that my strength is fading now i m starting again at the beginning and as a child",
+      "sha1": "36131985041259c40fbb50d8687f1588cdeab4bb",
+      "text": "Now, that I’m no longer young, that my hair is already half gray, that my strength is fading, now I’m starting again at the beginning and as a child",
+      "itemId": "sid-08-mw-ph-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "with me too friend it is as it is with you i m going nowhere i m just travelling i m on a pilgrimage",
+      "sha1": "f9bb0b26e9128822db5af7900bfe6c7f4a1b2e66",
+      "text": "With me too, friend, it is as it is with you. I’m going nowhere. I’m just travelling. I’m on a pilgrimage.",
+      "itemId": "sid-08-ws-ph-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "wondrous indeed was my life so he thought wondrous detours it has taken",
+      "sha1": "85e257ceab15ee13e8f4d1bb525412f2baaeaa6e",
+      "text": "Wondrous indeed was my life, so he thought, wondrous detours it has taken",
+      "itemId": "sid-08-wd-ph-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "always the smartest always working the most always one step ahead of all others always the knowing and spiritual one always the priest or wise one",
+      "sha1": "c6c1806f9b2665c8bffb86bd832d56317986fd09",
+      "text": "always the smartest, always working the most, always one step ahead of all others, always the knowing and spiritual one, always the priest or wise one",
+      "itemId": "sid-08-oo-ph-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "full of arrogance he had been always the smartest always working the most always one step ahead of all others always the knowing and spiritual one always the priest or wise one",
+      "sha1": "be628d2aa181db957ebdc9549f775ad6bcce4d55",
+      "text": "Full of arrogance, he had been, always the smartest, always working the most, always one step ahead of all others, always the knowing and spiritual one, always the priest or wise one.",
+      "itemId": "sid-08-oo-ph-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "govinda goes on his way",
+      "sha1": "0c362192408479734f93f0a0860e490705d10eef",
+      "text": "Govinda goes on his way",
+      "itemId": "sid-08-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he remembers his three feats",
+      "sha1": "7b65d347df3a31010daf141b9c8803eb4a1df9c3",
+      "text": "He remembers his three feats",
+      "itemId": "sid-08-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he feels like a child starting over",
+      "sha1": "4db79200c83f0592ca5b12736cd1ba93072c9648",
+      "text": "He feels like a child starting over",
+      "itemId": "sid-08-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha wakes after a deep sleep",
+      "sha1": "01d2a126725a4a3f37c331d74853bb6ad54d1353",
+      "text": "Siddhartha wakes after a deep sleep",
+      "itemId": "sid-08-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he recognizes govinda who does not recognize him",
+      "sha1": "2e37c5f9727d5bfec23c66aff8dbfbe6f1498109",
+      "text": "He recognizes Govinda, who does not recognize him",
+      "itemId": "sid-08-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    }
+  ]
+}

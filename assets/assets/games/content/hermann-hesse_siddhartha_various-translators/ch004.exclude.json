@@ -1,0 +1,647 @@
+{
+  "bookId": "hermann-hesse_siddhartha_various-translators",
+  "chapter": 5,
+  "chapterIndex0": 4,
+  "chapterConvention": "'chapter' is 1-based (chapterNumber); the Dart code counts from 0 (chapterIndex0).",
+  "role": "FILTER for the chapter-end quiz: drop a candidate sentence s if norm(s) is in excludeNormalized (exact set lookup).",
+  "normalizationPython": "unicodedata.normalize('NFKC',s) -> curly quotes to straight, dashes to space -> '__+'->' _ ' -> casefold -> REPLACE non-[\\w\\s] with a space -> collapse spaces",
+  "generatedBy": "siddhartha_rof_build.py (2026-11-18)",
+  "counts": {
+    "entries": 70,
+    "excludeNormalized": 69,
+    "gameItems": 35
+  },
+  "excludeNormalized": [
+    "a ferryman says that everything comes back",
+    "a ferryman takes him across the river",
+    "a ferryman tells him everything is coming back",
+    "a very beautiful river i love it more than anything",
+    "a very fair very delicate very smart face a bright red mouth like a freshly cracked fig eyebrows which were well tended and painted in a high arch",
+    "all are submissive all would like to be friends like to obey think little",
+    "all of this a thousandfold and colourful had always been there the sun and the moon had always shone always rivers had roared and bees had buzzed but in former times all of this had been nothing more to siddhartha than a fleeting deceptive veil before his eyes looked upon in distrust destined to be penetrated and destroyed by thought since it was not the essential existence since this essence lay beyond on the other side of the visible",
+    "all of this had been nothing more to siddhartha than a fleeting deceptive veil before his eyes",
+    "among the boats by the river he slept this night and early in the morning before the first customers came into his shop he had the barber s assistant shave his beard and cut his hair comb his hair and anoint it with fine oil",
+    "and if it doesn t displease you kamala i would like to ask you to be my friend and teacher for i know nothing yet of that art which you have mastered in the highest degree",
+    "beautiful were the moon and the stars beautiful was the stream and the banks the forest and the rocks the goat and the gold beetle the flower and the butterfly",
+    "both had to be listened to both had to be played with both neither had to be scorned nor overestimated",
+    "both the thoughts as well as the senses were pretty things the ultimate meaning was hidden behind both of them both had to be listened to both had to be played with both neither had to be scorned nor overestimated from both the secret voices of the innermost truth had to be attentively perceived",
+    "but now his liberated eyes stayed on this side he saw and became aware of the visible sought to be at home in this world did not search for the true essence did not aim at a world beyond",
+    "did any samana or brahmin ever fear that someone might come and grab him and steal his learning and his religious devotion and his depth of thought",
+    "everything was difficult toilsome and ultimately hopeless when i was still a samana",
+    "had the barber s assistant shave his beard and cut his hair comb his hair and anoint it with fine oil",
+    "he asks kamala to be his friend and teacher",
+    "he asks kamala to be his teacher",
+    "he decides to enter the city and finds a goal",
+    "he dreams about govinda",
+    "he enters the city with a goal",
+    "he felt the need to be among people",
+    "he instantly felt drawn into the grove but he thought about it and only now he became aware of how the servants and maids had looked at him at the entrance how despicable how distrustful how rejecting",
+    "he learns whose grove it is",
+    "he reaches the large city",
+    "he saw the sun rising over the mountains with their forests",
+    "he saw the sun rising over the mountains with their forests and setting over the distant beach with its palm trees",
+    "he saw trees stars animals clouds rainbows rocks herbs flowers stream and river",
+    "he saw trees stars animals clouds rainbows rocks herbs flowers stream and river the glistening dew in the bushes in the morning distant high mountains which were blue and pale birds sang and bees wind silverishly blew through the rice field",
+    "he sees a woman carried to her grove",
+    "he sees kamala in her sedan chair",
+    "he sees that the buddha s secret was beyond teaching",
+    "he walks through a world that seems newly alive",
+    "he was no samana any more it was no longer becoming to him to beg he gave the rice cake to a dog and remained without food",
+    "his liberated eyes stayed on this side he saw and became aware of the visible",
+    "how despicable how distrustful how rejecting",
+    "i am still a samana he thought i am still an ascetic and beggar",
+    "i can think i can wait i can fast",
+    "i would like to ask you to be my friend and teacher for i know nothing yet of that art which you have mastered in the highest degree",
+    "if he ll like you he ll entrust you with a lot",
+    "in a lake of reeds he saw the pike hungrily hunting for its dinner propelling themselves away from it in fear wiggling and sparkling the young fish jumped in droves out of the water the scent of strength and passion came forcefully out of the hasty eddies of the water which the pike stirred up impetuously hunting",
+    "it presents no difficulties",
+    "kamala says the young men who visit her come well dressed and carrying money",
+    "kamala sends him to a rich merchant",
+    "kamala sends him to kamaswami",
+    "kamala sends him to the merchant",
+    "let your friendship be my reward commemorate me when you make offerings to the gods",
+    "like children are all people",
+    "love can be obtained by begging buying receiving it as a gift finding it in the street but it cannot be stolen",
+    "many young men come to me and there are also sons of brahmins among them but they come in beautiful clothes they come in fine shoes they have perfume in their hair and money in their pouches",
+    "never before has this happened to me my friend that a samana from the forest came to me and wanted to learn from me",
+    "on this day he reached the large city before the evening and was happy for he felt the need to be among people",
+    "said the ferryman a very beautiful river i love it more than anything",
+    "siddhartha asks kamala to be his teacher",
+    "siddhartha crosses the river with a ferryman",
+    "siddhartha eats the rice cake gladly",
+    "siddhartha says he can think wait and fast",
+    "siddhartha thinks everyday life is full of difficulties",
+    "they come in beautiful clothes they come in fine shoes they have perfume in their hair and money in their pouches",
+    "to obey like this not to an external command only to the voice to be ready like this this was good",
+    "to obey like this not to an external command only to the voice to be ready like this this was good this was necessary nothing else was necessary",
+    "under black hair which towered high on her head he saw a very fair very delicate very smart face a bright red mouth like a freshly cracked fig eyebrows which were well tended and painted in a high arch smart and watchful dark eyes a clear tall neck rising from a green and golden garment resting fair hands long and thin with wide golden bracelets over the wrists",
+    "which the pike stirred up impetuously hunting",
+    "why should i be afraid of a samana a stupid samana from the forest who is coming from the jackals and doesn t even know yet what women are",
+    "with the body definitely not being the self and not the spectacle of the senses so it also was not the thought not the rational mind not the learned wisdom",
+    "with the body definitely not being the self and not the spectacle of the senses so it also was not the thought not the rational mind not the learned wisdom not the learned ability to draw conclusions and to develop previous thoughts in to new ones",
+    "you are learning easily siddhartha thus you should also learn this love can be obtained by begging buying receiving it as a gift finding it in the street but it cannot be stolen",
+    "you ll see that the stupid samanas are learning and able to do many pretty things in the forest which the likes of you aren t capable of"
+  ],
+  "entries": [
+    {
+      "norm": "he saw the sun rising over the mountains with their forests",
+      "sha1": "d73aab4d1960e82e5aef81627ddfc5c3f225dd4b",
+      "text": "He saw the sun rising over the mountains with their forests",
+      "itemId": "sid-05-mw-sp-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he saw the sun rising over the mountains with their forests and setting over the distant beach with its palm trees",
+      "sha1": "5a0c86266e03bf78fe502faa27ecb14229b61ef9",
+      "text": "He saw the sun rising over the mountains with their forests and setting over the distant beach with its palm trees.",
+      "itemId": "sid-05-mw-sp-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "a very beautiful river i love it more than anything",
+      "sha1": "074fa11b2423e166758a0bb0e594c16cba7803a1",
+      "text": "a very beautiful river, I love it more than anything",
+      "itemId": "sid-05-ws-sp-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "said the ferryman a very beautiful river i love it more than anything",
+      "sha1": "a1a672f074fa7db22d5193d11db7f964d961a64e",
+      "text": "said the ferryman, “a very beautiful river, I love it more than anything.",
+      "itemId": "sid-05-ws-sp-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "how despicable how distrustful how rejecting",
+      "sha1": "d0111e1dd86e0d15c6d2e39458b9bc74e4c6a6e2",
+      "text": "how despicable, how distrustful, how rejecting",
+      "itemId": "sid-05-wd-sp-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he instantly felt drawn into the grove but he thought about it and only now he became aware of how the servants and maids had looked at him at the entrance how despicable how distrustful how rejecting",
+      "sha1": "8edb7bf333dd5dc9124719aad833555d219a2d0d",
+      "text": "He instantly felt drawn into the grove, but he thought about it, and only now he became aware of how the servants and maids had looked at him at the entrance, how despicable, how distrustful, how rejecting.",
+      "itemId": "sid-05-wd-sp-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he asks kamala to be his friend and teacher",
+      "sha1": "51f8245532e09475f36da35cf8b4657485b597b7",
+      "text": "He asks Kamala to be his friend and teacher",
+      "itemId": "sid-05-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha crosses the river with a ferryman",
+      "sha1": "6ed61df6501d4d9d180ef1345c5196d5893f9022",
+      "text": "Siddhartha crosses the river with a ferryman",
+      "itemId": "sid-05-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he sees a woman carried to her grove",
+      "sha1": "e35cc29c20d2f8471bb41c581441f876853b655f",
+      "text": "He sees a woman carried to her grove",
+      "itemId": "sid-05-io-sp-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "i can think i can wait i can fast",
+      "sha1": "8f15f725ed1f794ddc9a2ce7a1264e44aa22fe6b",
+      "text": "I can think. I can wait. I can fast.",
+      "itemId": "sid-05-v-sp-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha says he can think wait and fast",
+      "sha1": "1dbd53e181d6b7b939fab33315b35c058ada5749",
+      "text": "Siddhartha says he can think, wait and fast.",
+      "itemId": "sid-05-v-sp-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "like children are all people",
+      "sha1": "7553368f6614b7f10555f4583828113192af3afa",
+      "text": "Like children are all people",
+      "itemId": "sid-05-mw-fa-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "love can be obtained by begging buying receiving it as a gift finding it in the street but it cannot be stolen",
+      "sha1": "a727b2797b37547916611dd00cda803ae58e26e3",
+      "text": "love can be obtained by begging, buying, receiving it as a gift, finding it in the street, but it cannot be stolen",
+      "itemId": "sid-05-ws-fa-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "you are learning easily siddhartha thus you should also learn this love can be obtained by begging buying receiving it as a gift finding it in the street but it cannot be stolen",
+      "sha1": "6ff052a3a550a3a09a355f462783c3dd53a340b5",
+      "text": "You are learning easily, Siddhartha, thus you should also learn this: love can be obtained by begging, buying, receiving it as a gift, finding it in the street, but it cannot be stolen.",
+      "itemId": "sid-05-ws-fa-02",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he saw trees stars animals clouds rainbows rocks herbs flowers stream and river",
+      "sha1": "0dfeabd7b9a9aba47a453b3fe358b46350fb7013",
+      "text": "He saw trees, stars, animals, clouds, rainbows, rocks, herbs, flowers, stream and river",
+      "itemId": "sid-05-oo-fa-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he saw trees stars animals clouds rainbows rocks herbs flowers stream and river the glistening dew in the bushes in the morning distant high mountains which were blue and pale birds sang and bees wind silverishly blew through the rice field",
+      "sha1": "12233307e904cca9af7dd3475bd23ac62fcdd1eb",
+      "text": "He saw trees, stars, animals, clouds, rainbows, rocks, herbs, flowers, stream and river, the glistening dew in the bushes in the morning, distant high mountains which were blue and pale, birds sang and bees, wind silverishly blew through the rice field.",
+      "itemId": "sid-05-oo-fa-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "he reaches the large city",
+      "sha1": "29e76a37f3f01904a6a574740153a63161c7e089",
+      "text": "He reaches the large city",
+      "itemId": "sid-05-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he learns whose grove it is",
+      "sha1": "61cb4e28fa9ed622217d0c90f6df4039711b4f7d",
+      "text": "He learns whose grove it is",
+      "itemId": "sid-05-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "a ferryman takes him across the river",
+      "sha1": "d742508b8545cf17ab4341cf436480bda5542b03",
+      "text": "A ferryman takes him across the river",
+      "itemId": "sid-05-io-fa-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he was no samana any more it was no longer becoming to him to beg he gave the rice cake to a dog and remained without food",
+      "sha1": "1c7ece5de0895c893f393b42ec5e5e17e2055618",
+      "text": "He was no Samana any more, it was no longer becoming to him to beg. He gave the rice cake to a dog and remained without food.",
+      "itemId": "sid-05-v-fa-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha eats the rice cake gladly",
+      "sha1": "8f3c3f5649fea4b07f2363df314143737f047e2e",
+      "text": "Siddhartha eats the rice cake gladly.",
+      "itemId": "sid-05-v-fa-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "he felt the need to be among people",
+      "sha1": "8488805147e72a076a38edde63a3e116d32c5926",
+      "text": "he felt the need to be among people",
+      "itemId": "sid-05-mw-ce-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "on this day he reached the large city before the evening and was happy for he felt the need to be among people",
+      "sha1": "dd5a49453efc53b1991502a2556fdcca6af19945",
+      "text": "On this day, he reached the large city before the evening, and was happy, for he felt the need to be among people.",
+      "itemId": "sid-05-mw-ce-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "never before has this happened to me my friend that a samana from the forest came to me and wanted to learn from me",
+      "sha1": "e546fc9a84c2839c4eff99e2653b5ca31ea1db29",
+      "text": "Never before has this happened to me, my friend, that a Samana from the forest came to me and wanted to learn from me!",
+      "itemId": "sid-05-ws-ce-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "everything was difficult toilsome and ultimately hopeless when i was still a samana",
+      "sha1": "77df4439213246c9f09a5d12c0403ec47338ee98",
+      "text": "Everything was difficult, toilsome, and ultimately hopeless, when I was still a Samana.",
+      "itemId": "sid-05-wd-ce-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "he sees kamala in her sedan chair",
+      "sha1": "ee8efa6cdd86dd9e9ab49a45506ea2fbab5e36d0",
+      "text": "He sees Kamala in her sedan-chair",
+      "itemId": "sid-05-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "kamala sends him to a rich merchant",
+      "sha1": "1e34f3498feaaba3e294e2f390c576b65ef0c2d1",
+      "text": "Kamala sends him to a rich merchant",
+      "itemId": "sid-05-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he dreams about govinda",
+      "sha1": "89a86f0fc1828f35e02c16166608c4035b652686",
+      "text": "He dreams about Govinda",
+      "itemId": "sid-05-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "a ferryman takes him across the river",
+      "sha1": "d742508b8545cf17ab4341cf436480bda5542b03",
+      "text": "A ferryman takes him across the river",
+      "itemId": "sid-05-io-ce-04",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "i would like to ask you to be my friend and teacher for i know nothing yet of that art which you have mastered in the highest degree",
+      "sha1": "2eeaa510f4ee58fb465725881873a666ce3a4e25",
+      "text": "I would like to ask you to be my friend and teacher, for I know nothing yet of that art which you have mastered in the highest degree",
+      "itemId": "sid-05-v-ce-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "and if it doesn t displease you kamala i would like to ask you to be my friend and teacher for i know nothing yet of that art which you have mastered in the highest degree",
+      "sha1": "b086d262d5fea4e8a525f9cf8a1ef9e2f72aa2bd",
+      "text": "And if it doesn’t displease you, Kamala, I would like to ask you to be my friend and teacher, for I know nothing yet of that art which you have mastered in the highest degree.”",
+      "itemId": "sid-05-v-ce-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha asks kamala to be his teacher",
+      "sha1": "78813e9072a55f6935b4dc55e0bc15650cd7bb5b",
+      "text": "Siddhartha asks Kamala to be his teacher.",
+      "itemId": "sid-05-v-ce-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "did any samana or brahmin ever fear that someone might come and grab him and steal his learning and his religious devotion and his depth of thought",
+      "sha1": "87cf5b52d4c5d64c94f6d0cdd473d693f7af8211",
+      "text": "Did any Samana or Brahmin ever fear that someone might come and grab him and steal his learning, and his religious devotion, and his depth of thought?",
+      "itemId": "sid-05-mw-pe-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "all are submissive all would like to be friends like to obey think little",
+      "sha1": "926d1b657c9c42b45286a008d507aee227e5dc0f",
+      "text": "All are submissive, all would like to be friends, like to obey, think little.",
+      "itemId": "sid-05-ws-pe-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "a very fair very delicate very smart face a bright red mouth like a freshly cracked fig eyebrows which were well tended and painted in a high arch",
+      "sha1": "f60e5ca17a6946aeca433e5fa74cca46001b03ad",
+      "text": "a very fair, very delicate, very smart face, a bright red mouth like a freshly cracked fig, eyebrows which were well tended and painted in a high arch",
+      "itemId": "sid-05-oo-pe-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "under black hair which towered high on her head he saw a very fair very delicate very smart face a bright red mouth like a freshly cracked fig eyebrows which were well tended and painted in a high arch smart and watchful dark eyes a clear tall neck rising from a green and golden garment resting fair hands long and thin with wide golden bracelets over the wrists",
+      "sha1": "e4a434505868d397fc030c9526525c2abd85edf3",
+      "text": "Under black hair, which towered high on her head, he saw a very fair, very delicate, very smart face, a bright red mouth like a freshly cracked fig, eyebrows which were well tended and painted in a high arch, smart and watchful dark eyes, a clear, tall neck rising from a green and golden garment, resting fair hands, long and thin, with wide golden bracelets over the wrists.",
+      "itemId": "sid-05-oo-pe-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "if he ll like you he ll entrust you with a lot",
+      "sha1": "263dc9a52b5bea459ed0eb55e35992d39def4789",
+      "text": "If he’ll like you, he’ll entrust you with a lot.",
+      "itemId": "sid-05-wd-pe-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "it presents no difficulties",
+      "sha1": "2c26bbf37ec554a78064db2429d8f72eb3daeb1e",
+      "text": "It presents no difficulties.",
+      "itemId": "sid-05-v-pe-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "siddhartha thinks everyday life is full of difficulties",
+      "sha1": "9aee999741d2ecddf0de0603756a41584fa10384",
+      "text": "Siddhartha thinks everyday life is full of difficulties.",
+      "itemId": "sid-05-v-pe-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "all of this had been nothing more to siddhartha than a fleeting deceptive veil before his eyes",
+      "sha1": "0cb09980d1569c82a06f4ce35f3388d5f4ef24d5",
+      "text": "all of this had been nothing more to Siddhartha than a fleeting, deceptive veil before his eyes",
+      "itemId": "sid-05-mw-gr-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "all of this a thousandfold and colourful had always been there the sun and the moon had always shone always rivers had roared and bees had buzzed but in former times all of this had been nothing more to siddhartha than a fleeting deceptive veil before his eyes looked upon in distrust destined to be penetrated and destroyed by thought since it was not the essential existence since this essence lay beyond on the other side of the visible",
+      "sha1": "7dd9df6e192ca226ff81a049ec16d9100afe4881",
+      "text": "All of this, a thousandfold and colourful, had always been there, the sun and the moon had always shone, always rivers had roared and bees had buzzed, but in former times all of this had been nothing more to Siddhartha than a fleeting, deceptive veil before his eyes, looked upon in distrust, destined to be penetrated and destroyed by thought, since it was not the essential existence, since this essence lay beyond, on the other side of, the visible.",
+      "itemId": "sid-05-mw-gr-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "let your friendship be my reward commemorate me when you make offerings to the gods",
+      "sha1": "1e3277b8ced5d8d3ded794db2ae7f3eebec8506a",
+      "text": "Let your friendship be my reward. Commemorate me when you make offerings to the gods.",
+      "itemId": "sid-05-ws-gr-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "which the pike stirred up impetuously hunting",
+      "sha1": "d721aa6e3689a693f12da4f0516a0e0a0951ef47",
+      "text": "which the pike stirred up, impetuously hunting",
+      "itemId": "sid-05-wd-gr-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "in a lake of reeds he saw the pike hungrily hunting for its dinner propelling themselves away from it in fear wiggling and sparkling the young fish jumped in droves out of the water the scent of strength and passion came forcefully out of the hasty eddies of the water which the pike stirred up impetuously hunting",
+      "sha1": "b261d8525ff5cb053bfb0b894766de6107e8579d",
+      "text": "In a lake of reeds, he saw the pike hungrily hunting for its dinner; propelling themselves away from it, in fear, wiggling and sparkling, the young fish jumped in droves out of the water; the scent of strength and passion came forcefully out of the hasty eddies of the water, which the pike stirred up, impetuously hunting.",
+      "itemId": "sid-05-wd-gr-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "with the body definitely not being the self and not the spectacle of the senses so it also was not the thought not the rational mind not the learned wisdom",
+      "sha1": "5184b0c9d21b6159c21ddd4089b03235b9cd79c7",
+      "text": "With the body definitely not being the self, and not the spectacle of the senses, so it also was not the thought, not the rational mind, not the learned wisdom",
+      "itemId": "sid-05-oo-gr-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "with the body definitely not being the self and not the spectacle of the senses so it also was not the thought not the rational mind not the learned wisdom not the learned ability to draw conclusions and to develop previous thoughts in to new ones",
+      "sha1": "93dafbbf84b901541d084ec0c5dcaff2c4561026",
+      "text": "With the body definitely not being the self, and not the spectacle of the senses, so it also was not the thought, not the rational mind, not the learned wisdom, not the learned ability to draw conclusions and to develop previous thoughts in to new ones.",
+      "itemId": "sid-05-oo-gr-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "a ferryman says that everything comes back",
+      "sha1": "b4b96b71fc5c6aa218b23e2453bec03602a9702e",
+      "text": "A ferryman says that everything comes back",
+      "itemId": "sid-05-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he decides to enter the city and finds a goal",
+      "sha1": "9442422a35ff6ffd412644df6d8b937aea1ac78c",
+      "text": "He decides to enter the city and finds a goal",
+      "itemId": "sid-05-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "kamala sends him to the merchant",
+      "sha1": "4fe3d2e8dab6aa98b452448c1b3db69fea3d1ace",
+      "text": "Kamala sends him to the merchant",
+      "itemId": "sid-05-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he sees that the buddha s secret was beyond teaching",
+      "sha1": "2d75567f3a61a43e516a69f9ed316002423d4c3b",
+      "text": "He sees that the Buddha's secret was beyond teaching",
+      "itemId": "sid-05-io-gr-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "i am still a samana he thought i am still an ascetic and beggar",
+      "sha1": "4efa2077f5f0490f3082db3db4de5a766482ea18",
+      "text": "I am still a Samana, he thought, I am still an ascetic and beggar",
+      "itemId": "sid-05-mw-sx-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "you ll see that the stupid samanas are learning and able to do many pretty things in the forest which the likes of you aren t capable of",
+      "sha1": "6d0dc5dc366718fb79a9905c2f24eda87eb2f6f5",
+      "text": "You’ll see that the stupid Samanas are learning and able to do many pretty things in the forest, which the likes of you aren’t capable of.",
+      "itemId": "sid-05-ws-sx-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "both had to be listened to both had to be played with both neither had to be scorned nor overestimated",
+      "sha1": "e7b510e1bd9eeb048de4f52d7942a3c70454e386",
+      "text": "both had to be listened to, both had to be played with, both neither had to be scorned nor overestimated",
+      "itemId": "sid-05-wd-sx-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "both the thoughts as well as the senses were pretty things the ultimate meaning was hidden behind both of them both had to be listened to both had to be played with both neither had to be scorned nor overestimated from both the secret voices of the innermost truth had to be attentively perceived",
+      "sha1": "f6626618563e2c6cb0da33eb414338956cc16e21",
+      "text": "Both, the thoughts as well as the senses, were pretty things, the ultimate meaning was hidden behind both of them, both had to be listened to, both had to be played with, both neither had to be scorned nor overestimated, from both the secret voices of the innermost truth had to be attentively perceived.",
+      "itemId": "sid-05-wd-sx-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "beautiful were the moon and the stars beautiful was the stream and the banks the forest and the rocks the goat and the gold beetle the flower and the butterfly",
+      "sha1": "1d4dc2fcc1d81d400ccedec59a41acedeacef3be",
+      "text": "Beautiful were the moon and the stars, beautiful was the stream and the banks, the forest and the rocks, the goat and the gold-beetle, the flower and the butterfly",
+      "itemId": "sid-05-oo-sx-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "they come in beautiful clothes they come in fine shoes they have perfume in their hair and money in their pouches",
+      "sha1": "29a9895bbee2ecaaa382d707d86dd510c04de6cf",
+      "text": "they come in beautiful clothes, they come in fine shoes, they have perfume in their hair and money in their pouches",
+      "itemId": "sid-05-v-sx-05",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "many young men come to me and there are also sons of brahmins among them but they come in beautiful clothes they come in fine shoes they have perfume in their hair and money in their pouches",
+      "sha1": "7c40bc0a22d8cb2f68b0ed47229a1233ced5b6eb",
+      "text": "Many young men come to me, and there are also sons of Brahmins among them, but they come in beautiful clothes, they come in fine shoes, they have perfume in their hair and money in their pouches.",
+      "itemId": "sid-05-v-sx-05",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "kamala says the young men who visit her come well dressed and carrying money",
+      "sha1": "ef148f41a58fceebd2e4e53a72b2146545f1aaf7",
+      "text": "Kamala says the young men who visit her come well dressed and carrying money.",
+      "itemId": "sid-05-v-sx-05",
+      "source": "gameItem.verdictClaim",
+      "waived": false
+    },
+    {
+      "norm": "to obey like this not to an external command only to the voice to be ready like this this was good",
+      "sha1": "5074a4a1655bb5c6f816df6a1aa21b303cab7d53",
+      "text": "To obey like this, not to an external command, only to the voice, to be ready like this, this was good",
+      "itemId": "sid-05-mw-ph-01",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "to obey like this not to an external command only to the voice to be ready like this this was good this was necessary nothing else was necessary",
+      "sha1": "0309d20863a6223a2b919d25414c5f2df899e45c",
+      "text": "To obey like this, not to an external command, only to the voice, to be ready like this, this was good, this was necessary, nothing else was necessary.",
+      "itemId": "sid-05-mw-ph-01",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "why should i be afraid of a samana a stupid samana from the forest who is coming from the jackals and doesn t even know yet what women are",
+      "sha1": "db1af90ef7b9b9072a05df92225a27e5749f87b3",
+      "text": "Why should I be afraid of a Samana, a stupid Samana from the forest, who is coming from the jackals and doesn’t even know yet what women are?",
+      "itemId": "sid-05-ws-ph-02",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "his liberated eyes stayed on this side he saw and became aware of the visible",
+      "sha1": "938825338ba0f2b025d2f4a9ed086b2f473ced41",
+      "text": "his liberated eyes stayed on this side, he saw and became aware of the visible",
+      "itemId": "sid-05-wd-ph-03",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "but now his liberated eyes stayed on this side he saw and became aware of the visible sought to be at home in this world did not search for the true essence did not aim at a world beyond",
+      "sha1": "e2dd421bab66a3c52f4d8f9e03250518bf8442c4",
+      "text": "But now, his liberated eyes stayed on this side, he saw and became aware of the visible, sought to be at home in this world, did not search for the true essence, did not aim at a world beyond.",
+      "itemId": "sid-05-wd-ph-03",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "had the barber s assistant shave his beard and cut his hair comb his hair and anoint it with fine oil",
+      "sha1": "da772b6a519de253f3cadd7f3468d6ff231fa46a",
+      "text": "had the barber’s assistant shave his beard and cut his hair, comb his hair and anoint it with fine oil",
+      "itemId": "sid-05-oo-ph-04",
+      "source": "gameItem.quote",
+      "waived": false
+    },
+    {
+      "norm": "among the boats by the river he slept this night and early in the morning before the first customers came into his shop he had the barber s assistant shave his beard and cut his hair comb his hair and anoint it with fine oil",
+      "sha1": "f8ede26104bd0eab0aac82b47b0c271be64153d1",
+      "text": "Among the boats by the river, he slept this night, and early in the morning, before the first customers came into his shop, he had the barber’s assistant shave his beard and cut his hair, comb his hair and anoint it with fine oil.",
+      "itemId": "sid-05-oo-ph-04",
+      "source": "gameItem.chapterSentence",
+      "waived": false
+    },
+    {
+      "norm": "a ferryman tells him everything is coming back",
+      "sha1": "1df396fb89c191b45d05f1367924d477d035c280",
+      "text": "A ferryman tells him everything is coming back",
+      "itemId": "sid-05-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he enters the city with a goal",
+      "sha1": "a1df38025ac57a3d4f7946eaba45abd017ad5238",
+      "text": "He enters the city with a goal",
+      "itemId": "sid-05-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he asks kamala to be his teacher",
+      "sha1": "ff721d963ceb9becfeb5cffc7b22b283c551994c",
+      "text": "He asks Kamala to be his teacher",
+      "itemId": "sid-05-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "kamala sends him to kamaswami",
+      "sha1": "017c6764e663e46d32877748235c89a91da39b83",
+      "text": "Kamala sends him to Kamaswami",
+      "itemId": "sid-05-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    },
+    {
+      "norm": "he walks through a world that seems newly alive",
+      "sha1": "b28b016a5649c42e9389aad6218f7f9c3ccf614c",
+      "text": "He walks through a world that seems newly alive",
+      "itemId": "sid-05-io-ph-05",
+      "source": "gameItem.orderCard",
+      "waived": false
+    }
+  ]
+}
